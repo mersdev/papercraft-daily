@@ -1,6 +1,6 @@
 # Papercraft Daily
 
-Three approved, interactive papercraft news explainers per edition. Dates are Malaysia time.
+Three approved, interactive papercraft news explainers per edition. Dates are Malaysia time. Each story opens in English by default and also supports Simplified Chinese, with a separate Mandarin voiceover. Both languages offer captioned silent playback.
 
 1. **Shortlist:** Rank 10 candidates by trend strength. Score papercraft fit separately. Verify the reporting, label the signal (Google Search, YouTube, or news), and include a visual hook. Share the shortlist with Bao; do not start production before topic approval.
 2. **Build:** After Bao selects three, put each interactive explainer in a separate subfolder under the approved editorial date. Follow the [Papercraft web app skill](.agents/skills/papercraft-web-app/SKILL.md). Keep labels accessible, motions explanatory, sources visible, and report what is still uncertain.
