@@ -44,3 +44,7 @@ Live gallery: https://mersdev.github.io/papercraft-spm/
 ## Daily editorial workflow
 
 This repository stores approved original news explainers, not the research shortlist. Use Malaysia time for the editorial date. Get explicit approval of three distinct topics before creating their folders. Document the source links, snapshot date, what is confirmed or uncertain, and the teaching angle in each topic README. Reuse the player from the reference lessons with original artwork and narration; do not embed third-party news footage, music, brand characters, or art without permission. Get a separate review of all built scenes before making recordings. After approval, verify and save one short screen recording alongside each topic. See the root README for the folder layout.
+
+### Imagine with Ying branding
+
+Load the shared [brand theme](../../../brand/theme.css) and use the approved [palette and contrast guidance](../../../brand/README.md) for Papercraft Daily layouts, illustration prompts and social assets. Prefer paper cream, deep forest and marigold; coral and teal are supporting accents. Keep the source lessons’ interaction and sound-consent patterns without inheriting their Biology-specific palette. Keep data and anatomy colors when they are instructional.

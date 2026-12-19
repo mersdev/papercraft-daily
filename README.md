@@ -16,3 +16,7 @@ Three approved, interactive papercraft news explainers per edition. Dates are Ma
       third-topic/
 
 The three topics and their recordings each require approval at the appropriate stage. This repository does not auto-publish unreviewed news.
+
+## Brand
+
+Use the [Imagine with Ying palette](brand/README.md) and [shared CSS tokens](brand/theme.css) for new editions.

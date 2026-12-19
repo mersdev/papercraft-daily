@@ -1,0 +1,17 @@
+/* Imagine with Ying — baseline palette sampled from Bao's supplied brand logo. */
+:root {
+  --ying-cream: #FDF4E9;
+  --ying-forest: #043A31;
+  --ying-gold: #FEBA43;
+  --ying-coral: #FC926C;
+  --ying-teal: #39AD9B;
+
+  --brand-canvas: var(--ying-cream);
+  --brand-ink: var(--ying-forest);
+  --brand-action: var(--ying-gold);
+  --brand-action-ink: var(--ying-forest);
+  --brand-inverse-surface: var(--ying-forest);
+  --brand-inverse-ink: var(--ying-cream);
+  --brand-accent-warm: var(--ying-coral);
+  --brand-accent-cool: var(--ying-teal);
+}
