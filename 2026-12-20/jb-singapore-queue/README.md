@@ -6,6 +6,9 @@ A short drive can still mean a long border wait. A paper Causeway shows why cars
 
 ## Sources
 
+- [The Straits Times · 19 December 2026](https://www.straitstimes.com/singapore/expect-2-hour-wait-or-longer-at-woodlands-checkpoint-ica). ICA’s warning for Woodlands departures and the location of the queue at BKE Exit 10A.
+- [US Federal Highway Administration · Recurring Traffic Bottlenecks, Appendix A](https://ops.fhwa.dot.gov/publications/fhwahop18013/appa.htm). How a queue forms upstream and dissipates when demand drops.
+
 - [The Star / The Straits Times · 19 December 2026](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/19/expect-two-hour-wait-or-longer-at-woodlands-checkpoint-singapore): Reports ICA’s 2+ hour morning warning for travel from Singapore towards Malaysia. Not a live estimate.
 - [ICA · Year-end land checkpoint advisory](https://www.ica.gov.sg/about-ica/news-and-publications/media-room/heavy-traffic-expected-at-land-checkpoints-during-year-end-school-holidays--travellers-reminded-to-check-their-passports-and-qr-codes): Official holiday travel guidance and traffic update channels.
 - [ICA · QR code clearance rules](https://www.ica.gov.sg/information-and-e-services/entry-and-departure/travel-by-road/qr-code-for-immigration-clearance-at-land-checkpoints): Document and eligibility guidance. The animation’s example numbers are illustrative.
@@ -18,6 +21,8 @@ A short drive can still mean a long border wait. A paper Causeway shows why cars
 The first chart uses one paper car for five minutes of waiting. Twenty-four icons show the two-hour lower bound of the historical warning. This scale says nothing about the time to process one vehicle.
 
 The next chart counts vehicles. In this example a lane starts empty. Twelve arrivals and eight departures per minute leave four more cars waiting each minute. After three minutes, twelve are waiting. Matching arrivals to departures keeps the line at twelve. Six arrivals and eight departures per minute reduce it by two each minute, clearing the backlog in six minutes.
+
+The flat cream reel uses [Raleway](https://fonts.google.com/specimen/Raleway) from Google Fonts, served locally under the [SIL Open Font License](../../brand/raleway-OFL.txt). The footer uses the [Instagram mark from Simple Icons](https://simpleicons.org/?q=instagram). Factual credits appear below captions. The worked example has no source line.
 
 The [ImageGen prompts](assets/imagegen-prompts.md) describe the new cutouts. Edit reel-cues.js for caption timings and reel.js for staging. The original 60-second cut is retained for comparison.
 

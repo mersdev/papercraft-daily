@@ -3,18 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#fdf4e9">
+<meta name="theme-color" content="#fefaf4">
 <title>Why does the Causeway queue grow backwards? | Papercraft by Ying</title>
 <link rel="stylesheet" href="../../brand/theme.css">
+<link rel="preload" href="../../brand/raleway-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../brand/raleway.css">
 <style>
 *{box-sizing:border-box}
-body{margin:0;color:var(--ying-forest);background:var(--ying-cream);font:700 1rem system-ui}
+body{margin:0;color:var(--ying-forest);background:#fefaf4;font:700 1rem Raleway,system-ui}
 main{position:relative;margin:auto;width:min(100%,56.25svh);min-width:min(100%,280px)}
 canvas{display:block;width:100%;height:auto;cursor:pointer}
-main:has(aside:not([hidden])){width:min(100%,calc((100svh - 64px)*.5625));min-width:min(100%,248px)}
-aside{position:relative;margin-top:-13%;display:flex;justify-content:center;flex-wrap:wrap;gap:.4rem}
+main:has(aside:not([hidden])){width:min(100%,calc((100svh - 108px)*.5625));min-width:min(100%,230px)}
+aside{position:relative;margin:0 auto .4rem;display:flex;justify-content:center;flex-wrap:wrap;gap:.4rem}
 [hidden]{display:none!important}
 button,a{border:0;border-radius:12px;padding:.5rem .6rem;min-height:44px;color:#fcbe36;background:#043a31;font:inherit;font-size:clamp(.73rem,3.3vw,.9rem);text-decoration:none;display:grid;place-items:center;cursor:pointer}
+@media(max-width:360px),(max-height:710px){
+  aside{display:grid;grid-template-columns:1fr 1fr}
+  #camera{grid-column:1/-1}
+}
 :focus-visible{outline:3px solid #b54c15}
 </style>
 </head>
@@ -30,7 +36,7 @@ button,a{border:0;border-radius:12px;padding:.5rem .6rem;min-height:44px;color:#
 </main>
 <audio preload="none" src="audio/reel-en.mp3"></audio>
 <script src="reel-cues.js"></script>
-<script src="reel.js"></script>
+<script src="reel.js?v=raleway2"></script>
 <script>
 const audio=document.querySelector('audio'), menu=document.querySelector('aside');
 const duration=146.04;
