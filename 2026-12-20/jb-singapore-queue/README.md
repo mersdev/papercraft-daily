@@ -22,7 +22,9 @@ The first chart uses one paper car for five minutes of waiting. Twenty-four icon
 
 The next chart counts vehicles. In this example a lane starts empty. Twelve arrivals and eight departures per minute leave four more cars waiting each minute. After three minutes, twelve are waiting. Matching arrivals to departures keeps the line at twelve. Six arrivals and eight departures per minute reduce it by two each minute, clearing the backlog in six minutes.
 
-The flat cream reel uses [Raleway](https://fonts.google.com/specimen/Raleway) from Google Fonts, served locally under the [SIL Open Font License](../../brand/raleway-OFL.txt). The footer uses the [Instagram mark from Simple Icons](https://simpleicons.org/?q=instagram). Factual credits appear below captions. The worked example has no source line.
+The reel palette is sampled from the paper car. The windshield gives the background cream `#EADCBD`, the rear trim gives the lettering green `#2E4E33`, and the roof gives the headline marigold `#EEBD50`.
+
+The reel uses [Raleway](https://fonts.google.com/specimen/Raleway) from Google Fonts, served locally under the [SIL Open Font License](../../brand/raleway-OFL.txt). The footer uses the [Instagram mark from Simple Icons](https://simpleicons.org/?q=instagram). Factual credits appear below captions. The worked example has no source line.
 
 The [ImageGen prompts](assets/imagegen-prompts.md) describe the new cutouts. Edit reel-cues.js for caption timings and reel.js for staging. The original 60-second cut is retained for comparison.
 

@@ -5,15 +5,18 @@ ctx.scale(canvas.width/720,canvas.height/1280);
 ctx.imageSmoothingQuality='high';
 ctx.textBaseline='middle';
 ctx.textAlign='center';
-const cream='#fefaf4', ink='#26413e', gold='#edbb60';
+const cream='#eadcbd', ink='#2e4e33', gold='#eebd50';
 ctx.fillStyle=cream;ctx.fillRect(0,0,720,1280);
-const forest='#043a31', yellow='#fcbe36', rust='#9c391e', teal='#036d61';
+const rust='#9c391e', teal='#036d61';
 const art={};
 const pictures='car causeway checkpoint gold coral teal timer expressway traffic-camera instagram';
 const ready=Promise.all([document.fonts.load('900 92px Raleway'), ...pictures.split(' ').map(name=>{
   const img=art[name]=new Image();
-  img.src='assets/'+name+(name==='instagram'?'.svg':'.webp');
-  return img.decode();
+  return new Promise((resolve,reject)=>{
+    img.onload=resolve;
+    img.onerror=reject;
+    img.src='assets/'+name+(name==='instagram'?'.svg?v=carpalette2':'.webp');
+  });
 })]);
 
 function image(name,x,y,w,shadow=0){
@@ -27,10 +30,12 @@ function image(name,x,y,w,shadow=0){
   if(shadow)ctx.shadowColor='transparent';
 }
 const family='px Raleway, "PingFang SC", system-ui, sans-serif';
-function type(s,x,y,size,color=forest,max=630,weight=800){
+const scale=canvas.height/1280;
+function type(s,x,y,size,color=ink,max=630,weight=800,alignTop=false){
   ctx.font=weight+' '+size+family;
   const width=ctx.measureText(s).width;
   if(width>max)ctx.font=weight+' '+size*max/width+family;
+  if(alignTop)y+=Math.ceil(ctx.measureText(s).actualBoundingBoxAscent*scale)/scale;
   ctx.fillStyle=color;
   ctx.fillText(s,x,y);
 }
@@ -57,7 +62,7 @@ function headline(first,second,zh){
   ctx.restore();
 }
 
-function caption(s,zh,credit){
+function caption(s,zh,credit,contentBottom){
   let lines=[s];
   ctx.font='700 35'+family;
   if(!zh && s.endsWith(' each minute,'))lines=[s.replace(/ each minute,$/,''),'each minute,'];
@@ -71,8 +76,10 @@ function caption(s,zh,credit){
       if(w<best){lines=pair;best=w;}
     }
   }
-  lines.forEach((line,i)=>type(line,360,1080+(i-(lines.length-1)/2)*38,35,ink,570,700));
-  if(credit)type('('+credit+')',360,1141,26,ink,625,700);
+  // Ignore the faint antialiasing fringe, then leave 10 output pixels below the note.
+  const top=(Math.ceil(contentBottom*scale-.25)+10)/scale;
+  lines.forEach((line,i)=>type(line,360,top+i*38,35,ink,570,700,true));
+  if(credit)type('('+credit+')',360,top+lines.length*38+10,26,ink,625,700,true);
   image('instagram',224,1233,30);
   type('PAPERCRAFT BY YING',365,1235,22,ink,268,700);
 }
@@ -111,9 +118,11 @@ function frame(t,zh=false){
   const example=tr('Worked example  ·  1 car = 1 vehicle','车流示例  ·  每辆纸车代表一辆车');
   const report=tr('19 Dec 2026  ·  Singapore to Malaysia','2026 年 12 月 19 日 · 新加坡往马来西亚');
   const bridgeScene=i<5 || i>=29&&i<37 || i>=51&&i<56;
+  let contentBottom;
   function title(a,b,note){
     headline(a,b,zh);
-    type(note,360,900,24,forest,635,750);
+    type(note,360,900,24,ink,635,750);
+    contentBottom=900+ctx.measureText(note).actualBoundingBoxDescent;
     ctx.save();
     ctx.translate(0,i>=18&&i<24?4:bridgeScene?-7:-18);
   }
@@ -126,7 +135,7 @@ function frame(t,zh=false){
     title(tr('Woodlands |to JB','兀兰|往新山'),tr('2+ hour |alert','预警|至少两小时'),report);
     const w=534+34*clamp(since(5)/12);
     image('expressway',360,625,w,10);
-    type(i<9?tr('WOODLANDS','兀兰'):tr('BKE  EXIT 10A','BKE  10A 出口'),360+w*.039,625-w*.35,37,yellow,w*.46);
+    type(i<9?tr('WOODLANDS','兀兰'):tr('BKE  EXIT 10A','BKE  10A 出口'),360+w*.039,625-w*.35,37,gold,w*.46);
   }else if(i<18){
     const n=i<13?1:i===13?6:i===14?12:24;
     title(tr('How |long is','两个|小时'),tr('two |hours?','有|多久？'),report);
@@ -180,7 +189,7 @@ function frame(t,zh=false){
         const p=ease((since(balanced?37:r?44:43)-k*.09)/.45);
         if(p>0)image(r?'teal':'gold',159+k*60+45*(1-p),y,57*p,2);
       }
-      if(balanced||!r||i>=44)type(String(n),641,y,46,r?teal:forest);
+      if(balanced||!r||i>=44)type(String(n),641,y,46,r?teal:ink);
     }
     const removed=balanced?0:i<46?0:2;
     if(balanced||i>=44)type(balanced?tr('8 in − 8 out = 0 change','来 8 辆，走 8 辆，数量不变'):tr('6 in − 8 out = −2 per min','每分钟来 6 辆，走 8 辆，少 2 辆'),360,601,36);
@@ -214,14 +223,14 @@ function frame(t,zh=false){
   }else{
     title(tr('Going |to JB?','准备|去新山？'),tr('Check |both.','先看|两条路线。'),tr('Causeway  ·  Second Link','新柔长堤  ·  马新第二通道'));
     image('traffic-camera',360,603,634+28*ease(since(56)/6),9);
-    type(tr('Woodlands','兀兰'),198,870,39,i===59?forest:teal);
-    type(tr('Tuas','大士'),525,870,39,i===59?teal:forest);
+    type(tr('Woodlands','兀兰'),198,870,39,i===59?ink:teal);
+    type(tr('Tuas','大士'),525,870,39,i===59?teal:ink);
   }
   ctx.restore();
   const credit=(i>=5&&i<11 || i===16) ? tr('Source: ICA via The Straits Times','来源：《海峡时报》引述新加坡移民与关卡局')
     : i>=57 ? tr('Source: LTA OneMotoring','来源：陆交局 OneMotoring')
     : i>=31&&i<37 || i>=53&&i<56 ? tr('Source: US Federal Highway Administration','来源：美国联邦公路管理局')
     : '';
-  caption(cues[i][zh?2:1],zh,credit);
+  caption(cues[i][zh?2:1],zh,credit,contentBottom);
   return i;
 }
