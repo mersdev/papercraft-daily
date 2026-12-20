@@ -159,7 +159,52 @@
             "zh": "2027年 · 预测增长约 4.6%"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Compare the forecast steps",
+          "zh": "比较两个预测台阶"
+        },
+        "mode": "bar",
+        "options": [
+          {
+            "label": {
+              "en": "2026 forecast",
+              "zh": "2026年预测"
+            },
+            "headline": {
+              "en": "+5.4% growth",
+              "zh": "增长 5.4%"
+            },
+            "explain": {
+              "en": "In the December IMF mission outlook reported by Bernama.",
+              "zh": "来自马新社报道的国际货币基金组织十二月预测。"
+            },
+            "marks": [
+              5.4,
+              4.6
+            ]
+          },
+          {
+            "label": {
+              "en": "2027 forecast",
+              "zh": "2027年预测"
+            },
+            "headline": {
+              "en": "About +4.6% growth",
+              "zh": "增长约 4.6%"
+            },
+            "explain": {
+              "en": "A smaller positive number still means growth.",
+              "zh": "较小的正增长率，还是代表增长。"
+            },
+            "marks": [
+              4.6,
+              5.4
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -307,7 +352,52 @@
             "zh": "增长率比较两年的产出"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Switch what GDP measures",
+          "zh": "切换 GDP 的看法"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Current prices",
+              "zh": "当期价格"
+            },
+            "headline": {
+              "en": "Prices and output can change",
+              "zh": "价格与产量都会变"
+            },
+            "explain": {
+              "en": "A higher ringgit value doesn’t automatically mean more output.",
+              "zh": "令吉金额上升，不一定代表产出增加。"
+            },
+            "marks": [
+              37,
+              57
+            ]
+          },
+          {
+            "label": {
+              "en": "Real GDP",
+              "zh": "实际 GDP"
+            },
+            "headline": {
+              "en": "Adjust for changing prices",
+              "zh": "调整价格变化"
+            },
+            "explain": {
+              "en": "It helps compare output across years.",
+              "zh": "这样更能比较不同年份的实际产出。"
+            },
+            "marks": [
+              61,
+              54
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -450,7 +540,52 @@
             "zh": "110.25 · 仍在上升"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Climb the index steps",
+          "zh": "让指数往上走"
+        },
+        "mode": "bar",
+        "options": [
+          {
+            "label": {
+              "en": "First step",
+              "zh": "第一步"
+            },
+            "headline": {
+              "en": "100 to 105.4",
+              "zh": "100 升至 105.4"
+            },
+            "explain": {
+              "en": "Apply 5.4% growth to the starting index of 100.",
+              "zh": "在 100 的起点上增加 5.4%。"
+            },
+            "marks": [
+              5.4,
+              4.85
+            ]
+          },
+          {
+            "label": {
+              "en": "Second step",
+              "zh": "第二步"
+            },
+            "headline": {
+              "en": "105.4 to about 110.25",
+              "zh": "105.4 升至约 110.25"
+            },
+            "explain": {
+              "en": "Apply 4.6% to the new level, not the original 100.",
+              "zh": "4.6% 要乘以新水平，而不是原来的 100。"
+            },
+            "marks": [
+              4.85,
+              5.4
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -574,7 +709,52 @@
             "zh": "负增长：产出减少"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Change the growth sign",
+          "zh": "改变增长率的正负"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Positive rate",
+              "zh": "正增长率"
+            },
+            "headline": {
+              "en": "Output goes up",
+              "zh": "产出上升"
+            },
+            "explain": {
+              "en": "A smaller positive rate means a smaller step up.",
+              "zh": "较小的正增长率，代表往上迈较小的一步。"
+            },
+            "marks": [
+              59,
+              40
+            ]
+          },
+          {
+            "label": {
+              "en": "Negative rate",
+              "zh": "负增长率"
+            },
+            "headline": {
+              "en": "Output goes down",
+              "zh": "产出下降"
+            },
+            "explain": {
+              "en": "A negative rate means less output than the prior year.",
+              "zh": "负增长率代表产出低于上一年。"
+            },
+            "marks": [
+              39,
+              64
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -702,7 +882,56 @@
             "zh": "GDP 不等于家庭收入"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Compare two headlines",
+          "zh": "比较两种标题"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "GDP growth",
+              "zh": "GDP 增长"
+            },
+            "headline": {
+              "en": "National output",
+              "zh": "全国总产出"
+            },
+            "explain": {
+              "en": "The forecast describes the economy as a whole.",
+              "zh": "预测说的是整体经济。"
+            },
+            "marks": [
+              44,
+              39
+            ]
+          },
+          {
+            "label": {
+              "en": "My grocery bill",
+              "zh": "我的杂货账单"
+            },
+            "headline": {
+              "en": "Household spending",
+              "zh": "家庭开销"
+            },
+            "explain": {
+              "en": "Your bill can change differently from national GDP.",
+              "zh": "你的账单变化可能与全国 GDP 不同。"
+            },
+            "marks": [
+              61,
+              62
+            ]
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "hook": {
+    "en": "Can GDP rise while growth slows?",
+    "zh": "增长放缓时，经济规模还能变大吗？"
+  }
 }

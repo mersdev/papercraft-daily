@@ -152,7 +152,52 @@
             "zh": "不是目前的电网用量"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Switch the headline lens",
+          "zh": "切换解读角度"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "2028 projection",
+              "zh": "2028年预测"
+            },
+            "headline": {
+              "en": "Industry projection",
+              "zh": "行业预测"
+            },
+            "explain": {
+              "en": "It describes a possible scale, not today’s grid reading.",
+              "zh": "它描述未来的可能规模，不是今天的电网读数。"
+            },
+            "marks": [
+              48,
+              39
+            ]
+          },
+          {
+            "label": {
+              "en": "Power used now",
+              "zh": "当前实际用电"
+            },
+            "headline": {
+              "en": "Needs measured demand",
+              "zh": "需要实测需求"
+            },
+            "explain": {
+              "en": "You need actual power draw to know what’s being used.",
+              "zh": "需要实际负荷数据，才知道用了多少。"
+            },
+            "marks": [
+              48,
+              64
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -284,7 +329,52 @@
             "zh": "吉瓦时衡量能量"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Change the runtime",
+          "zh": "改变运行时长"
+        },
+        "mode": "bar",
+        "options": [
+          {
+            "label": {
+              "en": "1 hour",
+              "zh": "1 小时"
+            },
+            "headline": {
+              "en": "1 kWh used",
+              "zh": "消耗 1 千瓦时"
+            },
+            "explain": {
+              "en": "A 1 kW example appliance running for one hour uses 1 kWh.",
+              "zh": "示例：1 千瓦的电器运行一小时，用电 1 千瓦时。"
+            },
+            "marks": [
+              1,
+              2
+            ]
+          },
+          {
+            "label": {
+              "en": "2 hours",
+              "zh": "2 小时"
+            },
+            "headline": {
+              "en": "2 kWh used",
+              "zh": "消耗 2 千瓦时"
+            },
+            "explain": {
+              "en": "Same power, twice the time, twice the energy.",
+              "zh": "功率相同，时间加倍，用电量也加倍。"
+            },
+            "marks": [
+              2,
+              1
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -421,7 +511,52 @@
             "zh": "冷却也需要用电"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Open the server room",
+          "zh": "看看机房里面"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Computing",
+              "zh": "运算"
+            },
+            "headline": {
+              "en": "Servers produce heat",
+              "zh": "服务器产生热量"
+            },
+            "explain": {
+              "en": "The electricity used for computing ultimately creates heat.",
+              "zh": "运算消耗的电能最终会产生热量。"
+            },
+            "marks": [
+              25,
+              64
+            ]
+          },
+          {
+            "label": {
+              "en": "Cooling",
+              "zh": "冷却"
+            },
+            "headline": {
+              "en": "Cooling draws power too",
+              "zh": "冷却也耗电"
+            },
+            "explain": {
+              "en": "Fans and other cooling equipment move heat away.",
+              "zh": "风扇等冷却设备把热量带走。"
+            },
+            "marks": [
+              54,
+              48
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -562,7 +697,52 @@
             "zh": "地方电网升级"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Move the project sites",
+          "zh": "改变项目分布"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Spread out",
+              "zh": "分散建设"
+            },
+            "headline": {
+              "en": "Loads spread across regions",
+              "zh": "负荷分布到不同地区"
+            },
+            "explain": {
+              "en": "Each connection still depends on the local grid.",
+              "zh": "每个接入点仍要看当地电网条件。"
+            },
+            "marks": [
+              24,
+              57
+            ]
+          },
+          {
+            "label": {
+              "en": "Cluster together",
+              "zh": "集中建设"
+            },
+            "headline": {
+              "en": "Demand lands in one area",
+              "zh": "需求集中在一地"
+            },
+            "explain": {
+              "en": "Local lines or substations may need upgrades.",
+              "zh": "当地线路或变电站可能需要升级。"
+            },
+            "marks": [
+              55,
+              51
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -697,7 +877,56 @@
             "zh": "附近的电网升级"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Look behind the headline",
+          "zh": "看看标题背后"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Capacity on paper",
+              "zh": "纸面容量"
+            },
+            "headline": {
+              "en": "Start with what’s operating",
+              "zh": "先查哪些已经投运"
+            },
+            "explain": {
+              "en": "Announced projects don’t all draw power today.",
+              "zh": "宣布的项目不一定今天已经用电。"
+            },
+            "marks": [
+              70,
+              57
+            ]
+          },
+          {
+            "label": {
+              "en": "Impact on the ground",
+              "zh": "实际影响"
+            },
+            "headline": {
+              "en": "Check local grid readiness",
+              "zh": "查看当地电网准备"
+            },
+            "explain": {
+              "en": "Check actual demand and nearby upgrades.",
+              "zh": "查看实际需求和附近的升级。"
+            },
+            "marks": [
+              35,
+              55
+            ]
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "hook": {
+    "en": "Three gigawatts. Forecast or electricity used?",
+    "zh": "三吉瓦，是预测还是已经用掉的电？"
+  }
 }

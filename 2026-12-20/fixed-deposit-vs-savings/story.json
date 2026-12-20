@@ -142,7 +142,52 @@
             "zh": "上锁罐：定存"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Open a paper jar",
+          "zh": "选一个纸罐"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Savings jar",
+              "zh": "储蓄罐"
+            },
+            "headline": {
+              "en": "Money stays accessible",
+              "zh": "资金较易取用"
+            },
+            "explain": {
+              "en": "You can usually access the money without waiting for maturity.",
+              "zh": "通常不用等到期，就能取用这笔钱。"
+            },
+            "marks": [
+              30,
+              53
+            ]
+          },
+          {
+            "label": {
+              "en": "Fixed-deposit jar",
+              "zh": "定存罐"
+            },
+            "headline": {
+              "en": "Money has a term",
+              "zh": "资金有存期"
+            },
+            "explain": {
+              "en": "You agree to leave it until a set date for the stated terms.",
+              "zh": "按约定日期存满，才有相应的利息条款。"
+            },
+            "marks": [
+              71,
+              53
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -258,7 +303,52 @@
             "zh": "到期日"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Compare the two accounts",
+          "zh": "比较两个账户"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Need it tomorrow",
+              "zh": "明天要用"
+            },
+            "headline": {
+              "en": "Access matters now",
+              "zh": "先考虑取用"
+            },
+            "explain": {
+              "en": "Compare how quickly you can get to the money.",
+              "zh": "先比较钱能多快拿出来。"
+            },
+            "marks": [
+              30,
+              51
+            ]
+          },
+          {
+            "label": {
+              "en": "Can wait a year",
+              "zh": "可以等一年"
+            },
+            "headline": {
+              "en": "Check the maturity date",
+              "zh": "确认到期日"
+            },
+            "explain": {
+              "en": "Compare term, rate and early-withdrawal rules.",
+              "zh": "比较期限、利率和提前支取规则。"
+            },
+            "marks": [
+              70,
+              50
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -389,7 +479,52 @@
             "zh": "相差 RM25"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Change the example rate",
+          "zh": "改变示例利率"
+        },
+        "mode": "bar",
+        "options": [
+          {
+            "label": {
+              "en": "0.5% per year",
+              "zh": "年利率 0.5%"
+            },
+            "headline": {
+              "en": "RM5 interest",
+              "zh": "利息 RM5"
+            },
+            "explain": {
+              "en": "Illustration: RM1,000 for one full year at simple interest.",
+              "zh": "示例：一千令吉存满一年，以单利计算。"
+            },
+            "marks": [
+              5,
+              30
+            ]
+          },
+          {
+            "label": {
+              "en": "3% per year",
+              "zh": "年利率 3%"
+            },
+            "headline": {
+              "en": "RM30 interest",
+              "zh": "利息 RM30"
+            },
+            "explain": {
+              "en": "That’s RM25 more than the lower rate in this example.",
+              "zh": "在这个示例里，比低利率多二十五令吉。"
+            },
+            "marks": [
+              30,
+              5
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -517,7 +652,52 @@
             "zh": "提早提款可能损失利息"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "React to a repair bill",
+          "zh": "应对意外维修费"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Use savings",
+              "zh": "用储蓄"
+            },
+            "headline": {
+              "en": "Usually easier to withdraw",
+              "zh": "通常较容易提款"
+            },
+            "explain": {
+              "en": "Check the access conditions on your account.",
+              "zh": "先确认你的账户提款条件。"
+            },
+            "marks": [
+              38,
+              51
+            ]
+          },
+          {
+            "label": {
+              "en": "Break the deposit",
+              "zh": "提前取定存"
+            },
+            "headline": {
+              "en": "Interest may be reduced",
+              "zh": "利息可能减少"
+            },
+            "explain": {
+              "en": "Early withdrawal terms vary by bank and product.",
+              "zh": "提前支取的条款因银行和产品而异。"
+            },
+            "marks": [
+              64,
+              62
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -652,7 +832,56 @@
             "zh": "提早提款条款"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Sort what matters",
+          "zh": "选择比较重点"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "When can I use it?",
+              "zh": "何时能用？"
+            },
+            "headline": {
+              "en": "Check access first",
+              "zh": "先查取用条件"
+            },
+            "explain": {
+              "en": "Look for the maturity date and early-withdrawal terms.",
+              "zh": "找出到期日和提前支取条款。"
+            },
+            "marks": [
+              51,
+              45
+            ]
+          },
+          {
+            "label": {
+              "en": "What could I earn?",
+              "zh": "可能赚多少？"
+            },
+            "headline": {
+              "en": "Check expected interest",
+              "zh": "查看预期利息"
+            },
+            "explain": {
+              "en": "Compare the same amount and term, not just the headline rate.",
+              "zh": "比相同金额和期限，不只看宣传利率。"
+            },
+            "marks": [
+              51,
+              63
+            ]
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "hook": {
+    "en": "Would you lock up RM1,000 today?",
+    "zh": "今天会把一千令吉锁起来吗？"
+  }
 }

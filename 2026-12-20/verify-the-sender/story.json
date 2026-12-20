@@ -145,7 +145,52 @@
             "zh": "熟悉的对话不等于已确认身份"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Check what you can trust",
+          "zh": "看看什么信息可信"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Recognize the chat",
+              "zh": "认得对话框"
+            },
+            "headline": {
+              "en": "Familiar isn’t verified",
+              "zh": "熟悉不等于已核实"
+            },
+            "explain": {
+              "en": "A familiar chat doesn’t prove who sent the request.",
+              "zh": "熟悉的对话不能证明是谁提出请求。"
+            },
+            "marks": [
+              50,
+              48
+            ]
+          },
+          {
+            "label": {
+              "en": "Verify independently",
+              "zh": "独立核实"
+            },
+            "headline": {
+              "en": "Use a known contact",
+              "zh": "使用已知联系人"
+            },
+            "explain": {
+              "en": "Call a number you already know to confirm.",
+              "zh": "用自己早已知道的号码联系核实。"
+            },
+            "marks": [
+              51,
+              67
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -249,7 +294,52 @@
             "zh": "名字和头像不是身份凭证"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Compare identity clues",
+          "zh": "比较身份线索"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Name and photo",
+              "zh": "名字与头像"
+            },
+            "headline": {
+              "en": "Appearance is not proof",
+              "zh": "外观不是证据"
+            },
+            "explain": {
+              "en": "A recognizable account is not proof of the sender’s identity.",
+              "zh": "认得账号，并不能确认发件人的身份。"
+            },
+            "marks": [
+              42,
+              44
+            ]
+          },
+          {
+            "label": {
+              "en": "A separate call",
+              "zh": "另打电话"
+            },
+            "headline": {
+              "en": "Independent verification",
+              "zh": "独立核实"
+            },
+            "explain": {
+              "en": "Confirm the request directly with the person you know.",
+              "zh": "直接跟认识的人核实这次请求。"
+            },
+            "marks": [
+              66,
+              61
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -357,7 +447,52 @@
             "zh": "不要分享验证码"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Take the pressure off",
+          "zh": "先停一下"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "“Send it now”",
+              "zh": "“现在就转”"
+            },
+            "headline": {
+              "en": "Urgency proves nothing",
+              "zh": "催促不能证明身份"
+            },
+            "explain": {
+              "en": "Don’t send money or share a verification code under pressure.",
+              "zh": "不要在压力下转账或提供验证码。"
+            },
+            "marks": [
+              50,
+              45
+            ]
+          },
+          {
+            "label": {
+              "en": "Pause before paying",
+              "zh": "暂停付款"
+            },
+            "headline": {
+              "en": "Give yourself time to check",
+              "zh": "给自己时间核实"
+            },
+            "explain": {
+              "en": "Use a trusted number instead of one supplied in that chat.",
+              "zh": "用自己信任的号码，不用那条消息里的号码。"
+            },
+            "marks": [
+              50,
+              62
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -474,7 +609,52 @@
             "zh": "核实这一次请求"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Choose where to call",
+          "zh": "选一个号码来源"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Saved contact",
+              "zh": "已存联系人"
+            },
+            "headline": {
+              "en": "Call the known number",
+              "zh": "拨打已知号码"
+            },
+            "explain": {
+              "en": "Ask about that specific payment request.",
+              "zh": "核实这一次付款请求。"
+            },
+            "marks": [
+              36,
+              50
+            ]
+          },
+          {
+            "label": {
+              "en": "Number in the message",
+              "zh": "消息里的号码"
+            },
+            "headline": {
+              "en": "Not an independent check",
+              "zh": "这不是独立核实"
+            },
+            "explain": {
+              "en": "Find a trusted contact instead.",
+              "zh": "另找可信的联系方式。"
+            },
+            "marks": [
+              64,
+              50
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -582,7 +762,52 @@
             "zh": "保留消息和转账记录"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Act after a suspect transfer",
+          "zh": "转账后发现可疑"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Call for help",
+              "zh": "立即求助"
+            },
+            "headline": {
+              "en": "Bank or NSRC 997",
+              "zh": "银行或国家诈骗应对中心 997"
+            },
+            "explain": {
+              "en": "Use an official number to seek help immediately.",
+              "zh": "用官方号码立即求助。"
+            },
+            "marks": [
+              35,
+              44
+            ]
+          },
+          {
+            "label": {
+              "en": "Keep the records",
+              "zh": "保存记录"
+            },
+            "headline": {
+              "en": "Save payment evidence",
+              "zh": "留下转账证据"
+            },
+            "explain": {
+              "en": "Keep the message and transaction details for your report.",
+              "zh": "保存消息和交易详情，方便报案。"
+            },
+            "marks": [
+              62,
+              64
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -697,7 +922,56 @@
             "zh": "先核实"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Run the final check",
+          "zh": "做最后一次检查"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Can’t reach them",
+              "zh": "联系不上"
+            },
+            "headline": {
+              "en": "Hold the payment",
+              "zh": "先别付款"
+            },
+            "explain": {
+              "en": "Wait until you can verify the specific request.",
+              "zh": "等到能核实这一次请求再决定。"
+            },
+            "marks": [
+              49,
+              45
+            ]
+          },
+          {
+            "label": {
+              "en": "Reached them separately",
+              "zh": "已另外联系上"
+            },
+            "headline": {
+              "en": "Ask about this request",
+              "zh": "核实这一次请求"
+            },
+            "explain": {
+              "en": "Confirmation comes before deciding whether to pay.",
+              "zh": "先确认，再决定是否付款。"
+            },
+            "marks": [
+              49,
+              65
+            ]
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "hook": {
+    "en": "A familiar chat. Do you know who is typing?",
+    "zh": "熟悉的对话，真的知道谁在打字吗？"
+  }
 }

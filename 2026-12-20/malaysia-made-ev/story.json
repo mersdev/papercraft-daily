@@ -159,7 +159,52 @@
             "zh": "3 · 组装"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Look beyond the badge",
+          "zh": "不只看产地标签"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Design",
+              "zh": "设计"
+            },
+            "headline": {
+              "en": "Who engineered it?",
+              "zh": "谁设计和开发？"
+            },
+            "explain": {
+              "en": "Design is separate from making parts or assembling the car.",
+              "zh": "设计、零件制造和整车组装是不同环节。"
+            },
+            "marks": [
+              52,
+              38
+            ]
+          },
+          {
+            "label": {
+              "en": "Assembly",
+              "zh": "组装"
+            },
+            "headline": {
+              "en": "Where was it put together?",
+              "zh": "在哪里组装？"
+            },
+            "explain": {
+              "en": "Final assembly doesn’t tell you the origin of every part.",
+              "zh": "组装地不能说明每个零件的产地。"
+            },
+            "marks": [
+              49,
+              69
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -298,7 +343,52 @@
             "zh": "本地设计师和工程师"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Explore the blueprint",
+          "zh": "探索设计图"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Cabin layout",
+              "zh": "车内布局"
+            },
+            "headline": {
+              "en": "Design shapes the cabin",
+              "zh": "设计决定车内布局"
+            },
+            "explain": {
+              "en": "Engineers choose how people and equipment fit inside.",
+              "zh": "工程师要考虑乘员和设备如何安排。"
+            },
+            "marks": [
+              48,
+              43
+            ]
+          },
+          {
+            "label": {
+              "en": "Battery placement",
+              "zh": "电池位置"
+            },
+            "headline": {
+              "en": "Design places the battery",
+              "zh": "设计决定电池摆放"
+            },
+            "explain": {
+              "en": "Where it fits is a design question, not a sourcing claim.",
+              "zh": "电池摆放是设计问题，与零件产地不同。"
+            },
+            "marks": [
+              49,
+              63
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -449,7 +539,52 @@
             "zh": "Perodua 提到车身零件"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Separate pack from cells",
+          "zh": "区分电池包和电芯"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Assembled pack",
+              "zh": "组装的电池包"
+            },
+            "headline": {
+              "en": "Pack assembly",
+              "zh": "电池包组装"
+            },
+            "explain": {
+              "en": "A pack can be assembled locally in this general example.",
+              "zh": "在这个通用示例里，电池包可以在本地组装。"
+            },
+            "marks": [
+              52,
+              54
+            ]
+          },
+          {
+            "label": {
+              "en": "Individual cells",
+              "zh": "单颗电芯"
+            },
+            "headline": {
+              "en": "Cells may come from elsewhere",
+              "zh": "电芯可能来自外地"
+            },
+            "explain": {
+              "en": "This illustrates sourcing, not a claim about the QV-E battery.",
+              "zh": "这是供应链示例，不是对 QV-E 电池来源的断言。"
+            },
+            "marks": [
+              56,
+              43
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -586,7 +721,56 @@
             "zh": "组装地不等于每个零件的产地"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Check what the factory tells you",
+          "zh": "看看工厂位置能说明什么"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Factory location",
+              "zh": "工厂位置"
+            },
+            "headline": {
+              "en": "Where the car comes together",
+              "zh": "整车在哪里组装"
+            },
+            "explain": {
+              "en": "Perodua identifies its Smart Mobility Plant as the production site.",
+              "zh": "Perodua 指出整车在其 Smart Mobility Plant 生产。"
+            },
+            "marks": [
+              60,
+              54
+            ]
+          },
+          {
+            "label": {
+              "en": "Part origins",
+              "zh": "零件产地"
+            },
+            "headline": {
+              "en": "Ask suppliers separately",
+              "zh": "还要查供应商"
+            },
+            "explain": {
+              "en": "The assembly address alone cannot answer this.",
+              "zh": "仅凭组装地址无法得知零件产地。"
+            },
+            "marks": [
+              42,
+              57
+            ]
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "hook": {
+    "en": "“Made in Malaysia.” What does that actually mean?",
+    "zh": "“马来西亚制造”，到底是什么意思？"
+  }
 }

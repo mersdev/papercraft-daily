@@ -175,7 +175,50 @@
             "zh": "新加坡前往马来西亚"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Change the traffic",
+          "zh": "改变车流"
+        },
+        "mode": "queue",
+        "options": [
+          {
+            "label": {
+              "en": "Road moving",
+              "zh": "道路畅通"
+            },
+            "headline": {
+              "en": "1 car",
+              "zh": "1 辆车"
+            },
+            "explain": {
+              "en": "Cars can move once the lane ahead clears.",
+              "zh": "前方有空间，车辆就能继续走。"
+            },
+            "marks": [
+              1
+            ]
+          },
+          {
+            "label": {
+              "en": "Road backed up",
+              "zh": "前方拥堵"
+            },
+            "headline": {
+              "en": "4 cars",
+              "zh": "4 辆车"
+            },
+            "explain": {
+              "en": "The bridge hasn’t changed. The line has.",
+              "zh": "桥没有变长，变长的是车龙。"
+            },
+            "marks": [
+              4
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -334,7 +377,52 @@
             "zh": "队伍增加 4 辆"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Change arrivals",
+          "zh": "改变来车量"
+        },
+        "mode": "bar",
+        "options": [
+          {
+            "label": {
+              "en": "12 arrive",
+              "zh": "来 12 辆"
+            },
+            "headline": {
+              "en": "Queue grows by 4",
+              "zh": "车龙多 4 辆"
+            },
+            "explain": {
+              "en": "Only eight clear in this illustrative minute.",
+              "zh": "示例中，这一分钟只有八辆放行。"
+            },
+            "marks": [
+              12,
+              8
+            ]
+          },
+          {
+            "label": {
+              "en": "6 arrive",
+              "zh": "来 6 辆"
+            },
+            "headline": {
+              "en": "Queue shrinks by 2",
+              "zh": "车龙少 2 辆"
+            },
+            "explain": {
+              "en": "If enough cars are already waiting, eight can still clear.",
+              "zh": "如果仍有足够车辆等候，仍可放行八辆。"
+            },
+            "marks": [
+              6,
+              8
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -536,7 +624,50 @@
             "zh": "车辆往前，车龙往后延伸。"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Build a tailback",
+          "zh": "模拟车龙倒灌"
+        },
+        "mode": "queue",
+        "options": [
+          {
+            "label": {
+              "en": "Lane clears",
+              "zh": "前方疏通"
+            },
+            "headline": {
+              "en": "1 car",
+              "zh": "1 辆车"
+            },
+            "explain": {
+              "en": "The remaining car can roll along the lane.",
+              "zh": "剩下的车辆可以继续向前。"
+            },
+            "marks": [
+              1
+            ]
+          },
+          {
+            "label": {
+              "en": "Lane fills",
+              "zh": "车道堵满"
+            },
+            "headline": {
+              "en": "4 cars",
+              "zh": "4 辆车"
+            },
+            "explain": {
+              "en": "Each car faces forward, but the tail stretches backward.",
+              "zh": "车辆朝前走，车龙却往后延伸。"
+            },
+            "marks": [
+              4
+            ]
+          }
+        ]
+      }
     },
     {
       "title": {
@@ -711,7 +842,56 @@
             "zh": "把排队时间算进去"
           }
         }
-      ]
+      ],
+      "interaction": {
+        "prompt": {
+          "en": "Plan your crossing",
+          "zh": "准备过关"
+        },
+        "mode": "focus",
+        "options": [
+          {
+            "label": {
+              "en": "Check traffic",
+              "zh": "查实时路况"
+            },
+            "headline": {
+              "en": "Compare both crossings",
+              "zh": "比较两个关卡"
+            },
+            "explain": {
+              "en": "Use live Woodlands and Tuas cameras, not the old wait estimate.",
+              "zh": "去看兀兰和大士的实时镜头，别用旧数据。"
+            },
+            "marks": [
+              67,
+              48
+            ]
+          },
+          {
+            "label": {
+              "en": "Get documents ready",
+              "zh": "准备证件"
+            },
+            "headline": {
+              "en": "Pack valid documents",
+              "zh": "备好有效证件"
+            },
+            "explain": {
+              "en": "Check whether you qualify to use a travel QR code.",
+              "zh": "也可以确认是否符合使用通关二维码的条件。"
+            },
+            "marks": [
+              37,
+              46
+            ]
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "hook": {
+    "en": "What makes a short crossing take hours?",
+    "zh": "为什么短短一程可以等上几小时？"
+  }
 }
