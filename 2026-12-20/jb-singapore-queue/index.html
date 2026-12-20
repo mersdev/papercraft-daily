@@ -1,12 +1,85 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#043a31"><title>Why the Causeway queue outlasts the drive | Papercraft by Ying</title><link rel="stylesheet" href="../../brand/theme.css"><link rel="stylesheet" href="../../player/story.css?v=reel2"><script src="../../player/story.js?v=reel2" data-story-rev="reel2" defer></script></head>
-<body class="brand-reading"><main id="story" inert>
-<header><a class="brand-display brand-wordmark-en" href="../" id="brand">PAPERCRAFT BY <span>YING</span></a><div class="tools"><button id="language"></button><button id="sound"></button></div></header>
-<div class="progress" aria-hidden="true"><i id="progress"></i></div>
-<section class="wrap"><div class="chapter"><span id="count"></span><h1 class="brand-display" id="chapter"></h1></div>
-<div class="art" id="art"><img alt="" id="scene-img"><div id="layers"></div><button id="hotspot" aria-expanded="false"></button><div id="explore" hidden></div></div>
-<p class="caption" id="caption" aria-live="polite"></p>
-<nav id="controls"><button id="prev"></button><button id="pause"></button><button id="replay"></button><button id="next" class="accent"></button></nav>
-<p id="media-note" hidden role="status"></p><details id="citations"><summary id="source-label"></summary><ul id="sources"></ul></details>
-</section></main>
-<div class="opening" id="opening" role="dialog" aria-modal="true" aria-labelledby="title"><div class="open-card"><p class="brand-display eyebrow" id="series"></p><h2 class="brand-display" id="title">Papercraft by Ying</h2><p id="summary"></p><button id="open-language"></button><button class="accent" id="with-sound"></button><button id="without-sound"></button><p class="load-error" id="load-error" hidden></p></div></div>
-<audio id="voice" preload="metadata"></audio></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fdf4e9">
+<title>Why does the Causeway queue grow backwards? | Papercraft by Ying</title>
+<link rel="stylesheet" href="../../brand/theme.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:var(--ying-forest);background:var(--ying-cream);font:700 1rem system-ui}
+main{position:relative;margin:auto;width:min(100%,56.25svh);min-width:min(100%,280px)}
+canvas{display:block;width:100%;height:auto;cursor:pointer}
+main:has(aside:not([hidden])){width:min(100%,calc((100svh - 64px)*.5625));min-width:min(100%,248px)}
+aside{position:relative;margin-top:-13%;display:flex;justify-content:center;flex-wrap:wrap;gap:.4rem}
+[hidden]{display:none!important}
+button,a{border:0;border-radius:12px;padding:.5rem .6rem;min-height:44px;color:#fcbe36;background:#043a31;font:inherit;font-size:clamp(.73rem,3.3vw,.9rem);text-decoration:none;display:grid;place-items:center;cursor:pointer}
+:focus-visible{outline:3px solid #b54c15}
+</style>
+</head>
+<body>
+<main>
+<canvas width="1080" height="1920" tabindex="0" role="button" aria-describedby="transcript" aria-label="Pause to see playback options"></canvas>
+<output hidden id="transcript"></output>
+<aside hidden>
+<button id="resume">Play</button><button id="sound">Play with sound</button>
+<button id="lang">中文</button><a id="story" href="./story.html">Full story</a>
+<a id="camera" href="https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/traffic_information/traffic-cameras.html" hidden>Traffic cameras</a>
+</aside>
+</main>
+<audio preload="none" src="audio/reel-en.mp3"></audio>
+<script src="reel-cues.js"></script>
+<script src="reel.js"></script>
+<script>
+const audio=document.querySelector('audio'), menu=document.querySelector('aside');
+const duration=146.04;
+const live=document.querySelector('output');
+let zh=new URL(location.href).searchParams.get('lang')==='zh';
+let playing=false, spoken=false, time=0, start=0, animation;
+const button=id=>document.getElementById(id);
+function controls(){
+  document.documentElement.lang=zh?'zh-Hans':'en';
+  menu.hidden=playing;
+  button('camera').hidden=time<cues[56][0];
+  button('camera').textContent=zh?'路况镜头':'Traffic cameras';
+  button('resume').textContent=time>=duration?(zh?'重播':'Replay'):(zh?'静音播放':'Play silent');
+  button('sound').hidden=zh;
+  button('lang').setAttribute('aria-label',zh?'Switch to English':'切换至中文');
+  button('lang').textContent=zh?'EN':'中文';
+  button('story').textContent=zh?'互动故事':'Full story';
+  canvas.setAttribute('aria-label',playing?(zh?'暂停并查看选项':'Pause for sound and language options'):(zh?'继续播放':'Resume'));
+}
+function tick(now){
+  if(!playing)return;
+  time=spoken?audio.currentTime:Math.min(duration,(now-start)/1000);
+  const cue=frame(time,zh);
+  const line=cues[cue][zh?2:1];
+  if(line!==live.textContent)live.textContent=line;
+  if(time>=duration||spoken&&audio.ended){time=duration;playing=false;controls();return;}
+  animation=requestAnimationFrame(tick);
+}
+function play(sound){
+  if(time>=duration)time=0;
+  spoken=sound;
+  if(spoken){
+    audio.currentTime=time;
+    audio.play().catch(()=>{spoken=false;start=performance.now()-time*1000;});
+  }
+  start=performance.now()-time*1000;
+  playing=true;controls();animation=requestAnimationFrame(tick);
+}
+canvas.onclick=()=>{
+  if(!playing)return play(spoken);
+  cancelAnimationFrame(animation);audio.pause();playing=false;controls();
+};
+canvas.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();canvas.click();}};
+button('resume').onclick=()=>play(false);
+button('sound').onclick=()=>play(true);
+button('lang').onclick=()=>{zh=!zh;spoken=false;controls();live.textContent=cues[frame(time,zh)][zh?2:1];};
+ready.then(()=>{
+  controls();live.textContent=cues[frame(0,zh)][zh?2:1];
+  if(location.hash==='#preview'&&!matchMedia('(prefers-reduced-motion: reduce)').matches)play(false);
+});
+</script>
+</body></html>

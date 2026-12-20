@@ -384,6 +384,7 @@
           "zh": "改变来车量"
         },
         "mode": "bar",
+        "rowLabels": {"en": ["arrive", "clear"], "zh": ["辆到达", "辆放行"]},
         "options": [
           {
             "label": {

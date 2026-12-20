@@ -163,6 +163,11 @@ function paintLab(reset=false){
     for(const [i,n] of selected.marks.entries()){
       const lane=el('div','chart-lane'),fill=el('span','chart-fill');
       fill.style.setProperty('--amount',(n/max*100)+'%');fill.style.setProperty('--order',String(i));
+      if(demo.rowLabels){
+        lane.dataset.count=n+' '+loc(demo.rowLabels)[i];
+        fill.style.setProperty('--car-width',(100/n)+'%');
+        fill.style.setProperty('--ratio',String(n*1.8));
+      }
       fill.textContent=String(n);lane.append(fill);chart.append(lane);
     }
     visual.append(chart);
