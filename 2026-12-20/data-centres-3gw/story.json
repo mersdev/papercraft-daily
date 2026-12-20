@@ -1,0 +1,171 @@
+{
+  "title": {
+    "en": "What if Malaysia’s data centres top 3 GW?",
+    "zh": "如果马来西亚数据中心容量突破3吉瓦？"
+  },
+  "summary": {
+    "en": "A hypothetical based on a 2028 industry forecast. Follow the power from server racks to the local grid, and see why capacity and electricity use are different numbers.",
+    "zh": "根据一项2028年行业预测展开的假设情景。从服务器机柜看到本地电网，弄清容量和实际用电为什么是两个数字。"
+  },
+  "sources": [
+    {
+      "title": "MARC Ratings · MMBS 2026 conference release (17 Dec 2026)",
+      "url": "https://www.marc.com.my/latestmarc/mmbs-2026-bankable-renewable-energy-projects-critical-to-financing-malaysias-energy-transition/",
+      "note": "Primary forecast: operations projected to grow 2.4× in capacity, adding approximately 1.9 GW by 2028. Not a current measurement."
+    },
+    {
+      "title": "Bernama · MARC’s 3 GW forecast (17 Dec 2026)",
+      "url": "https://www.bernama.com/en/news.php?id=2649251",
+      "note": "Conference reporting attributes the explicit above-3-GW threshold to the MARC Ratings economist."
+    },
+    {
+      "title": "International Energy Agency · Energy demand from AI",
+      "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai",
+      "note": "Considers IT equipment, cooling, energy demand and electricity-system effects."
+    },
+    {
+      "title": "Tenaga Nasional Berhad · Green Lane Pathway",
+      "url": "https://www.tnb.com.my/announcements/tnb-establishes-exclusive-green-lane-pathway",
+      "note": "Primary example of electricity-connection coordination, not a claim about changes to bills."
+    }
+  ],
+  "scenes": [
+    {
+      "title": {
+        "en": "One big number",
+        "zh": "一个大数字"
+      },
+      "caption": {
+        "en": "What if Malaysia’s data centres topped three gigawatts? That was an industry projection from MARC Ratings for twenty twenty-eight, not a reading from the grid today. The useful question is what that amount of capacity could mean if the projects are actually built and switched on.",
+        "zh": "如果马来西亚数据中心容量突破三吉瓦，会怎样？这是马来西亚评级机构对二零二八年的行业预测，不是今天电网的实测数据。真正值得问的是：如果这些项目建成、开始运行，这么大的容量意味着什么？"
+      },
+      "explore": {
+        "en": "MARC projected roughly 1.9 GW in capacity additions. A projection can shift if projects are delayed or installed in phases.",
+        "zh": "马来西亚评级机构预计将新增约一点九吉瓦容量。项目如果延期或分批投运，结果可能与预测不同。"
+      },
+      "label": {
+        "en": "2028 projection",
+        "zh": "2028年预测"
+      },
+      "art": "assets/server.webp",
+      "audio": {
+        "en": "audio/01-en.mp3",
+        "zh": "audio/01-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "Capacity is not use",
+        "zh": "容量不等于用量"
+      },
+      "caption": {
+        "en": "Think of a kettle. Its power rating tells you how fast it can use electricity while it’s running, not how much it uses in a day. Gigawatts measure power. Gigawatt-hours measure energy over time. Unused capacity doesn’t become electricity consumed just because it appears in a headline.",
+        "zh": "想想家里的电水壶。额定功率告诉你，它运行时用电有多快，不代表它一天用了多少电。吉瓦是功率单位，吉瓦时则衡量一段时间内的用电量。新闻里写了多少容量，不代表这些电已经用掉了。"
+      },
+      "explore": {
+        "en": "A steady 1 GW for 1 hour uses 1 GWh. Running at half that power for the same hour uses 0.5 GWh. These are examples, not Malaysian measurements.",
+        "zh": "如果以一吉瓦的功率持续运行一小时，就会用掉一吉瓦时的电。功率减半，运行同样一小时，用电量就是零点五吉瓦时。这只是示例，不是马来西亚的实测数据。"
+      },
+      "label": {
+        "en": "GW ≠ GWh",
+        "zh": "吉瓦 ≠ 吉瓦时"
+      },
+      "art": "assets/home.webp",
+      "audio": {
+        "en": "audio/02-en.mp3",
+        "zh": "audio/02-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "The machines need cooling",
+        "zh": "服务器也要散热"
+      },
+      "caption": {
+        "en": "Now look inside the data centre. The servers do the computing and release heat. Cooling equipment uses power to carry that heat away. So the electricity needed by the whole building is more than the servers alone use. How much more depends on how the site is designed and operated.",
+        "zh": "现在看看数据中心里面。服务器负责运算，也会产生热量。冷却设备需要用电，把这些热量带走。所以，整座建筑的用电量比服务器本身更高。多出多少，要看数据中心怎么设计、怎么运行。"
+      },
+      "explore": {
+        "en": "Cooling, power conversion and other supporting systems help explain why analysts distinguish IT load from total facility demand.",
+        "zh": "冷却、供电转换等配套系统也要用电，所以分析时要区分信息技术设备负载和整座设施的用电需求。"
+      },
+      "label": {
+        "en": "Cooling takes power too",
+        "zh": "冷却也要用电"
+      },
+      "art": "assets/fan.webp",
+      "audio": {
+        "en": "audio/03-en.mp3",
+        "zh": "audio/03-zh.mp3"
+      },
+      "layers": [
+        {
+          "src": "assets/server.webp",
+          "x": 22,
+          "y": 69,
+          "w": 23
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Where the load lands",
+        "zh": "用电需求落在哪里？"
+      },
+      "caption": {
+        "en": "Where and when projects turn on also matters. Five sites spread across regions are different from five sites connecting around the same substation. When large loads cluster, the utility may need to strengthen local lines and substations. A national capacity figure alone can’t tell us which areas need work.",
+        "zh": "项目在何处、何时投运，也很重要。五个项目分布在不同地区，和五个项目集中接入同一座变电站，情况不一样。当大规模用电需求集中在一个地方，电力公司可能需要加强当地的线路和变电站。只看全国容量，无法判断哪些地方需要升级。"
+      },
+      "explore": {
+        "en": "Ask whether the proposed connection can serve the load in that location and on that timeline. A nationwide headline doesn’t answer either question.",
+        "zh": "要看拟建的电网接入点，能否在那个地点按时满足用电需求。全国数据回答不了这两个问题。"
+      },
+      "label": {
+        "en": "Local grid capacity",
+        "zh": "本地电网容量"
+      },
+      "art": "assets/substation.webp",
+      "audio": {
+        "en": "audio/04-en.mp3",
+        "zh": "audio/04-zh.mp3"
+      },
+      "layers": [
+        {
+          "src": "assets/server.webp",
+          "x": 25,
+          "y": 67,
+          "w": 20
+        },
+        {
+          "src": "assets/home.webp",
+          "x": 74,
+          "y": 70,
+          "w": 27
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What to watch next",
+        "zh": "接下来该看什么？"
+      },
+      "caption": {
+        "en": "So when you see three gigawatts in a headline, look for three other details. How much is operating? What is it drawing? What grid upgrades are ready nearby? Those answers tell you more about the real impact in Malaysia than the capacity headline does on its own.",
+        "zh": "所以下次看到三吉瓦的标题，可以多问三个问题：有多少容量已经投运？实际用了多少电？附近的电网升级准备好了吗？这些答案，比单看一个容量数字，更能说明马来西亚实际会受到什么影响。"
+      },
+      "explore": {
+        "en": "This hypothetical does not predict a blackout or a change to household bills. Those outcomes depend on planning, connections, investment and tariff decisions.",
+        "zh": "这是假设情景，不是在预测停电或家庭电费变化。实际情况还取决于规划、接入工程、投资和电价政策。"
+      },
+      "label": {
+        "en": "Operating · Use · Grid",
+        "zh": "投运 · 用电 · 电网"
+      },
+      "art": "assets/neighbourhood.webp",
+      "audio": {
+        "en": "audio/05-en.mp3",
+        "zh": "audio/05-zh.mp3"
+      }
+    }
+  ]
+}

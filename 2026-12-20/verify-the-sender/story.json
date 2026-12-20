@@ -1,0 +1,232 @@
+{
+  "title": {
+    "en": "Before You Pay, Make One Call",
+    "zh": "转账前，先打一通电话"
+  },
+  "summary": {
+    "en": "A familiar WhatsApp chat is not proof of who sent a money request. One independent callback can change what you do next.",
+    "zh": "熟悉的 WhatsApp 对话，不代表借钱的人就是你认识的那位。用原本就知道的号码回拨，先核实再决定。"
+  },
+  "sources": [
+    {
+      "title": "WhatsApp Help Center · About suspicious messages and scams",
+      "url": "https://faq.whatsapp.com/2286952358121083/",
+      "note": "Platform guidance on confirming a sender through a call."
+    },
+    {
+      "title": "Royal Malaysia Police · Fraudsters impersonating acquaintances",
+      "url": "https://www.rmp.gov.my/news-detail/2022/10/17/besmartstayalert-letsfightscammertogether-posting-pilihan-scam-alert-awas-sindiket-menyamar-sebagai-kenalan",
+      "note": "Malaysian public warning about supposed friends asking to borrow money in messaging apps."
+    },
+    {
+      "title": "Bank Negara Malaysia · Scams and Fraud",
+      "url": "https://www.bnm.gov.my/financial-consumers/scams-and-fraud/",
+      "note": "Official Malaysian resources and the NSRC 997 hotline."
+    },
+    {
+      "title": "CyberSecurity Malaysia · MyCERT year-end advisory",
+      "url": "https://mycert.org.my/portal/details?id=ca64a344-1e39-4a7e-a908-37671041526e&menu=431fab9c-d24c-4a27-ba93-e92edafdefa5",
+      "note": "19 December 2026 year-end context, not evidence of a specific WhatsApp scam spike."
+    }
+  ],
+  "scenes": [
+    {
+      "title": {
+        "en": "A familiar chat",
+        "zh": "熟悉的对话"
+      },
+      "caption": {
+        "en": "Would you send money because the WhatsApp chat looks familiar? Imagine a friend asking for an urgent transfer. You recognize the chat, but that does not tell you who made the request.",
+        "zh": "WhatsApp 对话看起来很熟悉，你就会转账吗？想象一下，一位朋友发来消息，说急着用钱。你认识这个对话框，却不一定知道是谁发出了请求。"
+      },
+      "explore": {
+        "en": "The illustration is fictional. The lesson is not to inspect the artwork for clues; it’s to confirm the person outside the chat.",
+        "zh": "这里的对话是虚构示例。重点不是靠截图找破绽，而是离开原对话，确认是谁在联系你。"
+      },
+      "label": {
+        "en": "Tap the chat",
+        "zh": "点开消息"
+      },
+      "art": "assets/phone.webp",
+      "layers": [
+        {
+          "src": "assets/chat.webp",
+          "x": 64,
+          "y": 36,
+          "w": 34
+        }
+      ],
+      "audio": {
+        "en": "audio/ch1-en.mp3",
+        "zh": "audio/ch1-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "A message is not an ID",
+        "zh": "消息不是身份证"
+      },
+      "caption": {
+        "en": "A real account can be misused. So even an existing conversation may not prove who is typing right now. A familiar name, a profile picture, and a convincing message are not enough.",
+        "zh": "真实的账号也可能被他人滥用。所以，即使是原有的对话，也不能证明现在打字的人是谁。熟悉的名字、头像和看似可信的消息，都不够。"
+      },
+      "explore": {
+        "en": "A message can look ordinary even when the sender is not the person you think. Do not rely on spelling mistakes or odd wording.",
+        "zh": "有问题的消息也可能写得很自然。不要只靠错别字或奇怪的措辞来判断。"
+      },
+      "label": {
+        "en": "Tap the message cards",
+        "zh": "点开消息卡"
+      },
+      "art": "assets/chat.webp",
+      "layers": [
+        {
+          "src": "assets/chat.webp",
+          "x": 32,
+          "y": 60,
+          "w": 33
+        },
+        {
+          "src": "assets/lock.webp",
+          "x": 75,
+          "y": 58,
+          "w": 24
+        }
+      ],
+      "audio": {
+        "en": "audio/ch2-en.mp3",
+        "zh": "audio/ch2-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "Pause the transfer",
+        "zh": "先别转账"
+      },
+      "caption": {
+        "en": "Stop before sending any money. Do not use a link or phone number supplied by that message, and never share a verification code. Urgency does not make the request more trustworthy.",
+        "zh": "转账前先停一下。不要点击那条消息里的链接，也不要拨打它提供的号码。验证码不能发给任何人。对方催得再急，也不代表请求更可信。"
+      },
+      "explore": {
+        "en": "If the chat asks for money, a code, or a new account number, pause and verify before doing anything.",
+        "zh": "如果对话要求你转账、提供验证码，或者换一个收款账号，先停下来核实。"
+      },
+      "label": {
+        "en": "Tap pause",
+        "zh": "点一下暂停"
+      },
+      "art": "assets/pause.webp",
+      "layers": [
+        {
+          "src": "assets/phone.webp",
+          "x": 75,
+          "y": 48,
+          "w": 30
+        }
+      ],
+      "audio": {
+        "en": "audio/ch3-en.mp3",
+        "zh": "audio/ch3-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "Call independently",
+        "zh": "用已知号码回拨"
+      },
+      "caption": {
+        "en": "Open your own contacts and call a number you already know belongs to your friend. Ask whether they made that specific request. If you cannot reach them, do not send the money yet.",
+        "zh": "打开自己的通讯录，拨打你早就知道是那位朋友的号码。直接问，这笔钱是不是他们本人要的。如果暂时联系不上，就先别转。"
+      },
+      "explore": {
+        "en": "For a business, use the number on its official website or app, not contact details sent in the chat.",
+        "zh": "如果对方自称是商家或机构，请从官方网页或应用查找号码，不要用消息里提供的联系方式。"
+      },
+      "label": {
+        "en": "Tap the address book",
+        "zh": "点开通讯录"
+      },
+      "art": "assets/contacts.webp",
+      "layers": [
+        {
+          "src": "assets/handset.webp",
+          "x": 72,
+          "y": 58,
+          "w": 29
+        }
+      ],
+      "audio": {
+        "en": "audio/ch4-en.mp3",
+        "zh": "audio/ch4-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "Already paid?",
+        "zh": "已经转账了？"
+      },
+      "caption": {
+        "en": "If you think you’ve already paid a scammer, contact your bank’s fraud hotline or Malaysia’s National Scam Response Centre at nine nine seven immediately. Keep the message and transfer details for your report.",
+        "zh": "如果怀疑钱已经转给了骗子，请立即联系银行的反诈骗热线，或拨打马来西亚国家诈骗应对中心的热线九九七。保留聊天记录和转账资料，方便报案。"
+      },
+      "explore": {
+        "en": "Use your bank’s official app, website, or the number on the back of your card. Quick reporting does not guarantee recovery.",
+        "zh": "通过银行的官方应用、官网，或银行卡背面的号码联系银行。及时报告并不保证能追回款项。"
+      },
+      "label": {
+        "en": "Tap the phone",
+        "zh": "点击电话"
+      },
+      "art": "assets/handset.webp",
+      "layers": [
+        {
+          "src": "assets/lock.webp",
+          "x": 70,
+          "y": 53,
+          "w": 29
+        }
+      ],
+      "audio": {
+        "en": "audio/ch5-en.mp3",
+        "zh": "audio/ch5-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "Remember three steps",
+        "zh": "记住三个步骤"
+      },
+      "caption": {
+        "en": "Pause the payment. Call a number you already trust. Verify the request before deciding what to do. That one independent check is more useful than staring harder at the same message.",
+        "zh": "先停下转账。再拨打你原本就信任的号码。确认是不是本人提出的请求，然后再决定怎么做。这个独立核实的步骤，比反复盯着同一条消息更有用。"
+      },
+      "explore": {
+        "en": "Ask a family member to practise this with you: if either of you receives an unusual money request, which number do you call?",
+        "zh": "可以和家人演练一次：如果有人收到不寻常的转账请求，你们会拨打哪个号码？"
+      },
+      "label": {
+        "en": "Tap to review",
+        "zh": "点击复习"
+      },
+      "art": "assets/lock.webp",
+      "layers": [
+        {
+          "src": "assets/pause.webp",
+          "x": 27,
+          "y": 57,
+          "w": 23
+        },
+        {
+          "src": "assets/handset.webp",
+          "x": 73,
+          "y": 57,
+          "w": 23
+        }
+      ],
+      "audio": {
+        "en": "audio/ch6-en.mp3",
+        "zh": "audio/ch6-zh.mp3"
+      }
+    }
+  ]
+}

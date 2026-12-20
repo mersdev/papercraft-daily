@@ -1,0 +1,175 @@
+{
+  "title": {
+    "en": "Why the Causeway queue outlasts the drive",
+    "zh": "为什么过新柔长堤，排队比开车还久？"
+  },
+  "summary": {
+    "en": "A short drive can still mean a long border wait. A paper Causeway shows why cars stack up and what to check before leaving.",
+    "zh": "路程不长，过关却能排上很久。用一座纸艺长堤，看车龙如何形成，以及出发前该查什么。"
+  },
+  "sources": [
+    {
+      "title": "The Star / The Straits Times · 19 December 2026",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/19/expect-two-hour-wait-or-longer-at-woodlands-checkpoint-singapore",
+      "note": "Reports ICA’s 2+ hour morning warning for travel from Singapore towards Malaysia. Not a live estimate."
+    },
+    {
+      "title": "ICA · Year-end land checkpoint advisory",
+      "url": "https://www.ica.gov.sg/about-ica/news-and-publications/media-room/heavy-traffic-expected-at-land-checkpoints-during-year-end-school-holidays--travellers-reminded-to-check-their-passports-and-qr-codes",
+      "note": "Official holiday travel guidance and traffic update channels."
+    },
+    {
+      "title": "ICA · QR code clearance rules",
+      "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/travel-by-road/qr-code-for-immigration-clearance-at-land-checkpoints",
+      "note": "Document and eligibility guidance. The animation’s example numbers are illustrative."
+    },
+    {
+      "title": "LTA · Woodlands and Tuas traffic cameras",
+      "url": "https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/traffic_information/traffic-cameras.html",
+      "note": "Official source for current conditions; this story is a historical example."
+    }
+  ],
+  "scenes": [
+    {
+      "title": {
+        "en": "A short road, a long wait",
+        "zh": "短短一段路，为什么等这么久？"
+      },
+      "caption": {
+        "en": "A short road. A two-hour queue. How can both be true? On the morning of December nineteenth, The Star reported that motorists going from Singapore into Malaysia through Woodlands were warned of a two-hour wait or more. That was a snapshot of one direction at one time, not today’s travel time.",
+        "zh": "路不长，怎么要排两个小时？十二月十九日早上，《星报》报道，从新加坡经兀兰开往马来西亚的驾驶者，当时可能要排队两小时或更久。这个数字只代表当天早上的一个方向，不是现在的通关时间。"
+      },
+      "explore": {
+        "en": "That warning applied to the Woodlands departure queue heading north into Malaysia, not to all crossings or the opposite direction.",
+        "zh": "当时的提醒是指从兀兰出境、北上进入马来西亚的车龙，不代表所有关卡和反方向的车况。"
+      },
+      "label": {
+        "en": "Singapore to Malaysia",
+        "zh": "新加坡前往马来西亚"
+      },
+      "art": "assets/causeway.webp",
+      "layers": [
+        {
+          "src": "assets/car.webp",
+          "x": 38,
+          "y": 58,
+          "w": 12
+        }
+      ],
+      "audio": {
+        "en": "audio/01-en.mp3",
+        "zh": "audio/01-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "Two different speeds",
+        "zh": "到达速度和通关速度"
+      },
+      "caption": {
+        "en": "The drive is only one part of crossing the border. Cars can arrive in waves, but the checkpoints can only clear so many at once. Here’s a simple example. If twelve cars join in a minute and eight clear in that minute, four more cars are left waiting. The numbers are invented. The mechanism is real. Tap the checkpoint to see what changes when arrivals ease.",
+        "zh": "开车过海峡只是过境的一部分。车子可以一窝蜂地来，但关卡每分钟只能处理一定数量。举个简单的例子：一分钟来了十二辆车，只放行八辆，队伍就多了四辆。数字是为了示意，但排队原理是真的。点一下关卡，看看来车减少时会怎样。"
+      },
+      "explore": {
+        "en": "If only six cars arrive next minute and eight can clear, the queue shrinks by two, provided eight vehicles are present. These are example rates, not measured traffic.",
+        "zh": "如果下一分钟只来六辆，仍可放行八辆，而且现场有足够的车，那么队伍就少了两辆。这是示意，不是实测车流。"
+      },
+      "label": {
+        "en": "12 arrive, 8 clear",
+        "zh": "到达十二辆，放行八辆"
+      },
+      "art": "assets/checkpoint.webp",
+      "layers": [
+        {
+          "src": "assets/car.webp",
+          "x": 33,
+          "y": 69,
+          "w": 16
+        },
+        {
+          "src": "assets/car.webp",
+          "x": 47,
+          "y": 70,
+          "w": 16
+        }
+      ],
+      "audio": {
+        "en": "audio/02-en.mp3",
+        "zh": "audio/02-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "The queue spills back",
+        "zh": "车龙会倒灌"
+      },
+      "caption": {
+        "en": "There is a checkpoint on each side. If the road ahead fills up, cars have nowhere to go, even after the first checkpoint lets them through. That backup can spread in the opposite direction to the cars, all the way to the approach road. That is called a tailback. Singapore’s immigration authority said that the Woodlands departure tailback from Malaysia subsided later that evening.",
+        "zh": "两边都有边检站。前方一旦堵满，就算第一道关卡放行了，车子也没有地方往前开。车子往前走，车龙却往后延，甚至会退到进关前的道路。这就是拥堵倒灌。新加坡移民与关卡局表示，当天晚一点，从马来西亚一侧延伸到兀兰出境方向的车龙已经消退。"
+      },
+      "explore": {
+        "en": "Traffic can move forwards while congestion spreads backwards. A wider approach road alone cannot create room further ahead.",
+        "zh": "车辆可以向前移动，但堵塞却向后蔓延。只把进关前的路拓宽，并不能让前方立刻腾出空间。"
+      },
+      "label": {
+        "en": "Tailback",
+        "zh": "拥堵倒灌"
+      },
+      "art": "assets/causeway.webp",
+      "layers": [
+        {
+          "src": "assets/car.webp",
+          "x": 27,
+          "y": 63,
+          "w": 12
+        },
+        {
+          "src": "assets/car.webp",
+          "x": 39,
+          "y": 58,
+          "w": 12
+        },
+        {
+          "src": "assets/car.webp",
+          "x": 51,
+          "y": 53,
+          "w": 12
+        },
+        {
+          "src": "assets/car.webp",
+          "x": 64,
+          "y": 47,
+          "w": 12
+        }
+      ],
+      "audio": {
+        "en": "audio/03-en.mp3",
+        "zh": "audio/03-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "Plan for the crossing",
+        "zh": "把通关时间也算进去"
+      },
+      "caption": {
+        "en": "Going across for work or for a weekend in Johor? Look up current conditions for both Woodlands and Tuas before leaving, and leave a buffer. Keep valid travel documents ready. If eligible, prepare MyICA’s travel QR code, but quicker clearance for one car is not a promise of a quicker trip. The useful distinction: moving time depends on distance and speed. Border time includes the time spent waiting for everyone ahead.",
+        "zh": "不论是过境上班，还是周末到新山，出门前先查看兀兰和大士的实时路况，并多预留一点时间。备好有效证件。符合条件的话，可以先准备新加坡移民与关卡局的通关二维码。不过，一辆车通关更快，不代表全程一定更快。记住这个区别：开车时间看距离和车速。过关时间，还要算上前面所有车辆的排队时间。"
+      },
+      "explore": {
+        "en": "Use the current traffic link and QR eligibility guidance in Sources. The December example is not a live wait estimate.",
+        "zh": "请使用资料来源里的实时路况和二维码使用资格链接，不要把十二月的例子当作即时等候时间。"
+      },
+      "label": {
+        "en": "Check live conditions",
+        "zh": "查看实时路况"
+      },
+      "art": "assets/passport.webp",
+      "layers": [],
+      "audio": {
+        "en": "audio/04-en.mp3",
+        "zh": "audio/04-zh.mp3"
+      }
+    }
+  ]
+}

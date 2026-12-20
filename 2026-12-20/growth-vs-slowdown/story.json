@@ -1,0 +1,202 @@
+{
+  "title": {
+    "en": "Growing, Just More Slowly",
+    "zh": "经济还在涨，为什么说放缓？"
+  },
+  "summary": {
+    "en": "A paper staircase makes sense of Malaysia’s growth forecast: a shorter step can still take the economy higher.",
+    "zh": "用一段纸楼梯，拆解马来西亚的经济预测：步子变小，不等于往下走。"
+  },
+  "sources": [
+    {
+      "title": "Bernama · IMF mission outlook, 18 December 2026",
+      "url": "https://www.bernama.com/en/news.php?id=2649761",
+      "note": "Reports the December IMF mission chief’s projections of 5.4% for 2026 and around 4.6% for 2027. These are forecasts, not outcomes."
+    },
+    {
+      "title": "IMF · Gross Domestic Product: An Economy’s All",
+      "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/gross-domestic-product-gdp",
+      "note": "Definition of GDP, real versus nominal output, and why GDP does not measure overall well-being."
+    },
+    {
+      "title": "Department of Statistics Malaysia · GDP 2025",
+      "url": "https://www.dosm.gov.my/portal-main/release-content/gross-domestic-product-2025",
+      "note": "Official historical context: real GDP grew 5.2% in 2025. The 100-point staircase is an illustration, not an official index."
+    }
+  ],
+  "scenes": [
+    {
+      "title": {
+        "en": "Still climbing",
+        "zh": "还在往上走"
+      },
+      "caption": {
+        "en": "How can an economy get bigger while growth gets smaller? In its December mission outlook, as reported by Bernama, the IMF projected that Malaysia’s economy would grow by 5.4 percent in 2026, then around 4.6 percent in 2027. Both rates are positive. To see what that means, picture a staircase.",
+        "zh": "经济变大，增速却变小，怎么可能？据马新社报道，国际货币基金组织在十二月的考察展望中，预计马来西亚经济在二零二六年增长百分之五点四，二零二七年增长约百分之四点六。两个数字都是正的。我们用一段楼梯来看看。"
+      },
+      "explore": {
+        "en": "The two forecasts are 0.8 percentage points apart. That is a difference in growth rates, not a 0.8 percent fall in GDP.",
+        "zh": "两个预测增速相差零点八个百分点。这是增长率的差，不代表国内生产总值跌了百分之零点八。"
+      },
+      "label": {
+        "en": "5.4% → about 4.6%",
+        "zh": "5.4% → 约 4.6%"
+      },
+      "art": "assets/step-jade.webp",
+      "layers": [
+        {
+          "src": "assets/step-gold.webp",
+          "x": 30,
+          "y": 72,
+          "w": 43
+        },
+        {
+          "src": "assets/owl.webp",
+          "x": 67,
+          "y": 32,
+          "w": 22
+        }
+      ],
+      "audio": {
+        "en": "audio/01-en.mp3",
+        "zh": "audio/01-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "Height versus pace",
+        "zh": "高度和速度"
+      },
+      "caption": {
+        "en": "The height is the size of the economy. GDP measures the value of final goods and services produced here. Real GDP adjusts for changes in prices, so we can compare how much the economy actually produces. Growth is the percentage change in that output from one year to the next.",
+        "zh": "楼梯的高度代表经济规模。国内生产总值，也就是 GDP，衡量本地生产的最终商品和服务的价值。实际 GDP 排除价格变动，方便我们比较经济到底多生产了多少。增长率，就是这个产出比上一年多了或少了百分之多少。"
+      },
+      "explore": {
+        "en": "If a kopitiam serves the same number of coffees but raises its prices, its sales in ringgit can rise without serving more coffee. That illustrates why real GDP adjusts for prices.",
+        "zh": "如果咖啡店只涨价、卖出的咖啡杯数没变，它以令吉计算的销售额可以增加，卖出的咖啡却没有变多。这就是要把价格变动扣开的原因。"
+      },
+      "label": {
+        "en": "Real GDP = output, adjusted for prices",
+        "zh": "实际 GDP：排除价格变动的产出"
+      },
+      "art": "assets/kopitiam.webp",
+      "layers": [
+        {
+          "src": "assets/factory.webp",
+          "x": 74,
+          "y": 68,
+          "w": 37
+        }
+      ],
+      "audio": {
+        "en": "audio/02-en.mp3",
+        "zh": "audio/02-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "Try the paper staircase",
+        "zh": "算一算纸楼梯"
+      },
+      "caption": {
+        "en": "Start the index at 100. A rise of 5.4 percent takes it to 105.4. Now grow that new level by 4.6 percent. It reaches about 110.25. The second step is shorter, but the staircase still goes up. These are example index points, not actual GDP in ringgit.",
+        "zh": "把起点设成一百。第一年增长百分之五点四，走到一百零五点四。第二年要用这个新数字作起点，再增加百分之四点六，就走到约一百一十点二五。第二步较小，但人还是往上走。这里是演示用的指数，不是令吉金额。"
+      },
+      "explore": {
+        "en": "The new base matters. 105.4 × 1.046 = 110.2484, so the second step adds about 4.85 index points. Don’t add 4.6 directly to 105.4.",
+        "zh": "第二年的基数不同。105.4 × 1.046 = 110.2484，所以第二步增加约 4.85 个指数点。不能直接把 4.6 加到 105.4。"
+      },
+      "label": {
+        "en": "100 → 105.4 → 110.25",
+        "zh": "100 → 105.4 → 110.25"
+      },
+      "art": "assets/step-jade.webp",
+      "layers": [
+        {
+          "src": "assets/step-gold.webp",
+          "x": 30,
+          "y": 73,
+          "w": 44
+        },
+        {
+          "src": "assets/owl.webp",
+          "x": 67,
+          "y": 30,
+          "w": 20
+        }
+      ],
+      "audio": {
+        "en": "audio/03-en.mp3",
+        "zh": "audio/03-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "A slowdown is not a fall",
+        "zh": "放缓不等于下跌"
+      },
+      "caption": {
+        "en": "A smaller positive rate means output is still rising. A negative annual rate would mean output is lower than the year before. Read the sign first, and then compare the size of the numbers. That tells you whether the economy stepped down, or just took a smaller step up.",
+        "zh": "只要增长率还是正的，全年产出就比上一年高。如果全年增长率是负数，产出才比上一年低。先看正负号，再比较数字大小。这样就能分清，经济到底往下走了一步，还是往上走，只是步子变小。"
+      },
+      "explore": {
+        "en": "Zero percent annual growth means the annual output level did not change. It does not mean output fell or that people stopped producing things.",
+        "zh": "全年增速为零，表示总产出和上一年持平。它不代表产出下跌，也不代表大家停止生产。"
+      },
+      "label": {
+        "en": "Positive up. Negative down.",
+        "zh": "正增长往上。负增长往下。"
+      },
+      "art": "assets/step-gold.webp",
+      "layers": [
+        {
+          "src": "assets/step-jade.webp",
+          "x": 74,
+          "y": 68,
+          "w": 28
+        }
+      ],
+      "audio": {
+        "en": "audio/04-en.mp3",
+        "zh": "audio/04-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "What the headline can’t tell you",
+        "zh": "标题没告诉你的事"
+      },
+      "caption": {
+        "en": "The IMF expected growth to ease after unusually strong export growth. That’s a forecast and it can change. And national GDP isn’t your grocery bill or your paycheque. Next time a headline says growth is slowing, ask: is output falling, or is it still rising at a slower pace?",
+        "zh": "国际货币基金组织预计，在出口经历一段特别强劲的增长之后，整体增速将放缓。那只是预测，之后可能改变。全国 GDP 也不是你的买菜账单或薪水。下次看到经济放缓的标题，先问一句：产出变少了，还是依然增加，只是速度变慢？"
+      },
+      "explore": {
+        "en": "To see how households are doing, check measures such as consumer prices and earnings separately. Real GDP answers a different question: how overall production is changing.",
+        "zh": "想知道家庭的经济状况，要另外看消费价格和工资等指标。实际 GDP 回答的是另一个问题：整体生产发生了什么变化。"
+      },
+      "label": {
+        "en": "Forecast ≠ outcome",
+        "zh": "预测不等于结果"
+      },
+      "art": "assets/papers.webp",
+      "layers": [
+        {
+          "src": "assets/factory.webp",
+          "x": 25,
+          "y": 67,
+          "w": 28
+        },
+        {
+          "src": "assets/owl.webp",
+          "x": 74,
+          "y": 62,
+          "w": 21
+        }
+      ],
+      "audio": {
+        "en": "audio/05-en.mp3",
+        "zh": "audio/05-zh.mp3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "title": {
+    "en": "Fixed deposit vs savings: what’s the trade-off?",
+    "zh": "定期存款还是储蓄？高利息换来什么？"
+  },
+  "summary": {
+    "en": "Two paper jars make the trade-off clear: interest matters, but so does when you can get to your money. The RM1,000 example is fictional, not a bank offer or personalised advice.",
+    "zh": "用两个纸存钱罐看懂取舍：不只要看利息，也要看什么时候能用钱。一千令吉的算例是虚构示范，不是银行报价或个人理财建议。"
+  },
+  "sources": [
+    {
+      "title": "PIDM · 5 types of savings accounts in Malaysia",
+      "url": "https://www.pidm.gov.my/finlit/sort-your-money/5-types-of-savings-accounts-in-malaysia-that%E2%80%99ll-payung-your-hujan",
+      "note": "Primary financial education source for liquidity, tenure, fixed interest and early-withdrawal consequences."
+    },
+    {
+      "title": "PIDM · How to Start an Emergency Fund",
+      "url": "https://www.pidm.gov.my/finlit/protect-your-finances/how-to-start-an-emergency-fund",
+      "note": "Primary source for accessibility trade-offs and minimum deposit considerations."
+    }
+  ],
+  "scenes": [
+    {
+      "title": {
+        "en": "One thousand ringgit, two jars",
+        "zh": "同样一千令吉，两种存法"
+      },
+      "caption": {
+        "en": "Would you lock away one thousand ringgit if you might need it tomorrow? Imagine two paper jars. The open jar is a savings account. The locked jar is a fixed deposit. Both start with the same amount. What changes is how quickly you can use it, and what you might earn.",
+        "zh": "如果明天可能需要这笔钱，你今天还会把一千令吉锁起来吗？想象两个纸做的存钱罐。打开的是储蓄账户，上锁的是定期存款。起点一样，区别在于什么时候能用这笔钱，以及可能赚到多少。"
+      },
+      "label": {
+        "en": "Start with RM1,000",
+        "zh": "起点：RM1,000"
+      },
+      "explore": {
+        "en": "The paper lock represents a term and withdrawal rules, not money being physically locked away. Some banks also set a minimum deposit. RM1,000 is only an example amount.",
+        "zh": "纸锁代表存款期限和提款条件，并不是把现金真的锁起来。有些银行还有最低存款金额。一千令吉只是示例。"
+      },
+      "art": "assets/hook.webp",
+      "audio": {
+        "en": "audio/hook-en.mp3",
+        "zh": "audio/hook-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "What the lock means",
+        "zh": "这把锁代表什么？"
+      },
+      "caption": {
+        "en": "A savings account usually makes it easier to get to your money. A fixed deposit comes with a term. You agree to keep the money there until a set date, called maturity, to earn the stated interest under the product terms. That date matters as much as the rate.",
+        "zh": "储蓄账户通常更方便取用。定期存款则有一个约定期限。按照产品条款，把钱存到约定的日期，也就是到期日，才可获得约定的利息。除了利率，也要看这个日期。"
+      },
+      "label": {
+        "en": "Access versus a set term",
+        "zh": "灵活取用与约定期限"
+      },
+      "explore": {
+        "en": "Savings rates may change. For a fixed deposit, check the term, stated rate, payout timing and early-withdrawal conditions before comparing products.",
+        "zh": "储蓄利率可能调整。比较不同定期存款时，先看期限、约定利率、付息时间和提前支取条件。"
+      },
+      "art": "assets/split.webp",
+      "audio": {
+        "en": "audio/split-en.mp3",
+        "zh": "audio/split-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "What does the extra rate buy?",
+        "zh": "更高的利率，差多少钱？"
+      },
+      "caption": {
+        "en": "Here is a made-up comparison, not a bank offer. Over one year, one thousand ringgit at half a percent earns five ringgit. At three percent, it earns thirty ringgit. With simple interest and the full term, the difference is twenty-five ringgit, not thirty.",
+        "zh": "这是虚构的算例，不是银行报价。一千令吉存一年，按百分之零点五算，利息是五令吉；按百分之三算，是三十令吉。以单利并存满一年计算，差额是二十五令吉，不是三十令吉。"
+      },
+      "label": {
+        "en": "Example: RM30 − RM5 = RM25",
+        "zh": "示例：RM30 − RM5 = RM25"
+      },
+      "explore": {
+        "en": "The one-year example uses RM1,000 × 0.005 = RM5 and RM1,000 × 0.03 = RM30. It assumes unchanged rates, a full term, simple interest and no fees. It does not reflect an offer or a product minimum.",
+        "zh": "一年期算例为 RM1,000 × 0.005 = RM5，以及 RM1,000 × 0.03 = RM30。假设利率不变、存满期限、按单利计且没有手续费，不代表具体产品、报价或起存额。"
+      },
+      "art": "assets/interest.webp",
+      "audio": {
+        "en": "audio/interest-en.mp3",
+        "zh": "audio/interest-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "Then the repair bill arrives",
+        "zh": "这时，维修账单来了"
+      },
+      "caption": {
+        "en": "Three months later, a surprise repair bill lands. A savings account usually lets you take money out more easily. With a fixed deposit, withdrawing early can mean losing some or all of the expected interest, depending on the bank’s terms. The thirty ringgit from our example is not guaranteed if you leave early.",
+        "zh": "三个月后，突然收到一张维修账单。储蓄账户里的钱通常比较容易取用。定期存款如果提前支取，可能损失部分或全部预期利息，实际要看银行条款。算例里的三十令吉，并不是提前提款也能拿到的。"
+      },
+      "label": {
+        "en": "Early withdrawal changes the result",
+        "zh": "提前支取，利息可能改变"
+      },
+      "explore": {
+        "en": "The repair bill is a hypothetical scenario. Check whether your bank’s terms cover notice, partial withdrawals, changes to interest and the timing of access.",
+        "zh": "维修账单是虚构场景。请查看银行是否规定通知期、是否允许部分提款，以及提前支取会怎样影响利息和到账时间。"
+      },
+      "art": "assets/bill.webp",
+      "audio": {
+        "en": "audio/bill-en.mp3",
+        "zh": "audio/bill-zh.mp3"
+      }
+    },
+    {
+      "title": {
+        "en": "Compare the date, not just the rate",
+        "zh": "比较到期日，别只看利率"
+      },
+      "caption": {
+        "en": "Before comparing rates, ask when you might need the money. Then check the amount you must put in, the maturity date, and what happens if you withdraw early. Now you are comparing two things side by side: how much the money could earn, and when you can get to it.",
+        "zh": "比利率之前，先问自己什么时候可能用到这笔钱。再看起存额、到期日和提前提款的后果。这样，你就能把两个问题放在一起比较：这笔钱可能赚多少，以及什么时候能用。"
+      },
+      "label": {
+        "en": "Minimum · Maturity · Early access",
+        "zh": "起存额 · 到期日 · 提前支取"
+      },
+      "explore": {
+        "en": "Read the current product disclosure sheet for the specific account. This story explains a general trade-off and does not recommend a bank or product.",
+        "zh": "具体账户的条件，请以银行最新的产品披露文件为准。本故事说明一般取舍，不推荐任何银行或产品。"
+      },
+      "art": "assets/checklist.webp",
+      "audio": {
+        "en": "audio/checklist-en.mp3",
+        "zh": "audio/checklist-zh.mp3"
+      }
+    }
+  ]
+}
