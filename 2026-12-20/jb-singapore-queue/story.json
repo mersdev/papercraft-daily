@@ -51,15 +51,131 @@
       "layers": [
         {
           "src": "assets/car.webp",
-          "x": 38,
-          "y": 58,
-          "w": 12
+          "x": 32,
+          "y": 60.023999999999994,
+          "w": 10.7,
+          "kind": "road-car",
+          "on": "road",
+          "delay": 0,
+          "seconds": 2.43,
+          "from": [
+            77,
+            31.08899999999999
+          ]
         }
       ],
       "audio": {
         "en": "audio/01-en.mp3",
         "zh": "audio/01-zh.mp3"
-      }
+      },
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "A short road. A two-hour queue."
+          },
+          {
+            "at": 3.38,
+            "text": "How can both be true?"
+          },
+          {
+            "at": 6.14,
+            "text": "On the morning of December nineteenth,"
+          },
+          {
+            "at": 8.4,
+            "text": "The Star reported that motorists going"
+          },
+          {
+            "at": 10.52,
+            "text": "from Singapore into Malaysia through Woodlands were"
+          },
+          {
+            "at": 13.22,
+            "text": "warned of a two-hour wait or more."
+          },
+          {
+            "at": 15.92,
+            "text": "That was a snapshot of one direction"
+          },
+          {
+            "at": 17.78,
+            "text": "at one time, not today’s travel time."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "路不长，怎么要"
+          },
+          {
+            "at": 1.4,
+            "text": "排两个小时？十二月"
+          },
+          {
+            "at": 3.56,
+            "text": "十九日早上，《星报》报道，"
+          },
+          {
+            "at": 6.02,
+            "text": "从新加坡经兀兰开"
+          },
+          {
+            "at": 7.78,
+            "text": "往马来西亚的驾驶者，"
+          },
+          {
+            "at": 9.62,
+            "text": "当时可能要排队两小时"
+          },
+          {
+            "at": 11.72,
+            "text": "或更久。这个数字只"
+          },
+          {
+            "at": 14.26,
+            "text": "代表当天早上的一个方向，"
+          },
+          {
+            "at": 16.9,
+            "text": "不是现在的通关时间。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 21.552,
+        "zh": 18.984
+      },
+      "motionTimes": {
+        "road": {
+          "en": 0.26,
+          "zh": 0.2
+        },
+        "warning": {
+          "en": 2.06,
+          "zh": 1.56
+        },
+        "snapshot": {
+          "en": 17.18,
+          "zh": 15.62
+        }
+      },
+      "notes": [
+        {
+          "key": "warning",
+          "label": {
+            "en": "2+ hours · 19 Dec 2026",
+            "zh": "至少两小时 · 2026年12月19日"
+          }
+        },
+        {
+          "key": "snapshot",
+          "label": {
+            "en": "Singapore to Malaysia",
+            "zh": "新加坡前往马来西亚"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -79,24 +195,146 @@
         "zh": "到达十二辆，放行八辆"
       },
       "art": "assets/checkpoint.webp",
-      "layers": [
-        {
-          "src": "assets/car.webp",
-          "x": 33,
-          "y": 69,
-          "w": 16
-        },
-        {
-          "src": "assets/car.webp",
-          "x": 47,
-          "y": 70,
-          "w": 16
-        }
-      ],
+      "layers": [],
       "audio": {
         "en": "audio/02-en.mp3",
         "zh": "audio/02-zh.mp3"
-      }
+      },
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "The drive is only one"
+          },
+          {
+            "at": 1.4,
+            "text": "part of crossing the border."
+          },
+          {
+            "at": 3.7,
+            "text": "Cars can arrive in waves,"
+          },
+          {
+            "at": 5.6,
+            "text": "but the checkpoints can only clear so"
+          },
+          {
+            "at": 7.74,
+            "text": "many at once. Here’s a simple example."
+          },
+          {
+            "at": 11.96,
+            "text": "If twelve cars join in a minute"
+          },
+          {
+            "at": 13.86,
+            "text": "and eight clear in that minute,"
+          },
+          {
+            "at": 15.6,
+            "text": "four more cars are left waiting."
+          },
+          {
+            "at": 18.1,
+            "text": "The numbers are invented. The mechanism"
+          },
+          {
+            "at": 21.2,
+            "text": "is real. Tap the checkpoint"
+          },
+          {
+            "at": 23.8,
+            "text": "to see what changes when arrivals ease."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "开车过海峡只是过境的一部分。"
+          },
+          {
+            "at": 3.22,
+            "text": "车子可以一窝蜂"
+          },
+          {
+            "at": 4.58,
+            "text": "地来，但关卡"
+          },
+          {
+            "at": 5.86,
+            "text": "每分钟只能处理一定数量。"
+          },
+          {
+            "at": 8.78,
+            "text": "举个简单的例子："
+          },
+          {
+            "at": 10.62,
+            "text": "一分钟来了十二"
+          },
+          {
+            "at": 11.64,
+            "text": "辆车，只放行八辆，"
+          },
+          {
+            "at": 13.7,
+            "text": "队伍就多了四辆。"
+          },
+          {
+            "at": 15.74,
+            "text": "数字是为了示意，但排队"
+          },
+          {
+            "at": 17.96,
+            "text": "原理是真的。点一下关卡，"
+          },
+          {
+            "at": 20.74,
+            "text": "看看来车减少时会怎样。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 27.144,
+        "zh": 23.352
+      },
+      "motionTimes": {
+        "arrive": {
+          "en": 12.3,
+          "zh": 11.22
+        },
+        "clear": {
+          "en": 14.1,
+          "zh": 12.66
+        },
+        "grow": {
+          "en": 15.6,
+          "zh": 14.32
+        }
+      },
+      "notes": [
+        {
+          "key": "arrive",
+          "label": {
+            "en": "12 arrive",
+            "zh": "到达 12 辆"
+          }
+        },
+        {
+          "key": "clear",
+          "label": {
+            "en": "8 clear",
+            "zh": "放行 8 辆"
+          }
+        },
+        {
+          "key": "grow",
+          "label": {
+            "en": "4 more in the queue",
+            "zh": "队伍增加 4 辆"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -119,33 +357,186 @@
       "layers": [
         {
           "src": "assets/car.webp",
-          "x": 27,
-          "y": 63,
-          "w": 12
+          "x": 26,
+          "y": 63.88199999999999,
+          "w": 10.7,
+          "kind": "road-car",
+          "on": "road",
+          "delay": 0,
+          "seconds": 2.754,
+          "from": [
+            77,
+            31.08899999999999
+          ]
         },
         {
           "src": "assets/car.webp",
           "x": 39,
-          "y": 58,
-          "w": 12
+          "y": 55.522999999999996,
+          "w": 10.7,
+          "kind": "road-car",
+          "on": "backup",
+          "delay": 0.08,
+          "seconds": 2.052,
+          "from": [
+            77,
+            31.08899999999999
+          ]
         },
         {
           "src": "assets/car.webp",
-          "x": 51,
-          "y": 53,
-          "w": 12
+          "x": 52,
+          "y": 47.163999999999994,
+          "w": 10.7,
+          "kind": "road-car",
+          "on": "tailback",
+          "delay": 0.3,
+          "seconds": 1.35,
+          "from": [
+            77,
+            31.08899999999999
+          ]
         },
         {
           "src": "assets/car.webp",
-          "x": 64,
-          "y": 47,
-          "w": 12
+          "x": 65,
+          "y": 38.80499999999999,
+          "w": 10.7,
+          "kind": "road-car",
+          "on": "tailback",
+          "delay": 1.45,
+          "seconds": 0.648,
+          "from": [
+            77,
+            31.08899999999999
+          ]
         }
       ],
       "audio": {
         "en": "audio/03-en.mp3",
         "zh": "audio/03-zh.mp3"
-      }
+      },
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "There is a checkpoint on each side."
+          },
+          {
+            "at": 2.74,
+            "text": "If the road ahead fills up,"
+          },
+          {
+            "at": 4.66,
+            "text": "cars have nowhere to go,"
+          },
+          {
+            "at": 6.26,
+            "text": "even after the first checkpoint lets"
+          },
+          {
+            "at": 8.2,
+            "text": "them through. That backup can spread"
+          },
+          {
+            "at": 11.1,
+            "text": "in the opposite direction to the cars,"
+          },
+          {
+            "at": 13.56,
+            "text": "all the way to the approach road."
+          },
+          {
+            "at": 15.68,
+            "text": "That is called a tailback. Singapore’s"
+          },
+          {
+            "at": 19.22,
+            "text": "immigration authority said that the Woodlands departure"
+          },
+          {
+            "at": 21.86,
+            "text": "tailback from Malaysia subsided later that evening."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "两边都有边检站。"
+          },
+          {
+            "at": 2.16,
+            "text": "前方一旦堵满，就算"
+          },
+          {
+            "at": 4.12,
+            "text": "第一道关卡放行了，"
+          },
+          {
+            "at": 6,
+            "text": "车子也没有地方往前开。"
+          },
+          {
+            "at": 8.24,
+            "text": "车子往前走，车龙"
+          },
+          {
+            "at": 10.12,
+            "text": "却往后延，甚至会"
+          },
+          {
+            "at": 11.94,
+            "text": "退到进关前的道路。"
+          },
+          {
+            "at": 13.84,
+            "text": "这就是拥堵倒灌。"
+          },
+          {
+            "at": 16,
+            "text": "新加坡移民与关卡局表示，"
+          },
+          {
+            "at": 18.84,
+            "text": "当天晚一点，从马来西亚"
+          },
+          {
+            "at": 20.88,
+            "text": "一侧延伸到兀兰出境"
+          },
+          {
+            "at": 23.04,
+            "text": "方向的车龙已经消退。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 26.088,
+        "zh": 25.584
+      },
+      "motionTimes": {
+        "road": {
+          "en": 0.6,
+          "zh": 0.22
+        },
+        "backup": {
+          "en": 3.24,
+          "zh": 2.16
+        },
+        "tailback": {
+          "en": 10.06,
+          "zh": 9.82
+        }
+      },
+      "notes": [
+        {
+          "key": "tailback",
+          "label": {
+            "en": "Cars go forward. The queue grows back.",
+            "zh": "车辆往前，车龙往后延伸。"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -169,7 +560,158 @@
       "audio": {
         "en": "audio/04-en.mp3",
         "zh": "audio/04-zh.mp3"
-      }
+      },
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "Going across for work or"
+          },
+          {
+            "at": 1.5,
+            "text": "for a weekend in Johor?"
+          },
+          {
+            "at": 3.4,
+            "text": "Look up current conditions for"
+          },
+          {
+            "at": 5.43,
+            "text": "both Woodlands and Tuas before"
+          },
+          {
+            "at": 7.16,
+            "text": "leaving, and leave a buffer."
+          },
+          {
+            "at": 9.72,
+            "text": "Keep valid travel documents ready."
+          },
+          {
+            "at": 12.78,
+            "text": "If eligible, prepare MyICA’s travel QR code,"
+          },
+          {
+            "at": 16.58,
+            "text": "but quicker clearance for one"
+          },
+          {
+            "at": 18.1,
+            "text": "car is not a promise"
+          },
+          {
+            "at": 19.35,
+            "text": "of a quicker trip. The useful distinction:"
+          },
+          {
+            "at": 23.07,
+            "text": "moving time depends on distance and speed."
+          },
+          {
+            "at": 26.49,
+            "text": "Border time includes the time"
+          },
+          {
+            "at": 28.12,
+            "text": "spent waiting for everyone ahead."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "不论是过境上班，还是周末到新山，"
+          },
+          {
+            "at": 3.56,
+            "text": "出门前先查看兀兰和"
+          },
+          {
+            "at": 5.56,
+            "text": "大士的实时路况，"
+          },
+          {
+            "at": 7.28,
+            "text": "并多预留一点时间。"
+          },
+          {
+            "at": 9.42,
+            "text": "备好有效证件。符合条件的话，"
+          },
+          {
+            "at": 12.92,
+            "text": "可以先准备新加坡移民"
+          },
+          {
+            "at": 14.73,
+            "text": "与关卡局的通"
+          },
+          {
+            "at": 16.08,
+            "text": "关二维码。不过，"
+          },
+          {
+            "at": 18.38,
+            "text": "一辆车通关更快，"
+          },
+          {
+            "at": 20.07,
+            "text": "不代表全程一定更快。"
+          },
+          {
+            "at": 22.43,
+            "text": "记住这个区别：开车时间看"
+          },
+          {
+            "at": 24.99,
+            "text": "距离和车速。过关时间，还要"
+          },
+          {
+            "at": 28.19,
+            "text": "算上前面所有车辆的排队时间。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 30.84,
+        "zh": 31.344
+      },
+      "motionTimes": {
+        "check": {
+          "en": 4.27,
+          "zh": 6.1
+        },
+        "docs": {
+          "en": 10.12,
+          "zh": 9.85
+        },
+        "waiting": {
+          "en": 27.8,
+          "zh": 29.93
+        }
+      },
+      "notes": [
+        {
+          "key": "check",
+          "label": {
+            "en": "Woodlands and Tuas",
+            "zh": "兀兰与大士"
+          }
+        },
+        {
+          "key": "docs",
+          "label": {
+            "en": "Valid travel documents",
+            "zh": "有效旅行证件"
+          }
+        },
+        {
+          "key": "waiting",
+          "label": {
+            "en": "Allow time for the queue",
+            "zh": "把排队时间算进去"
+          }
+        }
+      ]
     }
   ]
 }

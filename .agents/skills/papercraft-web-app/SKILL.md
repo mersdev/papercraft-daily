@@ -33,6 +33,9 @@ Live gallery: https://mersdev.github.io/papercraft-spm/
 5. Put the labels inside the scene and point them at the structure, not the moving token. Reveal each as the animation reaches the structure, keep revealed labels visible until the chapter ends, and clear them when the student changes chapter. Let students pause and tap relevant parts to see what they do. Build at least one meaningful interaction into the story.
 6. Use one active, clean, echo-free narration track per selected language. Cue the animation to that track and make captions match the selected recording word for word. Pause or replace it when switching languages or exploring a part. Do not play overlapping voices or start audio before consent. Preserve the learner’s chapter and sound choice when changing language.
 
+7. For Papercraft Daily, display narration as **5–7 words per cue** in English, or **5–7 segmented words** in Simplified Chinese (not characters). Preserve the script verbatim; align cue starts to the actual recorded narration, not equal time slices. Drive silent playback from the same cue timeline, and freeze it when paused or exploring. Tie visual changes to the matching spoken beat.
+8. Calibrate the actual point of contact for each moving piece (tyres on the road, feet on the ground, liquids on their surface). Keep the art, props and contact paths in one responsive coordinate plane. Do not zoom or translate the scenery independently of grounded props. Check the start, midpoint and end of each path on a narrow phone before publishing. If two pieces are only related conceptually, use a separate framed inset rather than making the smaller piece look suspended in the main scene.
+
 ## Check before publishing
 
 - Serve the project locally over HTTP and open the real lesson entry point. Check the opening, both languages, both sound choices, captions, manual Next, replay, and tap-to-explore in every chapter.

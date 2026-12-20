@@ -51,7 +51,108 @@
       "audio": {
         "en": "audio/01-en.mp3",
         "zh": "audio/01-zh.mp3"
-      }
+      },
+      "layers": [],
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "What if Malaysia’s data centres topped"
+          },
+          {
+            "at": 2.38,
+            "text": "three gigawatts? That was an industry"
+          },
+          {
+            "at": 5.3,
+            "text": "projection from MARC Ratings for twenty twenty-eight,"
+          },
+          {
+            "at": 8.68,
+            "text": "not a reading from the grid today."
+          },
+          {
+            "at": 11.32,
+            "text": "The useful question is what that amount"
+          },
+          {
+            "at": 13.46,
+            "text": "of capacity could mean if the projects"
+          },
+          {
+            "at": 15.42,
+            "text": "are actually built and switched on."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "如果马来西亚数据中心"
+          },
+          {
+            "at": 1.96,
+            "text": "容量突破三吉瓦，会怎样？"
+          },
+          {
+            "at": 5.14,
+            "text": "这是马来西亚评"
+          },
+          {
+            "at": 6.36,
+            "text": "级机构对二零"
+          },
+          {
+            "at": 7.7,
+            "text": "二八年的行业预测，"
+          },
+          {
+            "at": 9.76,
+            "text": "不是今天电网的实"
+          },
+          {
+            "at": 11.02,
+            "text": "测数据。真正值得问的是："
+          },
+          {
+            "at": 14.02,
+            "text": "如果这些项目建成、开始运行，"
+          },
+          {
+            "at": 16.94,
+            "text": "这么大的容量意味着什么？"
+          }
+        ]
+      },
+      "duration": {
+        "en": 18.336,
+        "zh": 19.512
+      },
+      "motionTimes": {
+        "forecast": {
+          "en": 4.9,
+          "zh": 8.74
+        },
+        "live": {
+          "en": 8.68,
+          "zh": 9.76
+        }
+      },
+      "notes": [
+        {
+          "key": "forecast",
+          "label": {
+            "en": "2028 industry projection",
+            "zh": "2028年行业预测"
+          }
+        },
+        {
+          "key": "live",
+          "label": {
+            "en": "Not current grid use",
+            "zh": "不是目前的电网用量"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -74,7 +175,116 @@
       "audio": {
         "en": "audio/02-en.mp3",
         "zh": "audio/02-zh.mp3"
-      }
+      },
+      "layers": [],
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "Think of a kettle. Its power"
+          },
+          {
+            "at": 2.64,
+            "text": "rating tells you how fast"
+          },
+          {
+            "at": 4.1,
+            "text": "it can use electricity while it’s running,"
+          },
+          {
+            "at": 6.68,
+            "text": "not how much it uses"
+          },
+          {
+            "at": 7.88,
+            "text": "in a day. Gigawatts measure power."
+          },
+          {
+            "at": 11.8,
+            "text": "Gigawatt-hours measure energy over time."
+          },
+          {
+            "at": 15.18,
+            "text": "Unused capacity doesn’t become electricity consumed"
+          },
+          {
+            "at": 18.48,
+            "text": "just because it appears in a headline."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "想想家里的电水壶。"
+          },
+          {
+            "at": 2.4,
+            "text": "额定功率告诉你，"
+          },
+          {
+            "at": 4.24,
+            "text": "它运行时用电"
+          },
+          {
+            "at": 5.24,
+            "text": "有多快，不代表"
+          },
+          {
+            "at": 6.8,
+            "text": "它一天用了多少电。"
+          },
+          {
+            "at": 9.32,
+            "text": "吉瓦是功率单位，"
+          },
+          {
+            "at": 11.32,
+            "text": "吉瓦时则衡量"
+          },
+          {
+            "at": 12.48,
+            "text": "一段时间内的用电量。"
+          },
+          {
+            "at": 14.7,
+            "text": "新闻里写了多少容量，"
+          },
+          {
+            "at": 16.92,
+            "text": "不代表这些电已经用掉了。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 21.528,
+        "zh": 19.416
+      },
+      "motionTimes": {
+        "rating": {
+          "en": 2.32,
+          "zh": 2.84
+        },
+        "energy": {
+          "en": 13.04,
+          "zh": 13.54
+        }
+      },
+      "notes": [
+        {
+          "key": "rating",
+          "label": {
+            "en": "Gigawatts measure power",
+            "zh": "吉瓦衡量功率"
+          }
+        },
+        {
+          "key": "energy",
+          "label": {
+            "en": "Gigawatt-hours measure energy",
+            "zh": "吉瓦时衡量能量"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -101,9 +311,115 @@
       "layers": [
         {
           "src": "assets/server.webp",
-          "x": 22,
-          "y": 69,
-          "w": 23
+          "x": 18,
+          "y": 24,
+          "w": 19,
+          "kind": "inset",
+          "on": "server"
+        }
+      ],
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "Now look inside the data centre."
+          },
+          {
+            "at": 2.74,
+            "text": "The servers do the computing"
+          },
+          {
+            "at": 4.56,
+            "text": "and release heat. Cooling equipment uses"
+          },
+          {
+            "at": 7.78,
+            "text": "power to carry that heat away."
+          },
+          {
+            "at": 10.66,
+            "text": "So the electricity needed by"
+          },
+          {
+            "at": 12.42,
+            "text": "the whole building is more"
+          },
+          {
+            "at": 13.8,
+            "text": "than the servers alone use."
+          },
+          {
+            "at": 16.32,
+            "text": "How much more depends on how"
+          },
+          {
+            "at": 17.9,
+            "text": "the site is designed and operated."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "现在看看数据中心里面。"
+          },
+          {
+            "at": 2.58,
+            "text": "服务器负责运算，也会"
+          },
+          {
+            "at": 4.86,
+            "text": "产生热量。冷却设备需要用电，"
+          },
+          {
+            "at": 8.26,
+            "text": "把这些热量带走。所以，"
+          },
+          {
+            "at": 11.24,
+            "text": "整座建筑的用电量"
+          },
+          {
+            "at": 12.64,
+            "text": "比服务器本身更高。"
+          },
+          {
+            "at": 14.86,
+            "text": "多出多少，要看"
+          },
+          {
+            "at": 16.48,
+            "text": "数据中心怎么设计、怎么运行。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 20.832,
+        "zh": 19.632
+      },
+      "motionTimes": {
+        "server": {
+          "en": 3.24,
+          "zh": 2.58
+        },
+        "cool": {
+          "en": 6.4,
+          "zh": 6.3
+        }
+      },
+      "notes": [
+        {
+          "key": "server",
+          "label": {
+            "en": "Computing releases heat",
+            "zh": "运算产生热量"
+          }
+        },
+        {
+          "key": "cool",
+          "label": {
+            "en": "Cooling also uses electricity",
+            "zh": "冷却也需要用电"
+          }
         }
       ]
     },
@@ -131,16 +447,120 @@
       },
       "layers": [
         {
-          "src": "assets/server.webp",
-          "x": 25,
-          "y": 67,
-          "w": 20
+          "src": "assets/home.webp",
+          "x": 18,
+          "y": 24,
+          "w": 19,
+          "kind": "inset",
+          "on": "sites"
+        }
+      ],
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "Where and when projects turn"
+          },
+          {
+            "at": 1.54,
+            "text": "on also matters. Five sites spread"
+          },
+          {
+            "at": 4.64,
+            "text": "across regions are different from five"
+          },
+          {
+            "at": 6.62,
+            "text": "sites connecting around the same substation."
+          },
+          {
+            "at": 10.02,
+            "text": "When large loads cluster, the utility may"
+          },
+          {
+            "at": 12.8,
+            "text": "need to strengthen local lines and substations."
+          },
+          {
+            "at": 16.48,
+            "text": "A national capacity figure alone can’t"
+          },
+          {
+            "at": 19.04,
+            "text": "tell us which areas need work."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "项目在何处、何时投运，"
+          },
+          {
+            "at": 2.74,
+            "text": "也很重要。五个"
+          },
+          {
+            "at": 4.38,
+            "text": "项目分布在不同地区，"
+          },
+          {
+            "at": 6.48,
+            "text": "和五个项目集中接入"
+          },
+          {
+            "at": 8.36,
+            "text": "同一座变电站，情况不一样。"
+          },
+          {
+            "at": 11.28,
+            "text": "当大规模用电需求"
+          },
+          {
+            "at": 13.02,
+            "text": "集中在一个地方，电力公司"
+          },
+          {
+            "at": 15.64,
+            "text": "可能需要加强当地的线路"
+          },
+          {
+            "at": 17.82,
+            "text": "和变电站。只看全国容量，"
+          },
+          {
+            "at": 21.12,
+            "text": "无法判断哪些地方需要升级。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 21.912,
+        "zh": 24.048
+      },
+      "motionTimes": {
+        "sites": {
+          "en": 3.98,
+          "zh": 4.82
+        },
+        "local": {
+          "en": 13.24,
+          "zh": 16.36
+        }
+      },
+      "notes": [
+        {
+          "key": "sites",
+          "label": {
+            "en": "Spread out or clustered?",
+            "zh": "分散还是集中？"
+          }
         },
         {
-          "src": "assets/home.webp",
-          "x": 74,
-          "y": 70,
-          "w": 27
+          "key": "local",
+          "label": {
+            "en": "Local grid upgrades",
+            "zh": "地方电网升级"
+          }
         }
       ]
     },
@@ -165,7 +585,119 @@
       "audio": {
         "en": "audio/05-en.mp3",
         "zh": "audio/05-zh.mp3"
-      }
+      },
+      "layers": [],
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "So when you see three"
+          },
+          {
+            "at": 1.52,
+            "text": "gigawatts in a headline, look"
+          },
+          {
+            "at": 3.3,
+            "text": "for three other details. How much"
+          },
+          {
+            "at": 6.16,
+            "text": "is operating? What is it drawing?"
+          },
+          {
+            "at": 10,
+            "text": "What grid upgrades are ready nearby?"
+          },
+          {
+            "at": 12.94,
+            "text": "Those answers tell you more about"
+          },
+          {
+            "at": 14.66,
+            "text": "the real impact in Malaysia than"
+          },
+          {
+            "at": 16.46,
+            "text": "the capacity headline does on its own."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "所以下次看到三吉瓦的标题，"
+          },
+          {
+            "at": 3.08,
+            "text": "可以多问三个问题："
+          },
+          {
+            "at": 4.68,
+            "text": "有多少容量已经投运？"
+          },
+          {
+            "at": 7.12,
+            "text": "实际用了多少电？"
+          },
+          {
+            "at": 8.88,
+            "text": "附近的电网升级准备好了吗？"
+          },
+          {
+            "at": 11.86,
+            "text": "这些答案，比单看"
+          },
+          {
+            "at": 13.42,
+            "text": "一个容量数字，更能说明马来"
+          },
+          {
+            "at": 16.14,
+            "text": "西亚实际会受到什么影响。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 19.56,
+        "zh": 18.96
+      },
+      "motionTimes": {
+        "run": {
+          "en": 5.64,
+          "zh": 5.8
+        },
+        "draw": {
+          "en": 7.9,
+          "zh": 7.12
+        },
+        "upgrade": {
+          "en": 10,
+          "zh": 9.48
+        }
+      },
+      "notes": [
+        {
+          "key": "run",
+          "label": {
+            "en": "Operating capacity",
+            "zh": "已投运容量"
+          }
+        },
+        {
+          "key": "draw",
+          "label": {
+            "en": "Actual electricity draw",
+            "zh": "实际用电"
+          }
+        },
+        {
+          "key": "upgrade",
+          "label": {
+            "en": "Nearby grid upgrades",
+            "zh": "附近的电网升级"
+          }
+        }
+      ]
     }
   ]
 }

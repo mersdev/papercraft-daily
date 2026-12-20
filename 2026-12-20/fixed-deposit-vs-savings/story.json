@@ -41,7 +41,108 @@
       "audio": {
         "en": "audio/hook-en.mp3",
         "zh": "audio/hook-zh.mp3"
-      }
+      },
+      "layers": [],
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "Would you lock away one"
+          },
+          {
+            "at": 1.24,
+            "text": "thousand ringgit if you might need"
+          },
+          {
+            "at": 2.8,
+            "text": "it tomorrow? Imagine two paper jars."
+          },
+          {
+            "at": 6.94,
+            "text": "The open jar is a savings account."
+          },
+          {
+            "at": 9.9,
+            "text": "The locked jar is a fixed deposit."
+          },
+          {
+            "at": 12.92,
+            "text": "Both start with the same amount."
+          },
+          {
+            "at": 15.68,
+            "text": "What changes is how quickly you can"
+          },
+          {
+            "at": 17.68,
+            "text": "use it, and what you might earn."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "如果明天可能需要这笔钱，"
+          },
+          {
+            "at": 2.5,
+            "text": "你今天还会把一千"
+          },
+          {
+            "at": 3.72,
+            "text": "令吉锁起来吗？"
+          },
+          {
+            "at": 5.32,
+            "text": "想象两个纸做的存钱罐。"
+          },
+          {
+            "at": 7.9,
+            "text": "打开的是储蓄账户，上"
+          },
+          {
+            "at": 10.28,
+            "text": "锁的是定期存款。起点一样，"
+          },
+          {
+            "at": 13.58,
+            "text": "区别在于什么时候能用这笔钱，"
+          },
+          {
+            "at": 16.32,
+            "text": "以及可能赚到多少。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 20.496,
+        "zh": 18.288
+      },
+      "motionTimes": {
+        "open": {
+          "en": 7.24,
+          "zh": 7.9
+        },
+        "locked": {
+          "en": 10.28,
+          "zh": 10.1
+        }
+      },
+      "notes": [
+        {
+          "key": "open",
+          "label": {
+            "en": "Open jar: savings",
+            "zh": "开口罐：储蓄"
+          }
+        },
+        {
+          "key": "locked",
+          "label": {
+            "en": "Locked jar: fixed deposit",
+            "zh": "上锁罐：定存"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -64,7 +165,100 @@
       "audio": {
         "en": "audio/split-en.mp3",
         "zh": "audio/split-zh.mp3"
-      }
+      },
+      "layers": [],
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "A savings account usually makes it"
+          },
+          {
+            "at": 2.02,
+            "text": "easier to get to your money."
+          },
+          {
+            "at": 4.18,
+            "text": "A fixed deposit comes with a term."
+          },
+          {
+            "at": 7.36,
+            "text": "You agree to keep the money"
+          },
+          {
+            "at": 8.7,
+            "text": "there until a set date,"
+          },
+          {
+            "at": 10.24,
+            "text": "called maturity, to earn the stated"
+          },
+          {
+            "at": 12.42,
+            "text": "interest under the product terms. That date"
+          },
+          {
+            "at": 15.74,
+            "text": "matters as much as the rate."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "储蓄账户通常更方便取用。"
+          },
+          {
+            "at": 3.22,
+            "text": "定期存款则有一个约定期限。"
+          },
+          {
+            "at": 6.3,
+            "text": "按照产品条款，把钱存"
+          },
+          {
+            "at": 8.58,
+            "text": "到约定的日期，也就是到期日，"
+          },
+          {
+            "at": 11.46,
+            "text": "才可获得约定的利息。"
+          },
+          {
+            "at": 13.54,
+            "text": "除了利率，也要看这个日期。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 18.408,
+        "zh": 16.656
+      },
+      "motionTimes": {
+        "term": {
+          "en": 5.36,
+          "zh": 5.2
+        },
+        "date": {
+          "en": 10.24,
+          "zh": 10.4
+        }
+      },
+      "notes": [
+        {
+          "key": "term",
+          "label": {
+            "en": "Fixed deposit term",
+            "zh": "定存期限"
+          }
+        },
+        {
+          "key": "date",
+          "label": {
+            "en": "Maturity date",
+            "zh": "到期日"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -87,7 +281,115 @@
       "audio": {
         "en": "audio/interest-en.mp3",
         "zh": "audio/interest-zh.mp3"
-      }
+      },
+      "layers": [],
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "Here is a made-up comparison,"
+          },
+          {
+            "at": 2.16,
+            "text": "not a bank offer. Over one year,"
+          },
+          {
+            "at": 5.3,
+            "text": "one thousand ringgit at half"
+          },
+          {
+            "at": 6.74,
+            "text": "a percent earns five ringgit."
+          },
+          {
+            "at": 9.2,
+            "text": "At three percent, it earns thirty ringgit."
+          },
+          {
+            "at": 12.76,
+            "text": "With simple interest and the full term,"
+          },
+          {
+            "at": 15.58,
+            "text": "the difference is twenty-five ringgit, not thirty."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "这是虚构的算例，"
+          },
+          {
+            "at": 1.9,
+            "text": "不是银行报价。一千令吉存"
+          },
+          {
+            "at": 4.44,
+            "text": "一年，按百分之零点五算，"
+          },
+          {
+            "at": 7.16,
+            "text": "利息是五令吉；按百分"
+          },
+          {
+            "at": 9.24,
+            "text": "之三算，是三十令吉。"
+          },
+          {
+            "at": 11.8,
+            "text": "以单利并存满一年计算，"
+          },
+          {
+            "at": 14.38,
+            "text": "差额是二十五令"
+          },
+          {
+            "at": 15.58,
+            "text": "吉，不是三十令吉。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 19.464,
+        "zh": 17.928
+      },
+      "motionTimes": {
+        "five": {
+          "en": 7.56,
+          "zh": 7.68
+        },
+        "thirty": {
+          "en": 11.18,
+          "zh": 10.34
+        },
+        "gap": {
+          "en": 15.64,
+          "zh": 14.38
+        }
+      },
+      "notes": [
+        {
+          "key": "five",
+          "label": {
+            "en": "0.5% → RM5",
+            "zh": "0.5% → RM5"
+          }
+        },
+        {
+          "key": "thirty",
+          "label": {
+            "en": "3% → RM30",
+            "zh": "3% → RM30"
+          }
+        },
+        {
+          "key": "gap",
+          "label": {
+            "en": "RM25 difference",
+            "zh": "相差 RM25"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -110,7 +412,112 @@
       "audio": {
         "en": "audio/bill-en.mp3",
         "zh": "audio/bill-zh.mp3"
-      }
+      },
+      "layers": [],
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "Three months later, a surprise repair"
+          },
+          {
+            "at": 2.4,
+            "text": "bill lands. A savings account usually"
+          },
+          {
+            "at": 5.64,
+            "text": "lets you take money out more easily."
+          },
+          {
+            "at": 8.54,
+            "text": "With a fixed deposit, withdrawing"
+          },
+          {
+            "at": 10.84,
+            "text": "early can mean losing some"
+          },
+          {
+            "at": 12.28,
+            "text": "or all of the expected interest,"
+          },
+          {
+            "at": 14.34,
+            "text": "depending on the bank’s terms."
+          },
+          {
+            "at": 16.92,
+            "text": "The thirty ringgit from our example"
+          },
+          {
+            "at": 18.72,
+            "text": "is not guaranteed if you leave early."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "三个月后，突然收到一张维修账单。"
+          },
+          {
+            "at": 3.64,
+            "text": "储蓄账户里的钱"
+          },
+          {
+            "at": 4.98,
+            "text": "通常比较容易取用。"
+          },
+          {
+            "at": 7.3,
+            "text": "定期存款如果提前支取，可能"
+          },
+          {
+            "at": 10.16,
+            "text": "损失部分或全部预期利息，"
+          },
+          {
+            "at": 13.06,
+            "text": "实际要看银行条款。"
+          },
+          {
+            "at": 15.06,
+            "text": "算例里的三十令吉，"
+          },
+          {
+            "at": 17.06,
+            "text": "并不是提前提款也能拿到的。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 21.936,
+        "zh": 19.776
+      },
+      "motionTimes": {
+        "bill": {
+          "en": 2.08,
+          "zh": 2.22
+        },
+        "early": {
+          "en": 10.28,
+          "zh": 8.62
+        }
+      },
+      "notes": [
+        {
+          "key": "bill",
+          "label": {
+            "en": "Unexpected repair",
+            "zh": "意外维修费"
+          }
+        },
+        {
+          "key": "early",
+          "label": {
+            "en": "Early withdrawal can reduce interest",
+            "zh": "提早提款可能损失利息"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -133,7 +540,119 @@
       "audio": {
         "en": "audio/checklist-en.mp3",
         "zh": "audio/checklist-zh.mp3"
-      }
+      },
+      "layers": [],
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "Before comparing rates, ask when"
+          },
+          {
+            "at": 2.3,
+            "text": "you might need the money."
+          },
+          {
+            "at": 4.02,
+            "text": "Then check the amount you"
+          },
+          {
+            "at": 5.58,
+            "text": "must put in, the maturity date,"
+          },
+          {
+            "at": 7.88,
+            "text": "and what happens if you withdraw early."
+          },
+          {
+            "at": 10.72,
+            "text": "Now you are comparing two"
+          },
+          {
+            "at": 12.28,
+            "text": "things side by side: how"
+          },
+          {
+            "at": 14,
+            "text": "much the money could earn,"
+          },
+          {
+            "at": 15.46,
+            "text": "and when you can get to it."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "比利率之前，先问"
+          },
+          {
+            "at": 1.8,
+            "text": "自己什么时候可能用到这笔钱。"
+          },
+          {
+            "at": 4.68,
+            "text": "再看起存额、到期"
+          },
+          {
+            "at": 6.82,
+            "text": "日和提前提款的后果。"
+          },
+          {
+            "at": 9.36,
+            "text": "这样，你就能把两"
+          },
+          {
+            "at": 10.92,
+            "text": "个问题放在一起比较：这笔钱"
+          },
+          {
+            "at": 13.7,
+            "text": "可能赚多少，以及什么时候能用。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 17.568,
+        "zh": 16.848
+      },
+      "motionTimes": {
+        "min": {
+          "en": 5.1,
+          "zh": 5.42
+        },
+        "date": {
+          "en": 6.7,
+          "zh": 6.36
+        },
+        "early": {
+          "en": 8.98,
+          "zh": 7.4
+        }
+      },
+      "notes": [
+        {
+          "key": "min",
+          "label": {
+            "en": "Minimum deposit",
+            "zh": "最低存款额"
+          }
+        },
+        {
+          "key": "date",
+          "label": {
+            "en": "Maturity date",
+            "zh": "到期日"
+          }
+        },
+        {
+          "key": "early",
+          "label": {
+            "en": "Early withdrawal terms",
+            "zh": "提早提款条款"
+          }
+        }
+      ]
     }
   ]
 }

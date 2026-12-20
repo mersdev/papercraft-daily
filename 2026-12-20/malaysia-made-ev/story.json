@@ -48,18 +48,118 @@
         "zh": "拆解产地标签"
       },
       "art": "assets/car.webp",
-      "layers": [
-        {
-          "src": "assets/stamps.webp",
-          "x": 73,
-          "y": 24,
-          "w": 24
-        }
-      ],
+      "layers": [],
       "audio": {
         "en": "audio/01-en.mp3",
         "zh": "audio/01-zh.mp3"
-      }
+      },
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "If a car rolls out"
+          },
+          {
+            "at": 1.2,
+            "text": "of a Malaysian factory, does"
+          },
+          {
+            "at": 3.08,
+            "text": "that make every part Malaysian? No."
+          },
+          {
+            "at": 6.94,
+            "text": "A car has at least three"
+          },
+          {
+            "at": 8.58,
+            "text": "origins worth asking about: who designed it,"
+          },
+          {
+            "at": 11.68,
+            "text": "where the parts were made, and where"
+          },
+          {
+            "at": 13.48,
+            "text": "those parts became a finished vehicle."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "一辆车从马来西亚工厂下线，"
+          },
+          {
+            "at": 3.18,
+            "text": "是否代表车上每个"
+          },
+          {
+            "at": 4.7,
+            "text": "零件都是本地制造的？不一定。"
+          },
+          {
+            "at": 8.32,
+            "text": "要了解这辆车的来历，"
+          },
+          {
+            "at": 10.22,
+            "text": "可以问三个问题："
+          },
+          {
+            "at": 11.8,
+            "text": "谁设计它、零件在哪里生产，"
+          },
+          {
+            "at": 14.7,
+            "text": "又在哪里组装成整车？"
+          }
+        ]
+      },
+      "duration": {
+        "en": 16.488,
+        "zh": 17.088
+      },
+      "motionTimes": {
+        "origins": {
+          "en": 8.1,
+          "zh": 10.68
+        },
+        "design": {
+          "en": 10.56,
+          "zh": 11.8
+        },
+        "parts": {
+          "en": 11.68,
+          "zh": 4.7
+        },
+        "assembly": {
+          "en": 14.58,
+          "zh": 15.38
+        }
+      },
+      "notes": [
+        {
+          "key": "design",
+          "label": {
+            "en": "1 · Design",
+            "zh": "1 · 设计"
+          }
+        },
+        {
+          "key": "parts",
+          "label": {
+            "en": "2 · Parts",
+            "zh": "2 · 零件"
+          }
+        },
+        {
+          "key": "assembly",
+          "label": {
+            "en": "3 · Assembly",
+            "zh": "3 · 组装"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -79,18 +179,126 @@
         "zh": "打开设计图"
       },
       "art": "assets/blueprint.webp",
-      "layers": [
-        {
-          "src": "assets/car.webp",
-          "x": 72,
-          "y": 66,
-          "w": 28
-        }
-      ],
+      "layers": [],
       "audio": {
         "en": "audio/02-en.mp3",
         "zh": "audio/02-zh.mp3"
-      }
+      },
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "First, design and engineering. Who"
+          },
+          {
+            "at": 3.42,
+            "text": "decided how everything should work together?"
+          },
+          {
+            "at": 6.78,
+            "text": "Think about the cabin layout,"
+          },
+          {
+            "at": 8.58,
+            "text": "where the battery sits and how"
+          },
+          {
+            "at": 9.98,
+            "text": "the vehicle is tested. Perodua’s QV-E"
+          },
+          {
+            "at": 13.6,
+            "text": "launch highlighted the work of local"
+          },
+          {
+            "at": 15.42,
+            "text": "designers and engineers. That is separate"
+          },
+          {
+            "at": 18.84,
+            "text": "from where individual parts are made."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "第一，看设计和工程。"
+          },
+          {
+            "at": 2.58,
+            "text": "谁决定车上的各个"
+          },
+          {
+            "at": 4.2,
+            "text": "系统怎么配合？例如车厢如何布局、"
+          },
+          {
+            "at": 8.52,
+            "text": "电池放在哪里，以及车辆怎么测试。"
+          },
+          {
+            "at": 11.96,
+            "text": "Perodua 在推出 QV-E"
+          },
+          {
+            "at": 14.36,
+            "text": "时强调了本地设计"
+          },
+          {
+            "at": 15.92,
+            "text": "和工程团队的贡献。"
+          },
+          {
+            "at": 18.1,
+            "text": "这与零件在哪里"
+          },
+          {
+            "at": 19.38,
+            "text": "生产是两回事。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 21.864,
+        "zh": 21.528
+      },
+      "motionTimes": {
+        "design": {
+          "en": 0.9,
+          "zh": 1.04
+        },
+        "car": {
+          "en": 8.84,
+          "zh": 8.52
+        },
+        "local": {
+          "en": 15.14,
+          "zh": 15.16
+        }
+      },
+      "notes": [
+        {
+          "key": "design",
+          "label": {
+            "en": "Design and engineering",
+            "zh": "设计与工程"
+          }
+        },
+        {
+          "key": "car",
+          "label": {
+            "en": "Packaging, layout, testing",
+            "zh": "布置、布局、测试"
+          }
+        },
+        {
+          "key": "local",
+          "label": {
+            "en": "Local designers and engineers",
+            "zh": "本地设计师和工程师"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -110,18 +318,138 @@
         "zh": "看看零件里面"
       },
       "art": "assets/battery.webp",
-      "layers": [
-        {
-          "src": "assets/parts.webp",
-          "x": 73,
-          "y": 65,
-          "w": 30
-        }
-      ],
+      "layers": [],
       "audio": {
         "en": "audio/03-en.mp3",
         "zh": "audio/03-zh.mp3"
-      }
+      },
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "Second, sourcing. A part can come from"
+          },
+          {
+            "at": 3.66,
+            "text": "a local factory or a supplier abroad."
+          },
+          {
+            "at": 6.78,
+            "text": "Even a locally assembled battery"
+          },
+          {
+            "at": 8.7,
+            "text": "pack could contain imported cells."
+          },
+          {
+            "at": 11.8,
+            "text": "That is a general example,"
+          },
+          {
+            "at": 13.72,
+            "text": "not a claim about the QV-E’s battery."
+          },
+          {
+            "at": 16.64,
+            "text": "In June 2026, Perodua said"
+          },
+          {
+            "at": 19.72,
+            "text": "more of the QV-E’s parts were"
+          },
+          {
+            "at": 21.42,
+            "text": "being made locally, highlighting body parts."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "第二，看零件的来源。"
+          },
+          {
+            "at": 2.42,
+            "text": "零件可能来自本地工厂，"
+          },
+          {
+            "at": 5.1,
+            "text": "也可能来自海外供应商。"
+          },
+          {
+            "at": 7.56,
+            "text": "即使电池包在本地组装，"
+          },
+          {
+            "at": 10.1,
+            "text": "里面的电芯也可能是"
+          },
+          {
+            "at": 11.74,
+            "text": "进口的。这是一般例子，"
+          },
+          {
+            "at": 14.72,
+            "text": "不是对 QV-E 电池产地"
+          },
+          {
+            "at": 16.34,
+            "text": "的判断。2026 年 6 月，"
+          },
+          {
+            "at": 19.42,
+            "text": "Perodua 表示该车型"
+          },
+          {
+            "at": 21.18,
+            "text": "有更多零件改为本地制造，"
+          },
+          {
+            "at": 23.94,
+            "text": "并特别提到车身零件。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 25.2,
+        "zh": 26.4
+      },
+      "motionTimes": {
+        "origin": {
+          "en": 5.02,
+          "zh": 5.92
+        },
+        "parts": {
+          "en": 9.82,
+          "zh": 11.74
+        },
+        "local": {
+          "en": 23.26,
+          "zh": 24.92
+        }
+      },
+      "notes": [
+        {
+          "key": "origin",
+          "label": {
+            "en": "Local or overseas suppliers",
+            "zh": "本地或海外供应商"
+          }
+        },
+        {
+          "key": "parts",
+          "label": {
+            "en": "Imported cells · example only",
+            "zh": "进口电芯 · 仅作示例"
+          }
+        },
+        {
+          "key": "local",
+          "label": {
+            "en": "Perodua highlighted body parts",
+            "zh": "Perodua 提到车身零件"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -144,15 +472,121 @@
       "layers": [
         {
           "src": "assets/car.webp",
-          "x": 70,
-          "y": 69,
-          "w": 35
+          "x": 18,
+          "y": 24,
+          "w": 19,
+          "kind": "inset",
+          "on": "car"
         }
       ],
       "audio": {
         "en": "audio/04-en.mp3",
         "zh": "audio/04-zh.mp3"
-      }
+      },
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "Third, final production. Perodua says the QV-E"
+          },
+          {
+            "at": 4.58,
+            "text": "is produced at its Smart Mobility Plant."
+          },
+          {
+            "at": 7.66,
+            "text": "A production site tells you"
+          },
+          {
+            "at": 9.56,
+            "text": "where the car comes together,"
+          },
+          {
+            "at": 11.24,
+            "text": "but not where every part began."
+          },
+          {
+            "at": 13.74,
+            "text": "So when you hear ‘made in Malaysia’,"
+          },
+          {
+            "at": 16.42,
+            "text": "ask all three questions: designed where,"
+          },
+          {
+            "at": 19.38,
+            "text": "parts from where, assembled where?"
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "第三，看整车在哪里制造。"
+          },
+          {
+            "at": 3.06,
+            "text": "Perodua 表示，QV-E 在其"
+          },
+          {
+            "at": 5.88,
+            "text": "智能移动生产工厂生产。"
+          },
+          {
+            "at": 8.72,
+            "text": "这个地点告诉我们整"
+          },
+          {
+            "at": 10.46,
+            "text": "车在哪里完成，却不能"
+          },
+          {
+            "at": 12.46,
+            "text": "说明每个零件来自哪里。"
+          },
+          {
+            "at": 15.18,
+            "text": "下次听到‘马来西亚制造’，就问"
+          },
+          {
+            "at": 17.8,
+            "text": "这三个问题：在哪里设计？"
+          },
+          {
+            "at": 20.68,
+            "text": "零件来自哪里？在哪里组装？"
+          }
+        ]
+      },
+      "duration": {
+        "en": 22.32,
+        "zh": 24.12
+      },
+      "motionTimes": {
+        "factory": {
+          "en": 5.6,
+          "zh": 5.88
+        },
+        "car": {
+          "en": 10.06,
+          "zh": 23.04
+        }
+      },
+      "notes": [
+        {
+          "key": "factory",
+          "label": {
+            "en": "Smart Mobility Plant",
+            "zh": "Smart Mobility Plant"
+          }
+        },
+        {
+          "key": "car",
+          "label": {
+            "en": "Assembly ≠ every part’s origin",
+            "zh": "组装地不等于每个零件的产地"
+          }
+        }
+      ]
     }
   ]
 }

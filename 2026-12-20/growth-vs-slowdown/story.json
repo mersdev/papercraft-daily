@@ -43,24 +43,123 @@
         "zh": "5.4% → 约 4.6%"
       },
       "art": "assets/step-jade.webp",
-      "layers": [
-        {
-          "src": "assets/step-gold.webp",
-          "x": 30,
-          "y": 72,
-          "w": 43
-        },
-        {
-          "src": "assets/owl.webp",
-          "x": 67,
-          "y": 32,
-          "w": 22
-        }
-      ],
+      "layers": [],
       "audio": {
         "en": "audio/01-en.mp3",
         "zh": "audio/01-zh.mp3"
-      }
+      },
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "How can an economy get"
+          },
+          {
+            "at": 1.38,
+            "text": "bigger while growth gets smaller?"
+          },
+          {
+            "at": 4.18,
+            "text": "In its December mission outlook,"
+          },
+          {
+            "at": 6.12,
+            "text": "as reported by Bernama, the IMF"
+          },
+          {
+            "at": 8.58,
+            "text": "projected that Malaysia’s economy would grow"
+          },
+          {
+            "at": 10.86,
+            "text": "by 5.4 percent in 2026,"
+          },
+          {
+            "at": 14.24,
+            "text": "then around 4.6 percent in 2027."
+          },
+          {
+            "at": 18.26,
+            "text": "Both rates are positive. To see"
+          },
+          {
+            "at": 21.1,
+            "text": "what that means, picture a staircase."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "经济变大，增速却变小，"
+          },
+          {
+            "at": 2.62,
+            "text": "怎么可能？据马新社报道，"
+          },
+          {
+            "at": 5.56,
+            "text": "国际货币基金组织在十二月"
+          },
+          {
+            "at": 7.98,
+            "text": "的考察展望中，预计马来"
+          },
+          {
+            "at": 10.14,
+            "text": "西亚经济在二零二"
+          },
+          {
+            "at": 11.86,
+            "text": "六年增长百分之五点四，"
+          },
+          {
+            "at": 14.68,
+            "text": "二零二七年增长"
+          },
+          {
+            "at": 16.2,
+            "text": "约百分之四点六。"
+          },
+          {
+            "at": 18.1,
+            "text": "两个数字都是正的。"
+          },
+          {
+            "at": 20.04,
+            "text": "我们用一段楼梯来看看。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 24.264,
+        "zh": 22.704
+      },
+      "motionTimes": {
+        "a": {
+          "en": 11.14,
+          "zh": 12.98
+        },
+        "b": {
+          "en": 14.72,
+          "zh": 16.4
+        }
+      },
+      "notes": [
+        {
+          "key": "a",
+          "label": {
+            "en": "2026 · 5.4% forecast",
+            "zh": "2026年 · 预测增长 5.4%"
+          }
+        },
+        {
+          "key": "b",
+          "label": {
+            "en": "2027 · about 4.6% forecast",
+            "zh": "2027年 · 预测增长约 4.6%"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -83,15 +182,132 @@
       "layers": [
         {
           "src": "assets/factory.webp",
-          "x": 74,
-          "y": 68,
-          "w": 37
+          "x": 18,
+          "y": 24,
+          "w": 19,
+          "kind": "inset",
+          "on": "gdp"
         }
       ],
       "audio": {
         "en": "audio/02-en.mp3",
         "zh": "audio/02-zh.mp3"
-      }
+      },
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "The height is the size"
+          },
+          {
+            "at": 1.18,
+            "text": "of the economy. GDP measures the value"
+          },
+          {
+            "at": 4.54,
+            "text": "of final goods and services produced here."
+          },
+          {
+            "at": 8.1,
+            "text": "Real GDP adjusts for changes in prices,"
+          },
+          {
+            "at": 11.32,
+            "text": "so we can compare how"
+          },
+          {
+            "at": 12.56,
+            "text": "much the economy actually produces."
+          },
+          {
+            "at": 15.52,
+            "text": "Growth is the percentage change in that"
+          },
+          {
+            "at": 17.64,
+            "text": "output from one year to the next."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "楼梯的高度代表经济规模。"
+          },
+          {
+            "at": 2.74,
+            "text": "国内生产总值，也就是 GDP，"
+          },
+          {
+            "at": 6.44,
+            "text": "衡量本地生产的最终"
+          },
+          {
+            "at": 7.98,
+            "text": "商品和服务的价值。"
+          },
+          {
+            "at": 10.24,
+            "text": "实际 GDP 排除价格变动，"
+          },
+          {
+            "at": 13.4,
+            "text": "方便我们比较经济到底"
+          },
+          {
+            "at": 15.18,
+            "text": "多生产了多少。增长率，"
+          },
+          {
+            "at": 18.3,
+            "text": "就是这个产出比上一年"
+          },
+          {
+            "at": 20.16,
+            "text": "多了或少了百分之多少。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 20.592,
+        "zh": 22.968
+      },
+      "motionTimes": {
+        "gdp": {
+          "en": 2.92,
+          "zh": 2.74
+        },
+        "real": {
+          "en": 8.1,
+          "zh": 10.24
+        },
+        "rate": {
+          "en": 16.34,
+          "zh": 17.16
+        }
+      },
+      "notes": [
+        {
+          "key": "gdp",
+          "label": {
+            "en": "Final goods and services",
+            "zh": "最终商品和服务"
+          }
+        },
+        {
+          "key": "real",
+          "label": {
+            "en": "Adjust for price changes",
+            "zh": "扣除价格变化的影响"
+          }
+        },
+        {
+          "key": "rate",
+          "label": {
+            "en": "Growth compares two years",
+            "zh": "增长率比较两年的产出"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -111,24 +327,130 @@
         "zh": "100 → 105.4 → 110.25"
       },
       "art": "assets/step-jade.webp",
-      "layers": [
-        {
-          "src": "assets/step-gold.webp",
-          "x": 30,
-          "y": 73,
-          "w": 44
-        },
-        {
-          "src": "assets/owl.webp",
-          "x": 67,
-          "y": 30,
-          "w": 20
-        }
-      ],
+      "layers": [],
       "audio": {
         "en": "audio/03-en.mp3",
         "zh": "audio/03-zh.mp3"
-      }
+      },
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "Start the index at 100."
+          },
+          {
+            "at": 2.74,
+            "text": "A rise of 5.4 percent takes it"
+          },
+          {
+            "at": 5.74,
+            "text": "to 105.4. Now grow that new level"
+          },
+          {
+            "at": 10,
+            "text": "by 4.6 percent. It reaches about 110.25."
+          },
+          {
+            "at": 16.62,
+            "text": "The second step is shorter,"
+          },
+          {
+            "at": 18.6,
+            "text": "but the staircase still goes up."
+          },
+          {
+            "at": 21.18,
+            "text": "These are example index points,"
+          },
+          {
+            "at": 23.48,
+            "text": "not actual GDP in ringgit."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "把起点设成一百。第一年"
+          },
+          {
+            "at": 2.74,
+            "text": "增长百分之五点四，"
+          },
+          {
+            "at": 4.9,
+            "text": "走到一百零五点四。"
+          },
+          {
+            "at": 6.94,
+            "text": "第二年要用这个新数字"
+          },
+          {
+            "at": 9,
+            "text": "作起点，再增加百分之"
+          },
+          {
+            "at": 11.12,
+            "text": "四点六，就走到约"
+          },
+          {
+            "at": 12.78,
+            "text": "一百一十点二五。"
+          },
+          {
+            "at": 14.72,
+            "text": "第二步较小，但人"
+          },
+          {
+            "at": 16.38,
+            "text": "还是往上走。这里是演示用"
+          },
+          {
+            "at": 19.04,
+            "text": "的指数，不是令吉金额。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 26.496,
+        "zh": 21.72
+      },
+      "motionTimes": {
+        "base": {
+          "en": 1.12,
+          "zh": 1.14
+        },
+        "first": {
+          "en": 5.6,
+          "zh": 5.1
+        },
+        "second": {
+          "en": 13.26,
+          "zh": 12.78
+        }
+      },
+      "notes": [
+        {
+          "key": "base",
+          "label": {
+            "en": "100 · starting index",
+            "zh": "100 · 起始指数"
+          }
+        },
+        {
+          "key": "first",
+          "label": {
+            "en": "105.4 · first step",
+            "zh": "105.4 · 第一级"
+          }
+        },
+        {
+          "key": "second",
+          "label": {
+            "en": "110.25 · still rising",
+            "zh": "110.25 · 仍在上升"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -148,18 +470,111 @@
         "zh": "正增长往上。负增长往下。"
       },
       "art": "assets/step-gold.webp",
-      "layers": [
-        {
-          "src": "assets/step-jade.webp",
-          "x": 74,
-          "y": 68,
-          "w": 28
-        }
-      ],
+      "layers": [],
       "audio": {
         "en": "audio/04-en.mp3",
         "zh": "audio/04-zh.mp3"
-      }
+      },
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "A smaller positive rate means"
+          },
+          {
+            "at": 1.82,
+            "text": "output is still rising. A negative"
+          },
+          {
+            "at": 4.98,
+            "text": "annual rate would mean output"
+          },
+          {
+            "at": 6.56,
+            "text": "is lower than the year before."
+          },
+          {
+            "at": 9.12,
+            "text": "Read the sign first, and then compare"
+          },
+          {
+            "at": 11.52,
+            "text": "the size of the numbers. That tells"
+          },
+          {
+            "at": 14.34,
+            "text": "you whether the economy stepped down,"
+          },
+          {
+            "at": 16.38,
+            "text": "or just took a smaller step up."
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "只要增长率还是正的，"
+          },
+          {
+            "at": 2.32,
+            "text": "全年产出就比上一年高。"
+          },
+          {
+            "at": 4.68,
+            "text": "如果全年增长率是负数，"
+          },
+          {
+            "at": 7.38,
+            "text": "产出才比上一年低。"
+          },
+          {
+            "at": 9.52,
+            "text": "先看正负号，再比较"
+          },
+          {
+            "at": 11.46,
+            "text": "数字大小。这样就能分清，"
+          },
+          {
+            "at": 14.44,
+            "text": "经济到底往下走了一步，"
+          },
+          {
+            "at": 16.48,
+            "text": "还是往上走，只是步子变小。"
+          }
+        ]
+      },
+      "duration": {
+        "en": 19.08,
+        "zh": 19.344
+      },
+      "motionTimes": {
+        "up": {
+          "en": 1.82,
+          "zh": 0.22
+        },
+        "down": {
+          "en": 4.56,
+          "zh": 6.54
+        }
+      },
+      "notes": [
+        {
+          "key": "up",
+          "label": {
+            "en": "Positive: higher output",
+            "zh": "正增长：产出增加"
+          }
+        },
+        {
+          "key": "down",
+          "label": {
+            "en": "Negative: lower output",
+            "zh": "负增长：产出减少"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -179,24 +594,115 @@
         "zh": "预测不等于结果"
       },
       "art": "assets/papers.webp",
-      "layers": [
-        {
-          "src": "assets/factory.webp",
-          "x": 25,
-          "y": 67,
-          "w": 28
-        },
-        {
-          "src": "assets/owl.webp",
-          "x": 74,
-          "y": 62,
-          "w": 21
-        }
-      ],
+      "layers": [],
       "audio": {
         "en": "audio/05-en.mp3",
         "zh": "audio/05-zh.mp3"
-      }
+      },
+      "cues": {
+        "en": [
+          {
+            "at": 0,
+            "text": "The IMF expected growth to ease"
+          },
+          {
+            "at": 2.2,
+            "text": "after unusually strong export growth."
+          },
+          {
+            "at": 5.38,
+            "text": "That’s a forecast and it can change."
+          },
+          {
+            "at": 8.44,
+            "text": "And national GDP isn’t your grocery"
+          },
+          {
+            "at": 10.82,
+            "text": "bill or your paycheque. Next time"
+          },
+          {
+            "at": 13.78,
+            "text": "a headline says growth is slowing,"
+          },
+          {
+            "at": 15.88,
+            "text": "ask: is output falling, or is it"
+          },
+          {
+            "at": 18.3,
+            "text": "still rising at a slower pace?"
+          }
+        ],
+        "zh": [
+          {
+            "at": 0,
+            "text": "国际货币基金组织预计，在出口"
+          },
+          {
+            "at": 3.18,
+            "text": "经历一段特别强劲的增长之后，"
+          },
+          {
+            "at": 6.06,
+            "text": "整体增速将放缓。"
+          },
+          {
+            "at": 8.04,
+            "text": "那只是预测，之后可能改变。"
+          },
+          {
+            "at": 11.32,
+            "text": "全国 GDP 也不是你的买"
+          },
+          {
+            "at": 13.66,
+            "text": "菜账单或薪水。下次"
+          },
+          {
+            "at": 16,
+            "text": "看到经济放缓的标题，"
+          },
+          {
+            "at": 18.28,
+            "text": "先问一句：产出变少了，"
+          },
+          {
+            "at": 20.66,
+            "text": "还是依然增加，只是速度变慢？"
+          }
+        ]
+      },
+      "duration": {
+        "en": 21.024,
+        "zh": 23.664
+      },
+      "motionTimes": {
+        "forecast": {
+          "en": 6.08,
+          "zh": 8.68
+        },
+        "house": {
+          "en": 10.44,
+          "zh": 13.82
+        }
+      },
+      "notes": [
+        {
+          "key": "forecast",
+          "label": {
+            "en": "Forecasts can change",
+            "zh": "预测可能改变"
+          }
+        },
+        {
+          "key": "house",
+          "label": {
+            "en": "GDP is not household income",
+            "zh": "GDP 不等于家庭收入"
+          }
+        }
+      ]
     }
   ]
 }
