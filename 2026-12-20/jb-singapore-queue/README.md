@@ -24,7 +24,7 @@ The next chart counts vehicles. In this example a lane starts empty. Twelve arri
 
 The reel palette is sampled from the paper car. The windshield gives the background cream `#EADCBD`, the rear trim gives the lettering green `#2E4E33`, and the roof gives the headline marigold `#EEBD50`.
 
-The reel uses [Raleway](https://fonts.google.com/specimen/Raleway) from Google Fonts, served locally under the [SIL Open Font License](../../brand/raleway-OFL.txt). The footer uses the [Instagram mark from Simple Icons](https://simpleicons.org/?q=instagram). Factual credits appear below captions. The worked example has no source line.
+The reel uses [Raleway](https://fonts.google.com/specimen/Raleway) from Google Fonts, served locally under the [SIL Open Font License](../../brand/raleway-OFL.txt). The footer uses the [Instagram mark from Simple Icons](https://simpleicons.org/?q=instagram). Each caption block is centered in the space between its scene content and the footer. Factual credits appear below captions. The worked example has no source line.
 
 The [ImageGen prompts](assets/imagegen-prompts.md) describe the new cutouts. Edit reel-cues.js for caption timings and reel.js for staging. The original 60-second cut is retained for comparison.
 

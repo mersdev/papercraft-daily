@@ -76,10 +76,20 @@ function caption(s,zh,credit,contentBottom){
       if(w<best){lines=pair;best=w;}
     }
   }
-  // Ignore the faint antialiasing fringe, then leave 10 output pixels below the note.
-  const top=(Math.ceil(contentBottom*scale-.25)+10)/scale;
-  lines.forEach((line,i)=>type(line,360,top+i*38,35,ink,570,700,true));
-  if(credit)type('('+credit+')',360,top+lines.length*38+10,26,ink,625,700,true);
+  const rows=lines.map((line,i)=>({text:line,offset:i*38,size:35,max:570}));
+  if(credit)rows.push({text:'('+credit+')',offset:lines.length*38+10,size:26,max:625});
+  let top=Infinity,bottom=-Infinity;
+  for(const row of rows){
+    ctx.font='700 '+row.size+family;
+    const width=ctx.measureText(row.text).width;
+    if(width>row.max)ctx.font='700 '+row.size*row.max/width+family;
+    const bounds=ctx.measureText(row.text);
+    top=Math.min(top,row.offset-bounds.actualBoundingBoxAscent);
+    bottom=Math.max(bottom,row.offset+bounds.actualBoundingBoxDescent);
+  }
+  const midpoint=(contentBottom+1218)/2;
+  const firstBaseline=midpoint-(top+bottom)/2;
+  rows.forEach(row=>type(row.text,360,firstBaseline+row.offset,row.size,ink,row.max,700));
   image('instagram',224,1233,30);
   type('PAPERCRAFT BY YING',365,1235,22,ink,268,700);
 }
