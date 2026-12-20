@@ -48,3 +48,7 @@ This repository stores approved original papercraft explainers, not the research
 ### Imagine with Ying branding
 
 Load the shared [brand theme](../../../brand/theme.css) and use the approved [palette and contrast guidance](../../../brand/README.md) for Papercraft Daily layouts, illustration prompts and social assets. Prefer paper cream, deep forest and marigold; coral and teal are supporting accents. Keep the source lessons’ interaction and sound-consent patterns without inheriting their Biology-specific palette. Keep data and anatomy colors when they are instructional.
+
+## Reel format
+
+Papercraft by Ying untangles long, messy, trending stories for Malaysian viewers. Cover tech, money, unusual true stories, grounded what-ifs and major international topics with a local hook, not just the news. Open with a concrete, accurate hook in the first three seconds; unfold one idea at a time with paper action; end with a clear takeaway. Target about **2 minutes**, never over **3 minutes**, in vertical **9:16**. After Bao approves the built story, save one recording in its topic folder and deliver an editable Canva version with separate text and audio where feasible. Do not publish to the social profiles without authorization. The web app retains English as default and Mandarin with matching Chinese captions as the other option.

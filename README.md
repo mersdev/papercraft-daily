@@ -20,3 +20,7 @@ The three topics and their recordings each require approval at the appropriate s
 ## Brand
 
 Use the [Imagine with Ying palette](brand/README.md) and [shared CSS tokens](brand/theme.css) for new editions.
+
+## Reel format
+
+Papercraft by Ying untangles long, messy, trending stories for Malaysian viewers. Cover tech, money, unusual true stories, grounded what-ifs and major international topics with a local hook, not just the news. Open with a concrete, accurate hook in the first three seconds; unfold one idea at a time with paper action; end with a clear takeaway. Target about **2 minutes**, never over **3 minutes**, in vertical **9:16**. After Bao approves the built story, save one recording in its topic folder and deliver an editable Canva version with separate text and audio where feasible. Do not publish to the social profiles without authorization. The web app retains English as default and Mandarin with matching Chinese captions as the other option.
