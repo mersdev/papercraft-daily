@@ -64,3 +64,15 @@ Every finished Papercraft by Ying Reel is **2:00–3:00 inclusive** and **vertic
 2. **Substance.** Explain why it matters, then build one idea at a time. Place meaningful, verified stats beside the relevant visual as the narration reaches them. Give each stat its units, timeframe, source, and any comparison or denominator needed to understand it. Clearly distinguish measured data, forecasts, and worked examples. Use the time for evidence, explanation and a practical implication; don't pad a thin topic.
 3. **Key message, then CTA.** Answer the hook in plain language before ending with one specific, relevant call to action: for example, check the live source, save a useful checklist, or share it with someone affected. Avoid a generic list of calls to follow, like, comment and share.
 4. **Production check.** Use the cream brand layout, approved Papercraft by Ying logo, a single clean voiceover, and centered 5–7-word captions. Check that the hook and takeaway make sense on mute, that every factual card matches its source, and that the exported runtime is within range. After Bao approves the built story, save one finished Reel in its topic folder and deliver an editable Canva version with separate text and audio where feasible. Do not post to social profiles without authorization. The web app remains English-default with optional Mandarin and matching Chinese captions.
+
+### Five-YES gate before video generation
+
+Review the title, opening beat, script, evidence, visual sequence and CTA as a cold viewer before rendering, recording or generating a finished Reel. Answer each independently:
+
+1. **Would I watch it three times?** Name the specific visual surprise or useful moment that rewards a replay; a loop or an eye-catching cover alone doesn't count.
+2. **Does it give me the information I came for?** State the answer plainly and support important claims with relevant, sourced evidence. Separate example math from measured results.
+3. **Is it obviously for me, immediately?** Identify the audience, place or everyday situation in the title/first frame. Prefer a specific question where it creates curiosity. Avoid unsupported claims about who's to blame.
+4. **Would I pay to keep getting this quality of content?** Name what makes the ongoing series worth paying for instead of getting similar information for free. Free follows, praise and views aren't evidence of willingness to pay; don't imply that actual demand has been proven.
+5. **Would I take this CTA after watching?** Ask for one useful, specific action and make it easy to do immediately. Don't tell viewers to use a link unless it's actually available where you say it is.
+
+If any answer is **NO** or unproven in the editorial review, do not generate the video yet. Revise the script or storyboard and rerun all five, or hold it and report what failed. A passing editorial review is not a guarantee of real audience behavior and does not replace Bao's existing approval before recording or social publishing. Recheck the finished export against the same five questions and the 2:00–3:00 runtime.
