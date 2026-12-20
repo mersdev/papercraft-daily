@@ -15,7 +15,7 @@ Three approved, interactive papercraft explainers for a Malaysian audience per e
       second-topic/
       third-topic/
 
-The three topics and their recordings each require approval at the appropriate stage. This repository does not auto-publish unreviewed stories.
+At least five topics are selected from the daily shortlist of ten. Build every topic Bao explicitly approves (including six or more). The topics and their recordings each require approval at the appropriate stage. This repository does not auto-publish unreviewed stories.
 
 ## Brand
 
