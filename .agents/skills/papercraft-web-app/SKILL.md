@@ -26,6 +26,13 @@ Use only these Microsoft neural voices. Generate both tracks for every new story
 - Run [narrate.py](scripts/narrate.py) before export. It synthesizes the cues with edge-tts, aligns them to word timings, balances volume and updates both durations. If either language runs under 2:00, expand its explanation with a relevant example or comparison and regenerate. Keep Xiaoxiao at normal speed. Trim copy over 3:00. Never pad with silence.
 - Keep music out of the speech files. The exporter loops [Paper Keys](../../../brand/paper-keys.flac), lowers it under speech and fades it out.
 
+## Limit every image and animation to 10 seconds
+
+- In both the HTML player and MP4, show each story image or animation for **at most 10 continuous seconds** (250 frames at 25 fps). Count entrances, loops, holds and exits. Keep only the background and permanent brand marks throughout.
+- Give each distinct visual its own scene ID. A caption change, new ID, camera move or animation restart does not reset the limit while the same visual remains. Replace it with a different illustration, comparison or action that advances the explanation.
+- After narration, check each language independently, including the final scene through the end of the audio. Split long passages at natural cue boundaries and update the renderer. Keep the narration intact.
+- The exporter checks consecutive scene IDs and drawn images. Review canvas-drawn animations across scene boundaries as well. Fix any overrun and rerun export before delivery.
+
 ## Match the player
 
 - Preserve the 1080 × 1920 canvas, responsive layout, tap and keyboard controls, focus, pause menu, language switch, silent playback, replay and `#preview`. English opens by default. Update titles, sources and actions for both languages.

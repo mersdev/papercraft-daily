@@ -32,11 +32,34 @@ async function render(language, seconds) {
     if (canvas.width!==1080 || canvas.height!==1920 || !(duration>=120 && duration<=180))
       throw Error('Expected 1080 × 1920, 120–180 seconds');
     if (Math.abs(duration-seconds)>1/25) throw Error('Cue duration does not match '+language+' narration');
+    const cues = timelines[Number(language==='zh')];
+    const scenes = cues.filter((cue,i)=>i===0 || cue[2]!==cues[i-1][2]);
+    for (const [i,[start,,id]] of scenes.entries()) {
+      const end = scenes[i+1]?.[0] ?? duration;
+      if (Math.round((end-start)*1000)>10000)
+        throw Error(language+' scene '+id+' at '+start+'s exceeds 10 seconds');
+    }
+
+    // Track each artwork once per frame, including across changes of scene.
+    const visible = new Set(), runs = new Map();
+    const drawImage = ctx.drawImage.bind(ctx);
+    ctx.drawImage = (img,...args)=>{
+      if (img!==art.instagram) visible.add(img.src || img);
+      drawImage(img,...args);
+    };
     const total = Math.round(duration*25);
     for (let i=0; i<total;) {
       const batch=[];
       while (batch.length<10 && i<total) {
-        frame(i++/25,language==='zh');
+        visible.clear();
+        frame(i/25,language==='zh');
+        for (const img of runs.keys()) if (!visible.has(img)) runs.delete(img);
+        for (const img of visible) {
+          if (!runs.has(img)) runs.set(img,i);
+          if (i-runs.get(img)>=250)
+            throw Error(language+' image '+img+' exceeds 10 seconds at '+i/25+'s');
+        }
+        i++;
         const jpg = await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.97));
         if (!jpg) throw Error('Empty canvas export');
         batch.push(jpg);
