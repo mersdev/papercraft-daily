@@ -57,6 +57,12 @@ Use one clean voice track per language. Cue motion and captions to the actual vo
 - Check the final MP4 is 1080 × 1920 or equivalent 9:16, runs 2:00–3:00 and keeps narration and visuals in sync.
 - Keep files in the topic folder. Do not publish to social profiles without authorization.
 
+## Voice and music
+
+Always master Bao’s selected recording before mixing. Preserve the original privately. Work from the original take, reduce rumble and background noise, tame sibilance, shape speech clarity with gentle EQ, compress uneven levels and limit peaks. Preserve pitch, breaths, pace and pauses. Aim for roughly −16 to −17 LUFS and true peaks below −1.5 dBTP. Keep a separate clean 48 kHz WAV. Use the cleaned speech alone for the narration input.
+
+Use the same [Paper Keys](../../../brand/paper-keys.flac) instrumental for every reel and language. The exporter loops it quietly, ducks it under speech and fades at the end. Never add it twice. Review speech clarity and timing before delivery. Keep personal voice files and mixes local unless publication is authorized.
+
 ## Export the approved page
 
 When the user requests an export of the completed page, render the video in the same task. Run the [exporter](scripts/export.mjs) from the repository root with Node, OpenCLI connected to Chrome, and FFmpeg. Replace the example folder with the approved topic.

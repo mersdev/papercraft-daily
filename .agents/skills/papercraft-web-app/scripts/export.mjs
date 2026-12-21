@@ -13,6 +13,11 @@ const audio = resolve(topic, 'audio/reel-'+lang+'.mp3');
 const output = resolve(topic, 'reel-'+lang+'.mp4');
 const temp = output+'.'+process.pid+'.partial.mp4';
 await access(audio);
+const {stdout: seconds} = await promisify(execFile)('ffprobe',[
+  '-v','error','-show_entries','format=duration','-of','csv=p=0',audio
+]);
+const fade = Math.max(0,Number(seconds.trim())-2);
+const mix = '[1:a]aresample=48000,asplit=2[v][sc];[2:a]volume=-14dB,afade=t=in:d=0.6,afade=t=out:st='+fade+':d=2[m];[m][sc]sidechaincompress=threshold=0.075:ratio=2:attack=25:release=420[bed];[v][bed]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.81:level=false:latency=true[out]';
 await access(resolve(topic,'index.html'));
 
 const session = 'reel-'+process.pid;
@@ -95,7 +100,8 @@ origin='http://127.0.0.1:'+server.address().port;
 try {
   await browser('open',origin+'/?lang='+lang,'--window','background');
   encoder=spawn('ffmpeg',['-nostdin','-loglevel','error','-f','image2pipe','-framerate','25',
-    '-c:v','mjpeg','-i','pipe:0','-i',audio,'-map','0:v','-map','1:a','-c:v','libx264',
+    '-c:v','mjpeg','-i','pipe:0','-i',audio,'-stream_loop','-1','-i','brand/paper-keys.flac',
+    '-filter_complex',mix,'-map','0:v','-map','[out]','-c:v','libx264',
     '-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k',
     '-movflags','+faststart','-shortest',temp],{stdio:['pipe','ignore','inherit']});
   encoder.on('error',fail);
