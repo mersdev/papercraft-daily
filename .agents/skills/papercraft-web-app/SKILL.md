@@ -7,6 +7,10 @@ description: Create or revise Papercraft Daily topics using the Causeway index.h
 
 ## Start from the Causeway files
 
+Prepare English and spoken Mandarin scripts before producing the video. Open with a short question that makes the viewer feel a specific consequence, cost or decision. Make the stakes honest and answer the question in the story. Read the opening aloud and cut any preamble.
+
+For Bao's narration, provide the scripts and a bilingual HTML recorder using [the recording page](../../../2026-12-21/record.html) as a template. Let Bao record, review and save each take locally. Wait for the selected recordings before generating the video. Align each language’s cues, scene changes and duration to its actual take. Keep the original recordings. Use a synthetic voice only if requested.
+
 Use [the original index.html](../../../2026-12-20/jb-singapore-queue/index.html) as the actual template. Compare the result with the [published page](https://mersdev.github.io/papercraft-daily/2026-12-20/jb-singapore-queue/) and [146-second video](../../../2026-12-20/jb-singapore-queue/Causeway-Papercraft-Reel-146s.mp4). Leave the reference files intact.
 
 1. Create `YYYY-MM-DD/<topic-slug>/` using the editorial date in Malaysia. Copy the reference `index.html`, `reel.js`, `reel-cues.js` and `assets/instagram.svg` into the same relative locations. Keep the shared brand paths. Create the new topic's artwork, narration and README there.
