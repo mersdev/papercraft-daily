@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI task check | Papercraft by Ying</title>
+<link rel="stylesheet" href="../../brand/raleway.css">
+<style>
+@font-face{font-family:"Noto Sans SC";src:url("assets/noto-sans-sc.woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}body{margin:auto;max-width:660px;padding:20px 20px 42px;background:#eadcbd;color:#2e4e33;font:700 17px/1.55 Raleway,system-ui}:lang(zh-Hans){font-family:"Noto Sans SC",system-ui,sans-serif}header,nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}nav{justify-content:flex-start;margin:16px 0}h1{font-size:clamp(34px,8vw,56px);line-height:1.05}h2{font-size:1.35rem;margin-bottom:.3rem}a{color:#204a2c}button{font:inherit;cursor:pointer;border:0;background:#2e4e33;color:#fff0cb;border-radius:10px;padding:8px 14px;min-height:44px}button[aria-pressed=true]{background:#eebd50;color:#2e4e33}.scene{height:174px;max-width:min(100%,400px);object-fit:contain;display:block;margin:16px 0}li+li{margin-top:.72rem}:focus-visible{outline:3px solid #9c391e;outline-offset:3px}
+</style>
+<main><header><a id="back" href="index.html">Back to player</a><button id="lang">中文</button></header>
+<h1 id="title"></h1><p id="dek"></p><nav id="actions"><button id="one"></button><button id="two"></button><button id="three"></button></nav>
+<img id="art" class="scene" src="assets/shot-18.webp" alt=""><p id="result" role="status"></p>
+<h2 id="sourcesHeading"></h2><ul id="sources"></ul></main>
+<script>
+const $=id=>document.getElementById(id);
+const modes=[
+['Draft','起草','Choose one regular task, like making a meeting invitation. Use an approved tool and time both the draft and your review. Keep sensitive data out of unapproved tools.','选一项日常任务，例如起草会议邀请。用公司批准的工具，把起草和检查一起计时。敏感资料不要放进未经批准的工具。',18],
+['Check','核对','Check names, dates and promises against the original messages. Keep a note of one thing the tool missed, and what it cost to correct.','对照原本讯息，核对人名、日期和已经答应的事。记下一项工具漏掉的内容，以及改正花了多少时间。',19],
+['Decide','决定','Name one decision you still own. In the calendar example, that’s deciding which call comes first. Agree who owns that decision before the workflow becomes routine.','写下来，哪一个决定还是得你做。排日程的例子里，就是决定先打给谁。变成常规流程之前，先说好由谁负责。',20]
+];
+const sources=[
+['Original episode · Eight 无限《钱包好》','原节目 · Eight 无限《钱包好》','https://www.youtube.com/watch?v=Bubg4XRSrn0'],
+['ILO–NASK · May 2025 global GenAI exposure study','国际劳工组织与波兰国家研究所 · 2025年全球研究','https://www.ilo.org/publications/generative-ai-and-jobs-2025-update']
+];
+let zh=new URLSearchParams(location.search).get('lang')==='zh',s=0;
+const tr=(a,b)=>zh?b:a;
+function render(){
+ document.documentElement.lang=tr('en','zh-Hans');$('lang').textContent=tr('中文','EN');$('back').textContent=tr('Back to player','返回播放器');$('back').href='index.html'+tr('','?lang=zh');
+ $('title').textContent=tr('Try one weekly task','试一件每周都做的事');$('dek').textContent=tr('Separate the draft, the checks and the decision. Don’t judge your entire job from one demo.','分清楚谁起草、谁核对、谁做决定。不要靠一次演示就判断整份工作。');$('actions').setAttribute('aria-label',tr('Task test','任务检查'));
+ ['one','two','three'].forEach((n,i)=>{$(n).textContent=modes[i][+zh];$(n).setAttribute('aria-pressed',String(i===s));});
+ $('art').src='assets/shot-'+modes[s][4]+'.webp';$('result').textContent=modes[s][2+Number(zh)];
+ $('sourcesHeading').textContent=tr('Sources','资料来源');
+ $('sources').replaceChildren(...sources.map(([en,cn,url])=>{const li=document.createElement('li'),a=document.createElement('a');a.href=url;a.textContent=tr(en,cn);li.append(a);return li}));
+}
+['one','two','three'].forEach((n,i)=>$(n).onclick=()=>{s=i;render()});$('lang').onclick=()=>{zh=!zh;render()};render();
+</script></html>

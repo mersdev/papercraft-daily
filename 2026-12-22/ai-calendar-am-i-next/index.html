@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#eadcbd">
+<title>If AI Can Run My Calendar, Am I Next? | Papercraft by Ying</title>
+<link rel="stylesheet" href="../../brand/theme.css">
+<link rel="preload" href="../../brand/raleway-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../brand/raleway.css">
+<style>
+@font-face{font-family:"Noto Sans SC";src:url("assets/noto-sans-sc.woff2") format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;color:#2e4e33;background:#eadcbd;font:700 1rem Raleway,system-ui}
+html:lang(zh-Hans) body,#lang{font-family:"Noto Sans SC",var(--brand-font-body-zh)}
+main{position:relative;margin:auto;width:min(100%,56.25svh);min-width:min(100%,280px)}
+canvas{display:block;width:100%;height:auto;cursor:pointer}
+main:has(aside:not([hidden])){width:min(100%,calc((100svh - 108px)*.5625));min-width:min(100%,230px)}
+aside{position:relative;margin:0 auto .4rem;display:flex;justify-content:center;flex-wrap:wrap;gap:.4rem}
+[hidden]{display:none!important}
+button{border:0;border-radius:12px;padding:.5rem .6rem;min-height:44px;color:#eebd50;background:#2e4e33;font:inherit;font-size:clamp(.73rem,3.3vw,.9rem);text-decoration:none;display:grid;place-items:center;cursor:pointer}
+@media(max-width:360px),(max-height:710px){
+  aside{display:grid;grid-template-columns:1fr 1fr}
+
+}
+:focus-visible{outline:3px solid #b54c15}
+dialog{border:0;border-radius:20px;background:#eadcbd;color:inherit;width:min(95%,410px);padding:1.2rem;text-align:center}
+dialog::backdrop{background:#2e4e3377}
+h2{margin:.25em auto;font-weight:900}
+dialog p{line-height:1.45}
+#close{margin:.7em auto 0;padding-inline:1.5em}
+</style>
+</head>
+<body>
+<main>
+<canvas width="1080" height="1920" tabindex="0" role="button" aria-describedby="transcript" aria-label="Pause to see playback options"></canvas>
+<output hidden id="transcript"></output>
+<aside hidden>
+<button id="resume">Play</button><button id="sound">Play with sound</button>
+<button id="lang">中文</button><button id="try">Try it</button>
+</aside>
+</main>
+<dialog aria-labelledby="prompt">
+<h2 id="prompt"></h2><p id="hint"></p>
+<p><a id="story" href="story.html">Try the task check</a> · <a id="mp4" href="reel-en.mp4">MP4</a></p><button id="close"></button>
+</dialog>
+<audio preload="metadata" src="audio/reel-en.mp3?v=calendar-job"></audio>
+<script src="reel-cues.js?v=calendar-job"></script>
+<script src="reel.js?v=calendar-job"></script>
+<script src="player.js?v=calendar-job"></script>
+</body>
+</html>
