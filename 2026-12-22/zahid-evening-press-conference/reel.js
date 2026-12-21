@@ -9,7 +9,7 @@ const cream='#eadcbd', ink='#2e4e33', gold='#eebd50';
 ctx.fillStyle=cream;ctx.fillRect(0,0,720,1280);
 const rust='#9c391e', teal='#036d61';
 const art={};
-const pictures=[...Array.from({length:24},(_,i)=>'shot-'+String(i).padStart(2,'0')),'instagram'].join(' ');
+const pictures=[...Array.from({length:30},(_,i)=>'shot-'+String(i).padStart(2,'0')),'instagram'].join(' ');
 const ready=Promise.all([document.fonts.load('900 92px Raleway'),
   document.fonts.load('900 75px "Noto Sans SC"','中文'),
   document.fonts.load('700 35px "Noto Sans SC"','中文'),
@@ -103,44 +103,46 @@ const clamp=x=>Math.min(1,Math.max(0,x));
 const ease=x=>1-(1-clamp(x))**3;
 
 
-const shots=[
-["Do I |have to","vote |again?","我们|又要","投票|了吗？"],
-["Two |seats.","Two |different roles.","两张|椅子","两个|职务"],
-["Zahid’s |evening","press |conference","扎希|晚间","记者会|说了什么？","21 Dec 2026 · Malaysia","2026年12月21日 · 马来西亚","Pocketimes · 0:10"],
-["Full |attendance.","Seven joined |online.","最高理事|全到","七人|线上出席","","","Pocketimes · 0:10–0:26"],
-["UMNO and |BN","pull |support","巫统与国阵|宣布","不再|支持首相","","","Pocketimes · 1:37–2:02"],
-["Zahid says:|","Ministers |resigned","扎希|说","正副部长|总辞","He gave the morning as the effective timing","扎希说，辞职自当天早上起","Pocketimes · 2:15–2:38"],
-["Anwar’s |earlier","Khaled |announcement","安华|较早宣布","卡立|接任副揆","","","Anwar press conference · 21 Dec"],
-["Zahid: |no","Cabinet |appointments","扎希|说","不接受|内阁职务","","","Pocketimes · 3:57–4:12"],
-["The |coalition","agreement |dispute","团结政府|协议","引发|任命之争","Clauses 5 and 9 · Zahid’s allegation","第5和第9条 · 扎希的指控","Pocketimes · 4:54–6:29"],
-["A |party’s claim.","Not a |House finding.","政党的|说法","不是|国会结论"],
-["Chair |one:","the |Cabinet","第一张|椅子","内阁|职务"],
-["Chair |two:","your |constituency","第二张|椅子","选区|议席"],
-["You elected |an MP.","Not a |minister.","你投票选|议员","不是|选部长","","","Parliament of Malaysia"],
-["Can the |prime minister","still command |confidence?","首相是否|仍获","多数议员|信任？","","","Federal Constitution · Art. 43"],
-["A |headcount.","Not a |vote.","这是|估算","不是|表决","About 126 supporters · Reuters estimate","约126名议员支持 · 路透社当时估算","Reuters · 21 Dec 2026"],
-["Anwar |said","he had a |majority","安华|说","仍有|多数支持","","","Anwar press conference · 21 Dec"],
-["If majority |confidence","is actually |lost","如果真的|失去","多数议员|信任","","","Federal Constitution · Art. 43(4)"],
-["The PM can |ask","the King can |refuse","首相可|请求解散","元首可|不批准","","","Federal Constitution · Arts. 40 & 43"],
-["No |dissolution?","Cabinet |resigns.","若不|解散国会","内阁必须|呈辞","After loss of majority confidence","失去多数议员信任之后","Federal Constitution · Art. 43(4)"],
-["Another PM,|","without a |general election","也可能|换首相","未必|先大选","","","Federal Constitution · Art. 43(2)(a)"],
-["If Parliament |dissolves","the election |clock starts","国会若|解散","大选才|开始倒数","General election within 60 days","60天内必须举行全国大选","Federal Constitution · Art. 55(4)"],
-["Zahid |called for","a fresh |mandate","扎希|促请解散","让选民|重新授权","A call, not an election announcement","这是呼吁，不是大选公告","Pocketimes · 8:10–8:45"],
-["One |headline.","Which seat |changed?","看到|政局新闻","先问|哪张椅子变了？"],
-["Check |official","dates |before planning","准备|投票之前","先看|官方日期"]
+const order=[24,25,6,19,5,26,2,3,4,18,7,8,9,16,27,1,17,11,28,10,21,14,15,29];
+const conf='Anwar’s briefing · 21 Dec 2026';
+const pm='安华记者会 · 2026年12月21日';
+const q=[
+ ['Did Zahid |defy','the |King?','扎希|有违抗','国家|元首吗？'],
+ ['Consent |doesn’t','prove an |order.','元首|同意','不等于|直接下令'],
+ ['Zahid’s |resignation','was |accepted','扎希辞去|副首相','获元首|接受','','',conf,pm],
+ ['Khaled |approved','as |successor','卡立|接任','获元首|同意','','',conf,pm],
+ ['Other ministers |to','stay, |Anwar said','安华称|其他','正副部长|获准留任','','',conf,pm],
+ ['What did |Anwar','actually |announce?','安华|宣布的','具体|是什么？','','',conf,pm],
+ ['Zahid’s |evening','press |conference','扎希|召开','晚间|记者会','21 December 2026','2026年12月21日','Pocketimes · 0:10'],
+ ['An internal |party','meeting, |not a vote','这是|党内会议','不是|国会表决','','','Pocketimes · 0:10–0:26'],
+ ['UMNO and |BN','pull |support','巫统与国阵|不再','支持|安华','','','Pocketimes · 1:37–2:02'],
+ ['Zahid says |they','resigned |together','扎希称|正副部长','当天早上|已总辞','','','Pocketimes · 2:15–2:38'],
+ ['Zahid: no |Cabinet','posts for |UMNO','扎希说|巫统','不接受|内阁职务','','','Pocketimes · 3:57–4:12'],
+ ['He cited |the','coalition |agreement','扎希引用|团结政府','协议|条款','Clauses 5 and 9','第5与第9条','Pocketimes · 4:54–6:29'],
+ ['A party |dispute.','Not a royal |instruction.','政党协议|之争','不是|元首下令的证据'],
+ ['The King |generally','acts on |advice','一般按|建议行事','宪法|另有规定除外','','','Federal Constitution · Art. 40','联邦宪法第40条'],
+ ['A minister |may','resign |from office','部长可以|辞职','首相适用|不同规则','','','Federal Constitution · Art. 43(5)','联邦宪法第43条第5款'],
+ ['Resigning |isn’t proof','of royal |defiance','有人|辞职','不等于|违抗元首'],
+ ['Royal |approval','as reported |by Anwar','元首批准|什么','这是|安华的说法','','',conf,pm],
+ ['A direct |order?','Every resignation |accepted?','是否|直接下令？','辞呈是否|都获接受？'],
+ ['Check the |palace','text or |formal record','要确认|就看','王宫原文|或正式文件'],
+ ['Cabinet job |isn’t','your |MP seat','内阁|职务','不是|国会议席'],
+ ['Coalition exit |isn’t','an |election','退出|执政联盟','不等于|马上大选','','','Federal Constitution · Arts. 43 & 55','联邦宪法第43及55条'],
+ ['Defy the |King?','Not |established.','是否|违抗元首？','公开说法|证据不足'],
+ ['One |announced it.','One |rejected it.','安华|宣布改组','扎希|表明不接受'],
+ ['Read the |actual words.','Consent, advice, |or order?','先看|原文','同意、建议|还是指示？']
 ];
 function frame(t,zh=false){
  family=zh?chinese:english;
- const cues=timelines[+zh];
- let i=0;
+ const cues=timelines[+zh];let i=0;
  while(i+1<cues.length&&t>=cues[i+1][0])i++;
  const id=cues[i][2],dt=t-cues.find(c=>c[2]===id)[0];
- const [a,b,c,d,enNote,zhNote,credit]=shots[id];
+ const [a,b,c,d,enNote,zhNote,credit,zhCredit]=q[id];
  ctx.fillStyle=cream;ctx.fillRect(0,0,720,1280);
  headline(zh?c:a,zh?d:b,zh);
- image('shot-'+String(id).padStart(2,'0'),360,583+(1-ease(dt/.55))*30,582,0,455);
+ image('shot-'+String(order[id]).padStart(2,'0'),360,583+(1-ease(dt/.55))*30,582,0,455);
  const note=zh?zhNote:enNote;
  if(note)type(note,360,877,28,ink,635,750);
- caption(cues[i][1],zh,credit,note?891:834);
+ caption(cues[i][1],zh,zh?(zhCredit??credit):credit,note?891:834);
  return i;
 }

@@ -14,7 +14,7 @@ function draw(){
 function controls(){
   menu.hidden=playing;
   document.documentElement.lang=tr('en','zh-Hans');
-  document.title=tr('BN pulled out. Do I have to vote again?','国阵退出，我们又要投票了吗？')+' | Papercraft by Ying';
+  document.title=tr('Did Zahid defy the King?','扎希有违抗国家元首吗？')+' | Papercraft by Ying';
   byId('resume').textContent=time>=duration?tr('Replay','重播'):tr('Play silent','静音播放');
   byId('sound').textContent=tr('Play with sound','有声播放');
   byId('lang').textContent=tr('中文','EN');
@@ -62,14 +62,14 @@ byId('lang').onclick=()=>{
   zh=!zh;
   duration=lengths[+zh];
   time=timelines[+zh].find(c=>c[2]===scene)?.[0]??0;
-  audio.src=tr('audio/reel-en.mp3','audio/reel-zh.mp3');
+  audio.src=tr('audio/reel-en.mp3?v=royal-consent','audio/reel-zh.mp3?v=royal-consent');
   history.replaceState(null,'',location.pathname+tr('','?lang=zh')+location.hash);
   controls();draw();
 };
 
 byId('try').onclick=()=>{
   byId('prompt').textContent=tr('What changed?','究竟变了什么？');
-  byId('hint').textContent=tr('See what Zahid said, then compare a Cabinet job with a seat in Parliament.','查看扎希记者会的重点，分清内阁职务和国会议席。');
+  byId('hint').textContent=tr('Compare what Anwar said the King approved with what Zahid said his party rejected.','对照安华说元首批准的事，以及扎希晚间拒绝的安排。');
   byId('close').textContent=tr('Back','返回');
   byId('story').href='story.html'+tr('','?lang=zh');
   byId('story').textContent=tr('Read the timeline','查看时间线与来源');
@@ -78,7 +78,7 @@ byId('try').onclick=()=>{
 };
 byId('close').onclick=()=>dialog.close();
 ready.then(()=>{
-  if(zh)audio.src='audio/reel-zh.mp3';
+  if(zh)audio.src='audio/reel-zh.mp3?v=royal-consent';
   controls();draw();
   if(location.hash==='#preview'&&!matchMedia('(prefers-reduced-motion: reduce)').matches)play(false);
 });

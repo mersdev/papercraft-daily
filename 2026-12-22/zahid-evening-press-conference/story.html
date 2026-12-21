@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Press conference timeline | Papercraft by Ying</title>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Did Zahid defy the King? | Papercraft by Ying</title>
 <link rel="stylesheet" href="../../brand/raleway.css">
 <style>
 @font-face{font-family:"Noto Sans SC";src:url("assets/noto-sans-sc.woff2");font-weight:100 900;font-display:swap}
@@ -21,6 +21,7 @@ const events=[
 const sources=[
 ['Evening press conference · Pocketimes','晚间记者会 · 百格',yt],
 ['Anwar’s earlier press conference','安华较早召开的记者会','https://www.youtube.com/watch?v=FZzIWZgL89s'],
+['Bernama quoting Anwar · Royal consent announced','马新社引述安华 · 元首同意的事项','https://www.bernama.com/en/general/news.php?id=2650559'],
 ['BN’s morning statement · Bernama','国阵早间声明 · 马新社','https://www.bernama.com/en/politics/news.php?id=2650308'],
 ['Parliament of Malaysia · Dewan Rakyat','马来西亚国会 · 下议院','https://www.parlimen.gov.my/maklumat-umum.html?lang=bm&uweb=dr'],
 ['Reuters · Support estimate, not a House vote','路透社 · 支持人数估算，并非国会表决','https://www.reuters.com/world/asia-pacific/malaysias-barisan-nasional-coalition-withdraws-support-pm-ministers-resign-2026-12-21/'],
@@ -29,15 +30,15 @@ const sources=[
 ['Election Commission of Malaysia','马来西亚选举委员会','https://www.spr.gov.my/']
 ];
 const modes=[
-['Cabinet job','内阁职务','Resigning from Cabinet does not by itself cause a parliamentary vacancy or a new federal election.','辞去内阁职务本身，并不会令国会议席出现空缺，也不会自动触发大选。',10],
-['Parliamentary seat','国会议席','People elect MPs for their constituencies. A different MP may become prime minister if the King judges that person likely to command majority confidence.','选民选出国会议员代表选区。若元首判断另一名议员有可能获多数信任，可以委任该议员为首相。',11],
-['General election','全国大选','A call to dissolve Parliament is not a dissolution. Once Parliament is dissolved, Article 55(4) requires a general election within 60 days.','呼吁解散国会，不等于国会已经解散。国会正式解散后，联邦宪法第55条第4款规定须在60天内大选。',20]
+['Royal consent','元首同意','Anwar said the King accepted Zahid’s resignation, consented to Khaled’s appointment and agreed to retain the existing ministers and deputy ministers, including BN’s. This is Anwar’s public account.','安华说，元首接受扎希辞职，同意卡立接任，也同意原有正副部长留任，包括国阵成员。这是安华的公开说法。',24],
+['Party decision','政党决定','Zahid reaffirmed the withdrawal of support, said BN ministers had resigned, and rejected Cabinet posts. He cited the coalition agreement. That does not establish a direct royal instruction.','扎希重申撤回支持，称国阵部长已辞职，并拒绝内阁职务。他引用了政党协议，但这不能证明元首亲自下令。',2],
+['Constitution','联邦宪法','Article 40 generally requires the King to act on advice, subject to exceptions. Article 43(5) allows a minister other than the prime minister to resign. Neither answers whether a specific order existed without an official record.','宪法第40条规定，除了宪法另有规定，元首一般按建议行事。第43条第5款允许首相以外的部长辞职。要判断是否存在具体指示，仍须看正式纪录。',16],
 ];
 let zh=new URLSearchParams(location.search).get('lang')==='zh',s=0;
 const tr=(en,cn)=>zh?cn:en;
 function render(){
  document.documentElement.lang=tr('en','zh-Hans');$('lang').textContent=tr('中文','EN');$('back').textContent=tr('Back to player','返回播放器');$('back').href='index.html'+tr('','?lang=zh');
- $('title').textContent=tr('Do I have to vote again?','我们又要投票了吗？');$('dek').textContent=tr('What Zahid said on the evening of 21 December 2026, and what it means for voters. This is a dated recap, not a live status board.','回顾扎希2026年12月21日晚上的记者会，以及这对选民意味着什么。本页不是实时政局更新。');
+ $('title').textContent=tr('Did Zahid defy the King?','扎希有违抗国家元首吗？');$('dek').textContent=tr('What the two public briefings on 21 December 2026 establish: consent as reported by Anwar, and Zahid’s rejection of Cabinet appointments. They do not establish a direct order from the King to Zahid.','对照2026年12月21日两场记者会：安华说元首同意什么，扎希拒绝什么。公开说法不足以证明元首曾直接下令扎希。');
  $('actions').setAttribute('aria-label',tr('What changed?','究竟变了什么？'));
  ['cab','house','poll'].forEach((id,i)=>{$(id).textContent=modes[i][+zh];$(id).setAttribute('aria-pressed',String(i===s));});
  $('art').src='assets/shot-'+String(modes[s][4]).padStart(2,'0')+'.webp';$('result').textContent=modes[s][2+Number(zh)];
