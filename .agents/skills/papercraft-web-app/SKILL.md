@@ -7,10 +7,16 @@ description: Build Papercraft Daily bilingual HTML players and export English an
 
 For each selected topic, go straight to both AI-narrated reels in the same task. Keep narration text internal. Skip script previews and intermediate approvals.
 
+## Open every Reel with the viewer’s worry
+
+- Start the first spoken line, first caption and opening visual with the same **anxious, specific question**. Put the question itself in the first three seconds, before the topic name, presenter introduction, or context. Start with a moment the viewer can picture, a decision they might face, or a downside they are trying to avoid.
+- Write from the viewer's point of view: what might I lose, miss, pay for, or get wrong? Instead of “Malaysia’s market outlook,” ask “Buy Malaysian stocks now, or wait and risk missing the rebound?” Match the stakes to the evidence; do not invent urgency, promise an outcome, or use fear for its own sake.
+- Give a useful first clue early, then answer the same worry in plain language. Close with one concrete thing the viewer can check, compare or do. Write each language naturally rather than translating the hook word for word.
+
 ## Build the story
 
 1. Use the Malaysia editorial date and create `YYYY-MM-DD/<topic-slug>/`. Start from the [BN player](../../../2026-12-21/bn-withdrawal/index.html), `player.js`, `reel.js`, `reel-cues.js` and `assets/instagram.svg`. Keep shared brand paths. Put artwork, audio, exports and a README with dated sources in the topic folder.
-2. Open with a concrete question and show a paper action within three seconds. Give an early clue, explain the cause, compare two outcomes and answer the question. Close with one specific action. Write conversational Mandarin in its own rhythm. Keep facts consistent across languages.
+2. Use the viewer’s worry as the opening question and show a paper action within three seconds. Give an early clue, explain the cause, compare two outcomes and answer the question. Close with one specific action. Write conversational Mandarin in its own rhythm. Keep facts consistent across languages.
 3. Verify claims. Give figures their date, place, units and denominator. Distinguish reported events, estimates and examples. Credit factual claims below the relevant caption and link the original sources in the player and README.
 
 ## Generate all papercraft artwork with ImageGen
