@@ -20,6 +20,9 @@ The coin inside an envelope is part of the envelope illustration. Only the separ
 
 The [Instagram savings challenge](https://www.instagram.com/p/DgkLIKZK4Wb/) inspired the question. The amounts are a worked example. Whether the plan fits depends on how much is left after essential expenses.
 
-## Preview
+## Watch the 2:26 reel
+
+- [English narration and captions](./reel-en.mp4)
+- [普通话旁白与简体中文字幕](./reel-zh.mp4)
 
 The 146-second web preview uses the [Causeway reel](../../2026-12-20/jb-singapore-queue/Causeway-Papercraft-Reel-146s.mp4) layout, locally hosted Raleway and the original Instagram footer. The pig, envelope and loose coin are original ImageGen cutouts. The bill and checklist come from the [fixed deposit story](../../2026-12-20/fixed-deposit-vs-savings/). The English and Mandarin tracks use synthesized voices with a shared caption timeline.

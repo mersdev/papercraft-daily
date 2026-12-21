@@ -1,11 +1,18 @@
 ---
 name: papercraft-web-app
-description: Build Papercraft Daily explainers and reels in the visual style of the Causeway Reel. Use this skill for new or revised papercraft story pages, reel previews and finished reels.
+description: Create or revise Papercraft Daily topics using the Causeway index.html player and canvas layout, then export approved stories as narrated MP4 reels from the same frames.
 ---
 
-# Papercraft Daily reel style
+# Papercraft Daily — one page and video per topic
 
-Use the published [Causeway Reel](https://mersdev.github.io/papercraft-daily/2026-12-20/jb-singapore-queue/) as the visual reference for every new Papercraft Daily page, scene and reel. Keep the same visual language when the subject changes. Do not use the SPM biology gallery as a visual reference.
+## Start from the Causeway files
+
+Use [the original index.html](../../../2026-12-20/jb-singapore-queue/index.html) as the actual template. Compare the result with the [published page](https://mersdev.github.io/papercraft-daily/2026-12-20/jb-singapore-queue/) and [146-second video](../../../2026-12-20/jb-singapore-queue/Causeway-Papercraft-Reel-146s.mp4). Leave the reference files intact.
+
+1. Create `YYYY-MM-DD/<topic-slug>/` using the editorial date in Malaysia. Copy the reference `index.html`, `reel.js`, `reel-cues.js` and `assets/instagram.svg` into the same relative locations. Keep the shared brand paths. Create the new topic's artwork, narration and README there.
+2. Preserve the HTML structure, styles, 1080 × 1920 canvas, responsive sizing, focus handling, pause menu, tap and keyboard controls, replay, `?lang=zh` and `#preview` behavior. Replace the title, transcript, action and companion links. Remove the traffic camera button **and** its event code, hard-coded cue offsets and obsolete cache keys. Keep topic-specific interactions in the companion story or pause menu.
+3. In [reel.js](../../../2026-12-20/jb-singapore-queue/reel.js), retain the 720 × 1280 logical coordinates, font and image loading, `image`, `type`, `headline` and `caption` helpers. Replace the asset list, bridge drawing and scene branches. Keep `ready` and a deterministic `frame(seconds, zh)` that redraws the entire canvas and returns the active cue index. Use the same renderer for playback, seeking and export.
+4. Replace the [cue sheet](../../../2026-12-20/jb-singapore-queue/reel-cues.js) with ordered `[startSeconds, english, simplifiedChinese]` entries starting at zero. Set `duration` once from the new timeline. Align both voice tracks to the cues, store them in `audio/reel-en.mp3` and `audio/reel-zh.mp3`, and switch the audio source with the language. Remove the original English-only sound restriction when Mandarin is available.
 
 ## Match the reel
 
@@ -13,7 +20,8 @@ Use the published [Causeway Reel](https://mersdev.github.io/papercraft-daily/202
 - Use the car's deep green trim at **#2E4E33** and marigold roof at **#EEBD50** for display text. Coral and teal can distinguish different objects or quantities.
 - Use the locally hosted Google Fonts **Raleway** file at [brand/raleway.css](../../../brand/raleway.css). Use bold or black weights for short, prominent uppercase headlines and bold reading weights for captions, figures and labels. Keep the reel's two-tone headline treatment.
 - Keep original papercraft cutouts tactile, folded, layered and consistent with the Causeway car. Use ImageGen to make new illustrated scene elements. Keep text, captions, arithmetic and labels live in the layout or render code.
-- Prefer a large central illustration with simple, countable visual units beside the key figure. Match each statistic to visible objects. A time pictogram may use one car per five minutes. Label the scale as an illustration so it is distinct from a measured queue.
+- Lead with pictures. Animate countable paper objects to show what changes, keep one short scale or result beside them, and move detailed arithmetic to the companion story. For instance, a savings story can add one envelope each payday and a separate coin at quarter end.
+- Use `headline(first, second, zh)` with a single `|` in each line to switch ink. Keep artwork below the title and above the scale near y=900. Pass the actual bottom of the content to `caption` so the caption block centers above the footer at y=1218.
 - Use a vertical 9:16 frame. Keep the scene headline at the top, the large visual and simple chart in the middle, the narration caption below the scene content, and the Papercraft by Ying brand mark at the bottom. Center the entire caption and any factual source credit halfway between the final content and the top edge of the brand mark.
 - Use the approved owl wordmark where the reel already uses it and the Instagram mark beside the Papercraft by Ying footer lockup. Do not redraw or alter the supplied marks.
 - Keep controls out of finished video frames. For a web preview, reveal accessible playback and language controls when the viewer pauses.
@@ -43,3 +51,14 @@ Use one clean voice track per language. Cue motion and captions to the actual vo
 - Open the actual page over HTTP and check English and Chinese, visual counts, narration and captions, pause and replay, mobile layout and the published Pages version.
 - Check the final MP4 is 1080 × 1920 or equivalent 9:16, runs 2:00–3:00 and keeps narration and visuals in sync.
 - Keep files in the topic folder. Do not publish to social profiles without authorization.
+
+## Export the approved page
+
+When the user requests an export of the completed page, render the video in the same task. Run the [exporter](scripts/export.mjs) from the repository root with Node, OpenCLI connected to Chrome, and FFmpeg. Replace the example folder with the approved topic.
+
+```sh
+rtk node .agents/skills/papercraft-web-app/scripts/export.mjs 2026-12-21/save-rm10000-2027 en
+rtk node .agents/skills/papercraft-web-app/scripts/export.mjs 2026-12-21/save-rm10000-2027 zh
+```
+
+Export each requested language with matching narration and captions. The exporter waits for the page assets, samples the canvas at 25 fps and writes `reel-en.mp4` or `reel-zh.mp4` beside `index.html`. Keep browser controls out of the video. Review the opening, a comparison and the closing action against the page, check audio and video durations with ffprobe, and link the finished files.
