@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Press conference timeline | Papercraft by Ying</title>
+<link rel="stylesheet" href="../../brand/raleway.css">
+<style>
+@font-face{font-family:"Noto Sans SC";src:url("assets/noto-sans-sc.woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}body{margin:auto;max-width:660px;padding:20px 20px 42px;background:#eadcbd;color:#2e4e33;font:700 17px/1.55 Raleway,system-ui}:lang(zh-Hans){font-family:"Noto Sans SC",system-ui,sans-serif}header,nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}nav{justify-content:flex-start;margin:16px 0}h1{font-size:clamp(34px,8vw,56px);line-height:1.05}h2{font-size:1.35rem;margin-bottom:.3rem}a{color:#204a2c}button{font:inherit;cursor:pointer;border:0;background:#2e4e33;color:#fff0cb;border-radius:10px;padding:8px 14px;min-height:44px}button[aria-pressed=true]{background:#eebd50;color:#2e4e33}.scene{height:174px;max-width:min(100%,400px);object-fit:contain;display:block;margin:16px 0}li+li{margin-top:.72rem}:focus-visible{outline:3px solid #9c391e;outline-offset:3px}
+</style>
+<main><header><a id="back" href="index.html">Back to player</a><button id="lang">中文</button></header>
+<h1 id="title"></h1><p id="dek"></p><nav id="actions"><button id="cab"></button><button id="house"></button><button id="poll"></button></nav>
+<img id="art" class="scene" src="assets/shot-10.webp" alt=""><p id="result" role="status"></p>
+<h2 id="timeline"></h2><ol id="events"></ol><h2 id="sourcesHeading"></h2><ul id="sources"></ul></main>
+<script>
+const $=id=>document.getElementById(id), yt='https://www.youtube.com/watch?v=_mrLaWGfw6c', law='https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Federal%20Constitution%20%28Reprint%202020%29.pdf';
+const events=[
+[10,'Zahid said all UMNO supreme council members attended, seven remotely.','扎希说，巫统最高理事全员出席，其中七人线上参与。'],
+[113,'Zahid reaffirmed the withdrawal of support for Anwar.','扎希重申不再支持安华。'],
+[135,'Zahid said BN ministers and deputy ministers had resigned from that morning.','扎希称国阵正副部长当天早上已集体辞职。'],
+[237,'Zahid said the council would not accept Cabinet or political appointments, including deputy prime minister.','扎希称巫统最高理事会不接受内阁与政治委任，包括副首相。'],
+[294,'Zahid cited clauses 5 and 9 of the coalition agreement and alleged a breach.','扎希引用团结政府协议第5和第9条，并指有关任命违反协议。'],
+[517,'Zahid called for Parliament to be dissolved for a fresh mandate. This was not an announcement that it had been dissolved.','扎希促请解散国会，让选民重新授权。这不等于国会已解散。']
+];
+const sources=[
+['Evening press conference · Pocketimes','晚间记者会 · 百格',yt],
+['Anwar’s earlier press conference','安华较早召开的记者会','https://www.youtube.com/watch?v=FZzIWZgL89s'],
+['BN’s morning statement · Bernama','国阵早间声明 · 马新社','https://www.bernama.com/en/politics/news.php?id=2650308'],
+['Parliament of Malaysia · Dewan Rakyat','马来西亚国会 · 下议院','https://www.parlimen.gov.my/maklumat-umum.html?lang=bm&uweb=dr'],
+['Reuters · Support estimate, not a House vote','路透社 · 支持人数估算，并非国会表决','https://www.reuters.com/world/asia-pacific/malaysias-barisan-nasional-coalition-withdraws-support-pm-ministers-resign-2026-12-21/'],
+['Federal Constitution · Articles 40 and 43','联邦宪法 · 第40及43条',law+'#page=82'],
+['Federal Constitution · Article 55(4)','联邦宪法 · 第55条第4款',law+'#page=102'],
+['Election Commission of Malaysia','马来西亚选举委员会','https://www.spr.gov.my/']
+];
+const modes=[
+['Cabinet job','内阁职务','Resigning from Cabinet does not by itself cause a parliamentary vacancy or a new federal election.','辞去内阁职务本身，并不会令国会议席出现空缺，也不会自动触发大选。',10],
+['Parliamentary seat','国会议席','People elect MPs for their constituencies. A different MP may become prime minister if the King judges that person likely to command majority confidence.','选民选出国会议员代表选区。若元首判断另一名议员有可能获多数信任，可以委任该议员为首相。',11],
+['General election','全国大选','A call to dissolve Parliament is not a dissolution. Once Parliament is dissolved, Article 55(4) requires a general election within 60 days.','呼吁解散国会，不等于国会已经解散。国会正式解散后，联邦宪法第55条第4款规定须在60天内大选。',20]
+];
+let zh=new URLSearchParams(location.search).get('lang')==='zh',s=0;
+const tr=(en,cn)=>zh?cn:en;
+function render(){
+ document.documentElement.lang=tr('en','zh-Hans');$('lang').textContent=tr('中文','EN');$('back').textContent=tr('Back to player','返回播放器');$('back').href='index.html'+tr('','?lang=zh');
+ $('title').textContent=tr('Do I have to vote again?','我们又要投票了吗？');$('dek').textContent=tr('What Zahid said on the evening of 21 December 2026, and what it means for voters. This is a dated recap, not a live status board.','回顾扎希2026年12月21日晚上的记者会，以及这对选民意味着什么。本页不是实时政局更新。');
+ $('actions').setAttribute('aria-label',tr('What changed?','究竟变了什么？'));
+ ['cab','house','poll'].forEach((id,i)=>{$(id).textContent=modes[i][+zh];$(id).setAttribute('aria-pressed',String(i===s));});
+ $('art').src='assets/shot-'+String(modes[s][4]).padStart(2,'0')+'.webp';$('result').textContent=modes[s][2+Number(zh)];
+ $('timeline').textContent=tr('What he said, in order','记者会重点');$('sourcesHeading').textContent=tr('Sources','资料来源');
+ $('events').replaceChildren(...events.map(([t,en,cn])=>{const li=document.createElement('li'), a=document.createElement('a');a.href=yt+'&t='+t+'s';a.textContent=Math.floor(t/60)+':'+String(t%60).padStart(2,'0');li.append(a,' '+tr(en,cn));return li}));
+ $('sources').replaceChildren(...sources.map(([en,cn,url])=>{const li=document.createElement('li'),a=document.createElement('a');a.href=url;a.textContent=tr(en,cn);li.append(a);return li}));
+}
+['cab','house','poll'].forEach((id,i)=>$(id).onclick=()=>{s=i;render()});$('lang').onclick=()=>{zh=!zh;render()};render();
+</script></html>
