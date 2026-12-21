@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Inside the KLCI · Papercraft by Ying</title>
+<link rel="stylesheet" href="../../brand/raleway.css">
+<style>
+@font-face{font-family:"Noto Sans SC";src:url("assets/noto-sans-sc.woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}body{margin:auto;max-width:670px;padding:20px 20px 42px;background:#eadcbd;color:#2e4e33;font:700 17px/1.55 Raleway,system-ui}:lang(zh-Hans){font-family:"Noto Sans SC",system-ui,sans-serif}header,fieldset{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{font-size:clamp(33px,8vw,58px);line-height:1.03}h2{font-size:1.36rem;margin-bottom:.3rem}a{color:#204a2c}button{font:inherit;cursor:pointer;border:0;background:#2e4e33;color:#fff0cb;border-radius:10px;padding:8px 14px;min-height:44px}button[aria-pressed=true]{background:#eebd50;color:#2e4e33}fieldset{border:0;padding:0;justify-content:flex-start}#tiles{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;max-width:450px;margin:19px 0 12px}i{aspect-ratio:1;clip-path:polygon(0 0,75% 0,100% 25%,100% 100%,0 100%);background:linear-gradient(180deg,#2e4e33 77%,#203928 77%)}i.new{background:linear-gradient(180deg,#eebd50 77%,#bf8735 77%)}.bar{max-width:450px;height:12px;background:#d8c7a3;margin:.5rem 0;border-radius:5px}.fill{height:100%;border-radius:5px;background:#2e4e33}li+li{margin-top:.42rem}small{display:block;margin-top:1.2rem}:focus-visible{outline:3px solid #9c391e;outline-offset:2px}
+</style>
+<main><header><a id="back" href="index.html">Back to player</a><button id="lang">中文</button></header>
+<h1 id="title"></h1><p id="intro"></p><fieldset id="choices"><button id="old">30</button><button id="new">50</button></fieldset>
+<div id="tiles" aria-hidden="true"></div><div id="result" role="status"></div><div class="bar" aria-hidden="true"><div class="fill"></div></div>
+<h2 id="h2"></h2><p id="explain"></p><h2 id="h3"></h2><p id="growth"></p><p id="flow"></p><p id="ipo"></p><p id="outlook"></p>
+<h2 id="h4"></h2><ul id="sources"></ul><small id="scope"></small></main>
+<script>
+const $=id=>document.getElementById(id);
+let zh=new URLSearchParams(location.search).get('lang')==='zh', expanded=false;
+const tr=(a,b)=>zh?b:a;
+const sources=[
+['Pocketimes · Original episode','百格《+1财经》原节目','https://www.youtube.com/watch?v=HZKPysWTJC0'],
+['DOSM · Q3 2026 GDP','统计局：2026年第三季GDP','https://www.dosm.gov.my/portal-main/release-content/gross-domestic-product-q32026'],
+['Bank Negara Malaysia · Q3 2026 (pp. 30, 32)','国家银行：2026年第三季（第30、32页）','https://www.bnm.gov.my/documents/20124/23688793/qb26q3-slides.pdf#page=31'],
+['FTSE Russell and Bursa Malaysia · December index review','富时罗素及大马交易所：12月指数检讨','https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/ftse-rusel-bursa-malaysia-announce-first-phase-index-enhance-semi-annual-review-dec-2026'],
+['Ministry of Finance · Budget 2027','财政部：2027年财政预算案','https://www.mof.gov.my/portal/en/news/speech/speech-the-fifth-madani-budget-2027']
+];
+function render(){
+  document.documentElement.lang=tr('en','zh-Hans');
+  const content={
+    back:tr('Back to player','返回播放器'),lang:tr('中文','EN'),
+    title:tr('What changed inside the KLCI?','综指里面，究竟变了什么？'),
+    intro:tr('Switch from 30 to 50 to see what the December 2026 expansion added. Each tile represents one constituent, not its index weight.','切换30只和50只，看看2026年12月扩容加了什么。每张纸卡代表一只成分股，大小并不表示权重。'),
+    old:tr('Before · 30','扩容前 · 30只'),new:tr('After · 50','扩容后 · 50只'),
+    result:expanded?tr('50 constituents · about 70.5% of Main Market capitalisation','50只成分股 · 约占主板总市值70.5%'):tr('30 constituents · about 58.8% of Main Market capitalisation','30只成分股 · 约占主板总市值58.8%'),
+    h2:tr('More names, not a higher index','名单更长，不代表指数更高'),
+    explain:tr('The 20 additions entered on 21 December 2026 at half their final weights. The rest of their weights are scheduled for the June 2027 review. Broader coverage changes what the benchmark tracks; it doesn’t tell you where prices go.','20只新增成分股于2026年12月21日纳入，先计入最终权重的一半，其余安排在2027年6月检讨时落实。扩容改变指数涵盖的范围，并不决定股价方向。'),
+    h3:tr('Four things to keep separate','四件事，别混在一起'),
+    growth:tr('Growth: Real GDP rose 5.5% year on year in Q3 2026. The KLCI fell 0.8% quarter on quarter. Different measures and time comparisons.','增长：2026年第三季，实际GDP同比增长5.5%，综指环比下跌0.8%。指标和比较时段均不同。'),
+    flow:tr('Flows: Bank Negara reported net foreign equity outflows in Q3, even as non-residents were net buyers of domestic debt.','资金：国行指出，第三季股市有外资净流出，但非居民同时净买入本地债券。'),
+    ipo:tr('IPOs: Compare the offer price, first-day close and later returns over the same holding period. Listing count is not a performance measure.','新股：把招股价、首日收盘价和同一持有期内的回报分开比较。上市数量并不是回报指标。'),
+    outlook:tr('2027 outlook: The Finance Ministry projects 4.2%–5.2% GDP growth. That is a forecast for the economy, not for stocks.','2027展望：财政部预测GDP增长4.2%至5.2%。这是经济预测，不是股市预测。'),
+    h4:tr('Sources','资料来源'),
+    scope:tr('Original explainer based on the episode description and independently verified figures. Not a transcript or investment recommendation.','本页根据节目简介及独立核实的数据制作，并非逐字访谈或投资建议。')
+  };
+  for(const [id,str] of Object.entries(content))$(id).textContent=str;
+  $('back').href='index.html'+tr('','?lang=zh');
+  $('old').setAttribute('aria-pressed',String(!expanded));$('new').setAttribute('aria-pressed',String(expanded));
+  $('tiles').replaceChildren(...Array.from({length:expanded?50:30},(_,i)=>{const tile=document.createElement('i');if(i>=30)tile.className='new';return tile}));
+  document.querySelector('.fill').style.width=expanded?'70.5%':'58.8%';
+  $('sources').replaceChildren(...sources.map(([en,cn,url])=>{const li=document.createElement('li'),a=document.createElement('a');a.href=url;a.textContent=tr(en,cn);li.append(a);return li}));
+}
+$('choices').setAttribute('aria-label','Index constituents');
+$('old').onclick=()=>{expanded=false;render()};$('new').onclick=()=>{expanded=true;render()};$('lang').onclick=()=>{zh=!zh;render()};
+render();
+</script></html>
