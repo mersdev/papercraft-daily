@@ -4,7 +4,10 @@ Luna narrates the Singapore English edition and Xiaoxiao narrates the Mandarin e
 
 Malaysia · 21 December 2026 · Midday news snapshot
 
-[Interactive player](index.html) · [English MP4](reel-en.mp4) · [普通话版](reel-zh.mp4)
+| Language | Interactive player | Video |
+| --- | --- | --- |
+| English | [index.html](index.html?lang=en) | [reel-en.mp4](reel-en.mp4) |
+| 普通话 | [index.html](index.html?lang=zh) | [reel-zh.mp4](reel-zh.mp4) |
 
 ## What changed
 
