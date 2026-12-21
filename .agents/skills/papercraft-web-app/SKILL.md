@@ -18,7 +18,7 @@ Use [the original index.html](../../../2026-12-20/jb-singapore-queue/index.html)
 
 - Use one flat warm cream background across the page and every frame. Match the car windshield sample at **#EADCBD**.
 - Use the car's deep green trim at **#2E4E33** and marigold roof at **#EEBD50** for display text. Coral and teal can distinguish different objects or quantities.
-- Use the locally hosted Google Fonts **Raleway** file at [brand/raleway.css](../../../brand/raleway.css). Use bold or black weights for short, prominent uppercase headlines and bold reading weights for captions, figures and labels. Keep the reel's two-tone headline treatment.
+- Use local [Raleway](../../../brand/raleway.css) for English and the Papercraft by Ying footer. Use [Noto Sans SC](https://fonts.google.com/noto/specimen/Noto+Sans+SC?preview.script=Hans&preview.lang=zh_Hans) for the Simplified Chinese version, including headlines, captions, labels, figures, source lines and controls. Keep the two-tone headline treatment, weight 900 for headlines and 700–800 for reading text.
 - Keep original papercraft cutouts tactile, folded, layered and consistent with the Causeway car. Use ImageGen to make new illustrated scene elements. Keep text, captions, arithmetic and labels live in the layout or render code.
 - Lead with pictures. Animate countable paper objects to show what changes, keep one short scale or result beside them, and move detailed arithmetic to the companion story. For instance, a savings story can add one envelope each payday and a separate coin at quarter end.
 - Use `headline(first, second, zh)` with a single `|` in each line to switch ink. Keep artwork below the title and above the scale near y=900. Pass the actual bottom of the content to `caption` so the caption block centers above the footer at y=1218.
@@ -28,7 +28,8 @@ Use [the original index.html](../../../2026-12-20/jb-singapore-queue/index.html)
 
 ## Captions, language and sources
 
-- Keep the English version as the default and provide Simplified Chinese captions. Use Raleway for Latin text and the project's Chinese fallback stack for Chinese glyphs.
+- Default to English. Follow the [savings player](../../../2026-12-21/save-rm10000-2027/index.html) and [canvas renderer](../../../2026-12-21/save-rm10000-2027/reel.js) for font loading. Select Noto Sans SC before measuring or drawing each Chinese frame. Explicitly load the bold and black faces with Chinese sample text in `ready` so the first frame and the export use the same font.
+- Generate the topic's `assets/noto-sans-sc.woff2` from the [Google Fonts variable TTF](https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf) with FontTools. Include printable ASCII and all characters from the final HTML, scripts, captions and story data. Refresh the subset after copy changes and check glyph coverage. Each subset is specific to its story. Keep the [OFL license](../../../brand/noto-sans-sc-OFL.txt) with the project.
 - Use the recorded narration as the source for caption text and timing. Keep English cues to 5–7 words and Chinese cues to 5–7 segmented words. Keep each cue centered in the gap between the scene and footer.
 - Give factual figures their date, place, direction, units and relevant denominator in nearby narration or visible context.
 - Add a concise source line under a caption only when that scene contains a sourced factual claim. Omit source text for worked examples, calculations and illustrative counts.

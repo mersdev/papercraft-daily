@@ -10,7 +10,10 @@ ctx.fillStyle=cream;ctx.fillRect(0,0,720,1280);
 const rust='#9c391e', teal='#036d61';
 const art={};
 const pictures='pig envelope coin bill checklist instagram';
-const ready=Promise.all([document.fonts.load('900 92px Raleway'), ...pictures.split(' ').map(name=>{
+const ready=Promise.all([document.fonts.load('900 92px Raleway'),
+  document.fonts.load('900 75px "Noto Sans SC"','中文'),
+  document.fonts.load('700 35px "Noto Sans SC"','中文'),
+  ...pictures.split(' ').map(name=>{
   const img=art[name]=new Image();
   return new Promise((resolve,reject)=>{
     img.onload=resolve;
@@ -29,7 +32,9 @@ function image(name,x,y,w,shadow=0){
   ctx.drawImage(im,x-w/2,y-h/2,w,h);
   if(shadow)ctx.shadowColor='transparent';
 }
-const family='px Raleway, "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif';
+const english='px Raleway, system-ui, sans-serif';
+const chinese='px "Noto Sans SC", "PingFang SC", "Noto Sans CJK SC", sans-serif';
+let family=english;
 const scale=canvas.height/1280;
 function type(s,x,y,size,color=ink,max=630,weight=800,alignTop=false){
   ctx.font=weight+' '+size+family;
@@ -90,6 +95,7 @@ function caption(s,zh,credit,contentBottom){
   const firstBaseline=midpoint-(top+bottom)/2;
   rows.forEach(row=>type(row.text,360,firstBaseline+row.offset,row.size,ink,row.max,700));
   image('instagram',224,1233,30);
+  family=english;
   type('PAPERCRAFT BY YING',365,1235,22,ink,268,700);
 }
 
@@ -101,6 +107,7 @@ const depositCue = [7,8,9,11,11,11,19,19,19,20,20,21];
 const extraCue = [33,34,36,37];
 
 function frame(t,zh=false){
+  family=zh?chinese:english;
   let i=0;
   while(i+1<cues.length && t>=cues[i+1][0]) i++;
   const tr=(en,cn)=>zh?cn:en;

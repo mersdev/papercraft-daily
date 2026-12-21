@@ -9,8 +9,10 @@
 <link rel="preload" href="../../brand/raleway-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../brand/raleway.css">
 <style>
+@font-face{font-family:"Noto Sans SC";src:url("assets/noto-sans-sc.woff2") format("woff2");font-weight:100 900;font-display:swap}
 *{box-sizing:border-box}
 body{margin:0;color:#2e4e33;background:#eadcbd;font:700 1rem Raleway,system-ui}
+html:lang(zh-Hans) body,#lang{font-family:"Noto Sans SC",var(--brand-font-body-zh)}
 main{position:relative;margin:auto;width:min(100%,56.25svh);min-width:min(100%,280px)}
 canvas{display:block;width:100%;height:auto;cursor:pointer}
 main:has(aside:not([hidden])){width:min(100%,calc((100svh - 108px)*.5625));min-width:min(100%,230px)}
