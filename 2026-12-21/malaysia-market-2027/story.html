@@ -2,11 +2,11 @@
 <link rel="stylesheet" href="../../brand/raleway.css">
 <style>
 @font-face{font-family:"Noto Sans SC";src:url("assets/noto-sans-sc.woff2");font-weight:100 900;font-display:swap}
-*{box-sizing:border-box}body{margin:auto;max-width:670px;padding:20px 20px 42px;background:#eadcbd;color:#2e4e33;font:700 17px/1.55 Raleway,system-ui}:lang(zh-Hans){font-family:"Noto Sans SC",system-ui,sans-serif}header,fieldset{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{font-size:clamp(33px,8vw,58px);line-height:1.03}h2{font-size:1.36rem;margin-bottom:.3rem}a{color:#204a2c}button{font:inherit;cursor:pointer;border:0;background:#2e4e33;color:#fff0cb;border-radius:10px;padding:8px 14px;min-height:44px}button[aria-pressed=true]{background:#eebd50;color:#2e4e33}fieldset{border:0;padding:0;justify-content:flex-start}#tiles{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;max-width:450px;margin:19px 0 12px}i{aspect-ratio:1;clip-path:polygon(0 0,75% 0,100% 25%,100% 100%,0 100%);background:linear-gradient(180deg,#2e4e33 77%,#203928 77%)}i.new{background:linear-gradient(180deg,#eebd50 77%,#bf8735 77%)}.bar{max-width:450px;height:12px;background:#d8c7a3;margin:.5rem 0;border-radius:5px}.fill{height:100%;border-radius:5px;background:#2e4e33}li+li{margin-top:.42rem}small{display:block;margin-top:1.2rem}:focus-visible{outline:3px solid #9c391e;outline-offset:2px}
+*{box-sizing:border-box}body{margin:auto;max-width:670px;padding:20px 20px 42px;background:#eadcbd;color:#2e4e33;font:700 17px/1.55 Raleway,system-ui}:lang(zh-Hans){font-family:"Noto Sans SC",system-ui,sans-serif}header,fieldset{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{font-size:clamp(33px,8vw,58px);line-height:1.03}h2{font-size:1.36rem;margin-bottom:.3rem}a{color:#204a2c}button{font:inherit;cursor:pointer;border:0;background:#2e4e33;color:#fff0cb;border-radius:10px;padding:8px 14px;min-height:44px}button[aria-pressed=true]{background:#eebd50;color:#2e4e33}fieldset{border:0;padding:0;justify-content:flex-start}.index-art{display:block;width:min(100%,410px);max-height:240px;object-fit:contain;margin:14px 0}li+li{margin-top:.42rem}small{display:block;margin-top:1.2rem}:focus-visible{outline:3px solid #9c391e;outline-offset:2px}
 </style>
 <main><header><a id="back" href="index.html">Back to player</a><button id="lang">中文</button></header>
 <h1 id="title"></h1><p id="intro"></p><fieldset id="choices"><button id="old">30</button><button id="new">50</button></fieldset>
-<div id="tiles" aria-hidden="true"></div><div id="result" role="status"></div><div class="bar" aria-hidden="true"><div class="fill"></div></div>
+<img class="index-art" src="assets/shot-16.webp" alt=""><div id="result" role="status"></div>
 <h2 id="h2"></h2><p id="explain"></p><h2 id="h3"></h2><p id="growth"></p><p id="flow"></p><p id="ipo"></p><p id="outlook"></p>
 <h2 id="h4"></h2><ul id="sources"></ul><small id="scope"></small></main>
 <script>
@@ -25,7 +25,7 @@ function render(){
   const content={
     back:tr('Back to player','返回播放器'),lang:tr('中文','EN'),
     title:tr('What changed inside the KLCI?','综指里面，究竟变了什么？'),
-    intro:tr('Switch from 30 to 50 to see what the December 2026 expansion added. Each tile represents one constituent, not its index weight.','切换30只和50只，看看2026年12月扩容加了什么。每张纸卡代表一只成分股，大小并不表示权重。'),
+    intro:tr('Switch from 30 to 50 to see what the December 2026 expansion added.','切换30只和50只，看看2026年12月扩容加了什么。'),
     old:tr('Before · 30','扩容前 · 30只'),new:tr('After · 50','扩容后 · 50只'),
     result:expanded?tr('50 constituents · about 70.5% of Main Market capitalisation','50只成分股 · 约占主板总市值70.5%'):tr('30 constituents · about 58.8% of Main Market capitalisation','30只成分股 · 约占主板总市值58.8%'),
     h2:tr('More names, not a higher index','名单更长，不代表指数更高'),
@@ -41,8 +41,6 @@ function render(){
   for(const [id,str] of Object.entries(content))$(id).textContent=str;
   $('back').href='index.html'+tr('','?lang=zh');
   $('old').setAttribute('aria-pressed',String(!expanded));$('new').setAttribute('aria-pressed',String(expanded));
-  $('tiles').replaceChildren(...Array.from({length:expanded?50:30},(_,i)=>{const tile=document.createElement('i');if(i>=30)tile.className='new';return tile}));
-  document.querySelector('.fill').style.width=expanded?'70.5%':'58.8%';
   $('sources').replaceChildren(...sources.map(([en,cn,url])=>{const li=document.createElement('li'),a=document.createElement('a');a.href=url;a.textContent=tr(en,cn);li.append(a);return li}));
 }
 $('choices').setAttribute('aria-label','Index constituents');

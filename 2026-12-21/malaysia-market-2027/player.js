@@ -14,7 +14,7 @@ function draw(){
 function controls(){
   menu.hidden=playing;
   document.documentElement.lang=tr('en','zh-Hans');
-  document.title=tr('Malaysia’s market: 30 to 50','马股：从30到50')+' | Papercraft by Ying';
+  document.title=tr('Buy Malaysian stocks in 2027, or wait?','2027年，大马股票该买吗？')+' | Papercraft by Ying';
   byId('resume').textContent=time>=duration?tr('Replay','重播'):tr('Play silent','静音播放');
   byId('sound').textContent=tr('Play with sound','有声播放');
   byId('lang').textContent=tr('中文','EN');
@@ -62,7 +62,7 @@ byId('lang').onclick=()=>{
   zh=!zh;
   duration=lengths[+zh];
   time=timelines[+zh].find(c=>c[2]===scene)?.[0]??0;
-  audio.src=tr('audio/reel-en.mp3','audio/reel-zh.mp3');
+  audio.src=tr('audio/reel-en.mp3?v=buy-or-wait','audio/reel-zh.mp3?v=buy-or-wait');
   history.replaceState(null,'',location.pathname+tr('','?lang=zh')+location.hash);
   controls();draw();
 };
@@ -78,7 +78,7 @@ byId('try').onclick=()=>{
 };
 byId('close').onclick=()=>dialog.close();
 ready.then(()=>{
-  if(zh)audio.src='audio/reel-zh.mp3';
+  if(zh)audio.src='audio/reel-zh.mp3?v=buy-or-wait';
   controls();draw();
   if(location.hash==='#preview'&&!matchMedia('(prefers-reduced-motion: reduce)').matches)play(false);
 });

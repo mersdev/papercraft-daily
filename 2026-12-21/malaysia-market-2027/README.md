@@ -1,9 +1,9 @@
-# Malaysia’s market: 30 → 50 / 马股：从30到50
+# Buy Malaysian stocks in 2027, or wait? / 2027年，大马股票该买吗？
 
 Causeway/BN player layout. English by default; use `?lang=zh` for Mandarin captions and `#preview` for silent autoplay (unless reduced motion is enabled). Voice: Microsoft Luna (Singapore English) and Xiaoxiao (Mandarin). The narrated tracks, synchronized captions and exports use the same canvas.
 
 Developed as an original explainer on the themes in the public description of [Pocketimes +1财经](https://www.youtube.com/watch?v=HZKPysWTJC0), not a transcript or an attribution of specific recommendations to the guest. Published editorial date: 21 December 2026 (Malaysia).
-Visual pacing revision: 24 distinct shots per language, independently cut on existing narration cues. No shot exceeds ten seconds.
+The opening is the viewer’s dilemma: buy now and risk a fall, or wait and risk missing a rebound. Each shot uses separate ImageGen papercraft artwork. The cut follows the ten-second visual limit in both languages.
 
 ## Sources
 
