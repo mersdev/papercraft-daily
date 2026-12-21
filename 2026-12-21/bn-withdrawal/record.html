@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voice studio · Papercraft by Ying</title>
+<link rel="stylesheet" href="../../brand/raleway.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@500;900&display=swap">
+<style>
+body{margin:auto;max-width:740px;padding:0 5vw 25vh;background:#eadcbd;color:#2e4e33;font:600 18px/1.55 Raleway,system-ui}
+:lang(zh-Hans){font-family:"Noto Sans SC",sans-serif}
+header{position:sticky;top:0;background:#eadcbd;padding:14px 0;border-bottom:2px solid #2e4e33}
+nav,section{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+select,button,a{font:inherit;font-size:16px;padding:10px;border:0;border-radius:10px;background:#2e4e33;color:white;cursor:pointer}
+select{flex:1;min-width:0}button{background:#eebd50;color:#223e2b;font-weight:900}
+button.live{background:#993822;color:white}button:disabled{opacity:.6}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.2;font-weight:900}
+p{font-size:clamp(21px,3vw,27px);line-height:1.65}
+audio{width:100%}section{margin-top:10px}small{display:block;margin:6px 0}
+</style>
+<header>
+<nav><select aria-label="Topic" id="topic"></select><button id="lang">中文</button><button id="mic">Record</button><b id="clock">0:00</b></nav>
+<small role="status" id="info"></small>
+<div id="takes"></div>
+</header>
+<main></main>
+<script>
+const stories=[["bn-withdrawal","BN & your vote","国阵与选票","Can Malaysia change prime ministers without your vote?\n\nThat’s the question behind the headlines on December twenty-first, twenty twenty-six. Barisan Nasional chairman Ahmad Zahid Hamidi announced that BN was withdrawing support for Anwar Ibrahim. He said its ministers and deputy ministers would resign, citing a loss of confidence in Anwar.\n\nPicture two chairs. One is at the Cabinet table. The other is in the Dewan Rakyat. A minister can give up the first chair and still sit in the second, representing your constituency.\n\nSo who still backs the prime minister? At midday, Eight TV estimated Anwar had the support of a hundred and twenty-six MPs. That was a news estimate. A recorded confidence vote would give us different evidence.\n\nYou may have seen two different numbers in the headlines. With all two hundred and twenty-two seats filled, a majority takes a hundred and twelve. An earlier analysis by The Vibes counted two hundred and eighteen sitting members. On that count, a hundred and ten would be enough. The estimate clears both.\n\nWhat changes for Malaysia? Watch who takes over the ministries. And watch Sabah and Sarawak. If a vote is close, the support of partners there could give them more say in negotiations.\n\nNow back to your vote. If a prime minister loses majority confidence, he can ask the King to dissolve Parliament. Unless the King grants that request, the prime minister must tender the Cabinet’s resignation.\n\nThe King can appoint another MP who, in his judgment, is likely to command majority confidence. So yes, Malaysia can change prime ministers without a general election. BN’s announcement alone doesn’t decide that.\n\nNext time a headline says someone has resigned, check which chair they left, and who still has the numbers.","你没投票，大马就能换首相吗？\n\n二零二六年十二月二十一日，国阵主席扎希宣布，国阵撤回对安华的支持。他说，国阵的部长和副部长将会辞职，原因是对安华失去了信心。\n\n想象你面前有两张椅子。一张在内阁会议室，另一张在国会下议院。一个人辞去部长的职位，还可以继续坐在下议院，代表你的选区。\n\n所以，关键是还有多少人支持首相？当天中午，八度空间估计，安华还有一百二十六名议员支持。这是当时的新闻估算。真正的信任投票，还得看表决记录。\n\n那为什么新闻里会出现两个不同的门槛？下议院满额是二百二十二席，过半就要一百一十二席。另一个媒体 The Vibes 早前按二百一十八名在任议员来算，过半就要一百一十人。按这两种算法，当时估算的支持人数都过了线。\n\n这对大马政局有什么影响？先看谁会接管这些部门。再看沙巴和砂拉越。当双方票数接近，东马盟友在谈判时，就可能有更多筹码。\n\n回到你的选票。如果首相失去多数议员的信任，他可以请求国家元首解散国会。除非元首答应这个请求，否则首相就必须代表内阁呈辞。\n\n国家元首可以委任另一名他判断有可能获得多数议员信任的下议院议员出任首相。所以，就算没有全国大选，大马也可以换首相。单凭国阵宣布退出，还不能决定结果。\n\n下次看到辞职的新闻，先看看他离开的是哪张椅子，再看看谁还握有多数支持。"]];
+const $=id=>document.getElementById(id), topic=$('topic'),lang=$('lang'),mic=$('mic');
+let zh=false,rec,timer,busy=false;
+const tr=(en,cn)=>zh?cn:en;
+const takes=new Map(),key=()=>stories[topic.selectedIndex][0]+tr('-en','-zh');
+function review(){
+  $('takes').replaceChildren();
+  for(const take of takes.get(key())||[])$('takes').append(take);
+}
+function show(){
+  document.documentElement.lang=tr('en','zh-Hans');
+  stories.forEach((s,i)=>topic.options[i].text=s[zh?2:1]);
+  lang.textContent=tr('中文','English');
+  mic.textContent=tr('Record','录音');
+  $('info').textContent=tr('Read at your pace. Scroll as you speak. Stop, listen and save each take before leaving.','按自己的节奏朗读，边读边往下滑。停止后试听，离开前请保存录音。');
+  $('clock').textContent='0:00';
+  const main=document.querySelector('main');
+  main.replaceChildren();
+  stories[topic.selectedIndex][zh?4:3].split('\n\n').forEach((line,i)=>{
+    const el=document.createElement(i?'p':'h1');el.textContent=line;main.append(el);
+  });
+  review();window.scrollTo(0,0);
+}
+stories.forEach(s=>topic.add(new Option(s[1],s[0])));
+topic.value=location.hash.slice(1);
+if(topic.selectedIndex<0)topic.selectedIndex=0;
+topic.onchange=show;lang.onclick=()=>{zh=!zh;show()};
+function reset(){
+  clearInterval(timer);busy=topic.disabled=lang.disabled=mic.disabled=false;
+  mic.className='';mic.textContent=tr('Record','录音');review();
+}
+mic.onclick=async()=>{
+  if(busy){
+    if(rec?.state==='recording'){mic.disabled=true;rec.stop()}
+    return;
+  }
+  document.querySelectorAll('audio').forEach(a=>a.pause());
+  busy=topic.disabled=lang.disabled=mic.disabled=true;
+  let stream;
+  try{
+    stream=await navigator.mediaDevices.getUserMedia({audio:true});
+    rec=new MediaRecorder(stream);
+    const chunks=[],id=key();
+    rec.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
+    rec.onstop=()=>{
+      stream.getTracks().forEach(t=>t.stop());
+      reset();
+      if(!chunks.length){$('info').textContent=tr('No audio captured. Try again.','未录到声音，请重试。');return}
+      const list=takes.get(id)||[],type=chunks[0].type||rec.mimeType;
+      const link=document.createElement('a'),player=document.createElement('audio'),row=document.createElement('section');
+      player.controls=true;link.href=player.src=URL.createObjectURL(new Blob(chunks,{type}));
+      link.download=id+'-'+Date.now()+(type.includes('mp4')?'.m4a':type.includes('ogg')?'.ogg':'.webm');
+      link.textContent=tr('Save take ','保存录音 ')+(list.length+1);
+      link.onclick=()=>{row.dataset.saved='yes'};
+      row.append(link,player);list.unshift(row);takes.set(id,list);review();
+      $('info').textContent=tr('Save to your topic folder. Recording again keeps earlier takes until you close this page.','请保存到主题文件夹。关闭页面前可重新录制，之前的录音也会保留。');
+    };
+    rec.start();mic.disabled=false;mic.textContent=tr('Stop','停止');mic.className='live';
+    $('takes').replaceChildren();window.scrollTo(0,0);
+    $('info').textContent=tr('Recording locally · Scroll down as you read','正在本机录音 · 请往下滑动阅读');
+    const start=Date.now();
+    timer=setInterval(()=>{const n=Math.floor((Date.now()-start)/1000);$('clock').textContent=Math.floor(n/60)+':'+String(n%60).padStart(2,'0')},250);
+  }catch(e){
+    stream?.getTracks().forEach(t=>t.stop());reset();
+    $('info').textContent=tr('Open in Chrome or Safari over HTTPS and allow microphone access.','请使用 Chrome 或 Safari 打开 HTTPS 页面，并允许使用麦克风。');
+  }
+};
+window.onbeforeunload=e=>{if(busy||[...takes.values()].flat().some(row=>!row.dataset.saved)){e.preventDefault();e.returnValue=true}};
+show();
+</script>
+</html>

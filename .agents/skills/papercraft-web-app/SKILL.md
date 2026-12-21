@@ -5,18 +5,18 @@ description: Create or revise Papercraft Daily topics using the Causeway index.h
 
 # Papercraft Daily — one page and video per topic
 
-## Start from the Causeway files
+## Start from the BN player
 
 Prepare English and spoken Mandarin scripts before producing the video. Open with a short question that makes the viewer feel a specific consequence, cost or decision. Make the stakes honest and answer the question in the story. Read the opening aloud and cut any preamble.
 
-For Bao's narration, provide the scripts and a bilingual HTML recorder using [the recording page](../../../2026-12-21/record.html) as a template. Let Bao record, review and save each take locally. Wait for the selected recordings before generating the video. Align each language’s cues, scene changes and duration to its actual take. Keep the original recordings. Use a synthetic voice only if requested.
+For Bao's narration, provide the scripts and a bilingual HTML recorder using [the recording page](../../../2026-12-21/bn-withdrawal/record.html) as a template. Let Bao record, review and save each take locally. Wait for the selected recordings before generating the video. Align each language’s cues, scene changes and duration to its actual take. Keep the original recordings. Use a synthetic voice only if requested.
 
-Use [the original index.html](../../../2026-12-20/jb-singapore-queue/index.html) as the actual template. Compare the result with the [published page](https://mersdev.github.io/papercraft-daily/2026-12-20/jb-singapore-queue/) and [146-second video](../../../2026-12-20/jb-singapore-queue/Causeway-Papercraft-Reel-146s.mp4). Leave the reference files intact.
+Use [the BN player](../../../2026-12-21/bn-withdrawal/index.html) as the template and [the English video](../../../2026-12-21/bn-withdrawal/reel-en.mp4) as the visual reference.
 
-1. Create `YYYY-MM-DD/<topic-slug>/` using the editorial date in Malaysia. Copy the reference `index.html`, `reel.js`, `reel-cues.js` and `assets/instagram.svg` into the same relative locations. Keep the shared brand paths. Create the new topic's artwork, narration and README there.
-2. Preserve the HTML structure, styles, 1080 × 1920 canvas, responsive sizing, focus handling, pause menu, tap and keyboard controls, replay, `?lang=zh` and `#preview` behavior. Replace the title, transcript, action and companion links. Remove the traffic camera button **and** its event code, hard-coded cue offsets and obsolete cache keys. Keep topic-specific interactions in the companion story or pause menu.
-3. In [reel.js](../../../2026-12-20/jb-singapore-queue/reel.js), retain the 720 × 1280 logical coordinates, font and image loading, `image`, `type`, `headline` and `caption` helpers. Replace the asset list, bridge drawing and scene branches. Keep `ready` and a deterministic `frame(seconds, zh)` that redraws the entire canvas and returns the active cue index. Use the same renderer for playback, seeking and export.
-4. Replace the [cue sheet](../../../2026-12-20/jb-singapore-queue/reel-cues.js) with ordered `[startSeconds, english, simplifiedChinese]` entries starting at zero. Set `duration` once from the new timeline. Align both voice tracks to the cues, store them in `audio/reel-en.mp3` and `audio/reel-zh.mp3`, and switch the audio source with the language. Remove the original English-only sound restriction when Mandarin is available.
+1. Create `YYYY-MM-DD/<topic-slug>/` using the editorial date in Malaysia. Copy the reference `index.html`, `player.js`, `reel.js`, `reel-cues.js` and `assets/instagram.svg` into the same relative locations. Keep the shared brand paths. Create the new topic's artwork, narration and README there.
+2. Preserve the HTML structure, styles, 1080 × 1920 canvas, responsive sizing, focus handling, pause menu, tap and keyboard controls, replay, `?lang=zh` and `#preview` behavior. Replace the title, transcript, action and companion links. Replace topic-specific sources and scene timings. Keep topic-specific interactions in the companion story or pause menu.
+3. In [reel.js](../../../2026-12-21/bn-withdrawal/reel.js), retain the 720 × 1280 logical coordinates, font and image loading, `image`, `type`, `headline` and `caption` helpers. Replace the asset list, chair drawing and scene branches. Keep `ready` and a deterministic `frame(seconds, zh)` that redraws the entire canvas and returns the active cue index. Use the same renderer for playback, seeking and export.
+4. Replace the [cue sheet](../../../2026-12-21/bn-withdrawal/reel-cues.js) with a separate timeline per language. Use ordered `[startSeconds, caption, scene]` entries and update `lengths` from each recording. Keep `audio/reel-en.mp3` and `audio/reel-zh.mp3` aligned with their respective cues.
 
 ## Write the spoken story
 
@@ -43,7 +43,7 @@ Use the [Fakta ke Auta? road reel](https://www.facebook.com/reel/118184646755497
 
 ## Captions, language and sources
 
-- Default to English. Follow the [savings player](../../../2026-12-21/save-rm10000-2027/index.html) and [canvas renderer](../../../2026-12-21/save-rm10000-2027/reel.js) for font loading. Select Noto Sans SC before measuring or drawing each Chinese frame. Explicitly load the bold and black faces with Chinese sample text in `ready` so the first frame and the export use the same font.
+- Default to English. Follow the [BN player](../../../2026-12-21/bn-withdrawal/index.html) and [canvas renderer](../../../2026-12-21/bn-withdrawal/reel.js) for font loading. Select Noto Sans SC before measuring or drawing each Chinese frame. Explicitly load the bold and black faces with Chinese sample text in `ready` so the first frame and the export use the same font.
 - Generate the topic's `assets/noto-sans-sc.woff2` from the [Google Fonts variable TTF](https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf) with FontTools. Include printable ASCII and all characters from the final HTML, scripts, captions and story data. Refresh the subset after copy changes and check glyph coverage. Each subset is specific to its story. Keep the [OFL license](../../../brand/noto-sans-sc-OFL.txt) with the project.
 - Use the recorded narration as the source for caption text and timing. Keep English cues to 5–7 words and Chinese cues to 5–7 segmented words. Keep each cue centered in the gap between the scene and footer.
 - Give factual figures their date, place, direction, units and relevant denominator in nearby narration or visible context.
@@ -81,8 +81,8 @@ Use the same [Paper Keys](../../../brand/paper-keys.flac) instrumental for every
 When the user requests an export of the completed page, render the video in the same task. Run the [exporter](scripts/export.mjs) from the repository root with Node, OpenCLI connected to Chrome, and FFmpeg. Replace the example folder with the approved topic.
 
 ```sh
-rtk node .agents/skills/papercraft-web-app/scripts/export.mjs 2026-12-21/save-rm10000-2027 en
-rtk node .agents/skills/papercraft-web-app/scripts/export.mjs 2026-12-21/save-rm10000-2027 zh
+rtk node .agents/skills/papercraft-web-app/scripts/export.mjs 2026-12-21/bn-withdrawal en
+rtk node .agents/skills/papercraft-web-app/scripts/export.mjs 2026-12-21/bn-withdrawal zh
 ```
 
 Export each requested language with matching narration and captions. The exporter waits for the page assets, samples the canvas at 25 fps and writes `reel-en.mp4` or `reel-zh.mp4` beside `index.html`. Keep browser controls out of the video. Review the opening, a comparison and the closing action against the page, check audio and video durations with ffprobe, and link the finished files.
