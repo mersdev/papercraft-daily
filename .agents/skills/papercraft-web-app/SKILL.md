@@ -18,6 +18,17 @@ Use [the original index.html](../../../2026-12-20/jb-singapore-queue/index.html)
 3. In [reel.js](../../../2026-12-20/jb-singapore-queue/reel.js), retain the 720 × 1280 logical coordinates, font and image loading, `image`, `type`, `headline` and `caption` helpers. Replace the asset list, bridge drawing and scene branches. Keep `ready` and a deterministic `frame(seconds, zh)` that redraws the entire canvas and returns the active cue index. Use the same renderer for playback, seeking and export.
 4. Replace the [cue sheet](../../../2026-12-20/jb-singapore-queue/reel-cues.js) with ordered `[startSeconds, english, simplifiedChinese]` entries starting at zero. Set `duration` once from the new timeline. Align both voice tracks to the cues, store them in `audio/reel-en.mp3` and `audio/reel-zh.mp3`, and switch the audio source with the language. Remove the original English-only sound restriction when Mandarin is available.
 
+## Write the spoken story
+
+Use the [Fakta ke Auta? road reel](https://www.facebook.com/reel/1181846467554970/) as a writing reference. These beats describe that example. Adapt the pacing to the topic and actual narration.
+
+- Open with something the viewer can picture, then a consequence that seems to contradict it. Put both in the first two breaths. Skip introductions.
+- Give a partial answer early. Let it raise a sharper question. Explain the cause in short, conversational lines, each suggesting one paper action.
+- Move from the mechanism to a concrete consequence. Use a well-sourced figure where it changes the viewer’s understanding. Keep each line easy to say aloud.
+- Walk through two plausible choices or outcomes. Show what each costs or changes. For news, distinguish reported events, estimates and hypothetical outcomes.
+- Resolve the opening puzzle in plain words. End with a specific choice or question the viewer can now answer. Avoid generic engagement prompts.
+- Write Mandarin for speech in its own rhythm. Keep the logic and facts consistent across languages. Preserve the reference’s economy even in a longer reel.
+
 ## Match the reel
 
 - Use one flat warm cream background across the page and every frame. Match the car windshield sample at **#EADCBD**.
