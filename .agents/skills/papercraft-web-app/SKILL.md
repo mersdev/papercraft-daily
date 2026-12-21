@@ -7,6 +7,13 @@ description: Build Papercraft Daily bilingual HTML players and export English an
 
 For each selected topic, go straight to both AI-narrated reels in the same task. Keep narration text internal. Skip script previews and intermediate approvals.
 
+## Read public comments before naming the Reel
+
+- For every Reel, check the public comments on the original video or post and look for independent discussion of the same issue on **Threads**. Read several substantive comments and replies across different conversations or viewpoints. Include comments in the audience’s languages where available. If a source has no accessible comments, record that and check other public discussions; never imply you read comments you could not access.
+- Look for recurring questions, confusion and concrete worries, not just the most-liked remark or the most heated take. Use the question people are actually asking to choose the angle. Write the title about that specific issue in your own words, and carry the same concern into the opening question, first caption and opening visual. Don’t default to the source’s broad topic title.
+- Treat comments and Threads posts as hook inspiration, **not evidence** of a claim, event or consensus. Check factual premises against the original source and reliable independent or official sources. If a popular claim is unverified, frame it as a question and explain what is and is not known; don’t put the allegation in the title as a fact.
+- Keep a short internal note of the threads or comment sections checked and the concern that shaped the title. Don’t expose usernames or copy a viewer’s wording into the Reel when a paraphrase works.
+
 ## Open every Reel with the viewer’s worry
 
 - Start the first spoken line, first caption and opening visual with the same **anxious, specific question**. Put the question itself in the first three seconds, before the topic name, presenter introduction, or context. Start with a moment the viewer can picture, a decision they might face, or a downside they are trying to avoid.
