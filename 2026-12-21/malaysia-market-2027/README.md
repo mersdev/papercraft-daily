@@ -3,6 +3,7 @@
 Causeway/BN player layout. English by default; use `?lang=zh` for Mandarin captions and `#preview` for silent autoplay (unless reduced motion is enabled). Voice: Microsoft Luna (Singapore English) and Xiaoxiao (Mandarin). The narrated tracks, synchronized captions and exports use the same canvas.
 
 Developed as an original explainer on the themes in the public description of [Pocketimes +1财经](https://www.youtube.com/watch?v=HZKPysWTJC0), not a transcript or an attribution of specific recommendations to the guest. Published editorial date: 21 December 2026 (Malaysia).
+Visual pacing revision: 24 distinct shots per language, independently cut on existing narration cues. No shot exceeds ten seconds.
 
 ## Sources
 
