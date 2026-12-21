@@ -1,4 +1,6 @@
-# BN exits. Does Malaysia vote? / 国阵退出，就要大选吗？
+# Can Malaysia change prime ministers without your vote? / 你没投票，大马就能换首相吗？
+
+Luna narrates the Singapore English edition and Xiaoxiao narrates the Mandarin edition. Each has its own speech timings and the same Paper Keys soundtrack in the MP4. Article 43(2)(a) addresses the appointment of a prime minister.
 
 Malaysia · 21 December 2026 · Midday news snapshot
 

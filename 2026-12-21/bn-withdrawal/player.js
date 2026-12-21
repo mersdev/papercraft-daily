@@ -8,18 +8,18 @@ let time=0,start=0,playing=false,spoken=false,animation;
 
 function draw(){
   const i=frame(time,zh);
-  const line=cues[i][zh?2:1];
+  const line=timelines[+zh][i][1];
   if(byId('transcript').textContent!==line)byId('transcript').textContent=line;
 }
 function controls(){
   menu.hidden=playing;
   document.documentElement.lang=tr('en','zh-Hans');
-  document.title=tr('BN exits. Does Malaysia vote?','国阵退出，就要大选吗？')+' | Papercraft by Ying';
+  document.title=tr('New PM without your vote?','你没投票，大马就能换首相吗？')+' | Papercraft by Ying';
   byId('resume').textContent=time>=duration?tr('Replay','重播'):tr('Play silent','静音播放');
   byId('sound').textContent=tr('Play with sound','有声播放');
   byId('lang').textContent=tr('中文','EN');
   byId('try').textContent=tr('Sources','来源');
-  canvas.setAttribute('aria-label',playing?tr('Pause for options','暂停并查看选项'):tr('Play news story','播放储蓄故事'));
+  canvas.setAttribute('aria-label',playing?tr('Pause for options','暂停并查看选项'):tr('Play news story','播放新闻故事'));
 }
 function pause(){
   playing=false;
@@ -58,7 +58,10 @@ canvas.onkeydown=e=>{
 byId('resume').onclick=()=>play(false);
 byId('sound').onclick=()=>play(true);
 byId('lang').onclick=()=>{
+  const scene=timelines[+zh][frame(time,zh)][2];
   zh=!zh;
+  duration=lengths[+zh];
+  time=timelines[+zh].find(c=>c[2]===scene)?.[0]??0;
   audio.src=tr('audio/reel-en.mp3','audio/reel-zh.mp3');
   controls();draw();
 };

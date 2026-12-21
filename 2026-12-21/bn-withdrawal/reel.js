@@ -105,10 +105,14 @@ const ease=x=>1-(1-clamp(x))**3;
 
 function frame(t,zh=false){
   family=zh?chinese:english;
+  const cues=timelines[+zh];
   let i=0;
   while(i+1<cues.length && t>=cues[i+1][0])i++;
+  const active=i;
+  i=cues[active][2];
+  const start=id=>cues.find(c=>c[2]===id)[0];
   const tr=(a,b)=>zh?b:a;
-  const p=(n,d=1)=>ease((t-cues[n][0])/d);
+  const p=(n,d=1)=>ease((t-start(n))/d);
   ctx.fillStyle=cream;ctx.fillRect(0,0,720,1280);
   const head=(a,b,c,d)=>headline(tr(a,c),tr(b,d),zh);
   let credit='AP · 21 Dec 2026',note=tr('Malaysia  ·  21 December 2026','马来西亚  ·  2026年12月21日');
@@ -117,7 +121,7 @@ function frame(t,zh=false){
     type(x,194,781,36,teal,302);type(y,526,781,36,rust,302);
   }
   if(i<3){
-    head('BN |exits.','Snap |polls?','国阵|退出','马上|大选？');
+    head('New |PM.','No |vote?','没|投票','能换|首相？');
     image('chair',360-138*p(0,1.6),590,444-105*p(0,1.6),10);
     if(t>.3)image('bill',520,590,270*ease((t-.3)/1.5),8);
   }else if(i<8){
@@ -125,6 +129,11 @@ function frame(t,zh=false){
     image('chair',360-123*p(5),576,380,9);
     if(i>=5)image('bill',523,572,256*p(5),9);
     type(tr('Ministers to resign','部长将辞职'),360,828,43,rust);
+  }else if(i===42||i>=46){
+    head('New |PM.','No |vote?','没|投票','能换|首相？');
+    image('chair',360,558,398,10);
+    type(i===42?tr('Majority confidence','多数议员信任'):tr('Yes, without an election','可以，无须先举行大选'),360,821,44,teal,636);
+    credit=tr('Federal Constitution · Art. 43(2)(a)','联邦宪法第43条第2款(a)');
   }else if(i<18||i>=43){
     head('Two |roles.','One |MP.','一位|议员','两个|身份');
     pair('bill','chair',tr('Cabinet job','内阁职务'),tr('Parliament seat','国会议席'));
@@ -135,7 +144,7 @@ function frame(t,zh=false){
     head(i<22?'Who |backs':'How |many',i<22?'Anwar|?':'for a |majority?',i<22?'谁还|支持':'多少|议席',i<22?'安华|？':'才算|过半？');
     const n=i<22?126:small?110:112;
     for(let k=0;k<n;k++){
-      const f=ease((t-cues[i<22?18:small?27:22][0]-k*.012)/.32);
+      const f=ease((t-start(i<22?18:small?27:22)-k*.012)/.32);
       if(f)image('chair',63+(k%18)*35,383+Math.floor(k/18)*51,34*f);
     }
     if(i!==31)type(i<22?tr('126 MPs · estimate','估算 126 人'):small?'110 / 218':'112 / 222',360,793,58,teal);
@@ -154,6 +163,6 @@ function frame(t,zh=false){
     credit=tr('Federal Constitution · Art. 43(4)','联邦宪法第43条第4款');
   }
   type(note,360,900,24,ink,630,750);
-  caption(cues[i][zh?2:1],zh,credit,906);
-  return i;
+  caption(cues[active][1],zh,credit,906);
+  return active;
 }
