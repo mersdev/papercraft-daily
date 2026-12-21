@@ -59,6 +59,8 @@ Use one clean voice track per language. Cue motion and captions to the actual vo
 
 ## Voice and music
 
+When Bao requests AI narration, use Microsoft **Luna** (`en-SG-LunaNeural`, Singapore English) and **Xiaoxiao 晓晓** (`zh-CN-XiaoxiaoNeural`, Mandarin). Prefer Bao’s own take for any language he supplies unless he asks to replace it. Give the opening question a conversational delivery, pause briefly before the answer and check Malaysian names and numbers before export.
+
 Always master Bao’s selected recording before mixing. Preserve the original privately. Work from the original take, reduce rumble and background noise, tame sibilance, shape speech clarity with gentle EQ, compress uneven levels and limit peaks. Preserve pitch, breaths, pace and pauses. Aim for roughly −16 to −17 LUFS and true peaks below −1.5 dBTP. Keep a separate clean 48 kHz WAV. Use the cleaned speech alone for the narration input.
 
 Use the same [Paper Keys](../../../brand/paper-keys.flac) instrumental for every reel and language. The exporter loops it quietly, ducks it under speech and fades at the end. Never add it twice. Review speech clarity and timing before delivery. Keep personal voice files and mixes local unless publication is authorized.
