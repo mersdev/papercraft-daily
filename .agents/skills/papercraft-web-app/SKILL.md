@@ -78,3 +78,7 @@ rtk .venv/bin/python "$scripts/narrate.py" "$topic" &&
 Check both players over HTTP, including sound, captions, pause, replay, language switching and mobile layout. Compare opening, middle and closing frames with the videos. Verify dimensions, audio and duration with ffprobe. Keep controls out of the videos.
 
 Finish with a two-row table linking each language’s **index.html** and **MP4** using the paths above. Verify published links when available. Do not publish to social profiles without authorization.
+
+## Instagram publishing (separate, authorized batch)
+
+For an explicit request to upload approved Mandarin Reels or update the Instagram profile logo, read [papercraft-instagram-publish](../papercraft-instagram-publish/SKILL.md). Use OpenCLI with the authorized logged-in Chrome profile; upload one verified Reel at a time, default five minutes between confirmed posts, with Chinese caption and relevant hashtags. Do not publish anything automatically merely because a web app was created. Keep Instagram MP4s private/local when GitHub publication is HTML-only.
