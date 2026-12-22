@@ -1,0 +1,78 @@
+---
+name: papercraft-instagram-publish
+description: Publish approved Mandarin Papercraft by Ying Reels sequentially to the authorized Instagram account using OpenCLI and a logged-in Chrome profile, with verified captions, hashtags, AI disclosure, and a five-minute gap; update the approved logo only when explicitly requested.
+---
+
+# Publish Papercraft by Ying on Instagram
+
+Use this skill when the owner asks to upload approved Papercraft Reels or change the Instagram logo. This is not blanket authority to publish future content. Read the latest [papercraft-web-app skill](../papercraft-web-app/SKILL.md) and the upstream [OpenCLI browser skill](https://github.com/jackwener/opencli/blob/main/skills/opencli-browser/SKILL.md) first.
+
+## 1. Preflight OpenCLI and account
+
+- Prefer OpenCLI on the computer with the approved MP4s and the owner's authorized, signed-in Instagram Chrome profile. Verify Node >=20.18.1, current OpenCLI CLI and Browser Bridge extension installed and connected. Official setup: [OpenCLI](https://github.com/jackwener/opencli#quick-start). Do not install an extension or make a new sign-in unless the environment permits it and the owner has authorized any required access.
+- Never read or export cookies, tokens or credentials. Never call Instagram's private endpoints, bypass bot checks or circumvent rate limits. Use normal UI controls. If OpenCLI is unavailable in the current environment, say so; use the host's supported browser only when the owner permits that fallback. Do not pretend OpenCLI performed the upload.
+- Discover adapters and commands first. Instagram publishing may not have a built-in adapter; use the documented browser commands rather than inventing an `instagram publish` command.
+
+```sh
+opencli --version
+opencli doctor
+opencli list --site instagram
+opencli browser upload --help -f json
+opencli browser snapshot --help -f json
+opencli profile list
+```
+
+Choose the authorized profile by its observed account, never by guessing. Use the same named browser session for this batch:
+
+```sh
+opencli browser open https://www.instagram.com/ --session papercraft-ig
+opencli browser snapshot -i --max-chars 20000 --session papercraft-ig
+```
+
+Check the displayed logged-in handle matches the owner's selected account and inspect the profile grid for existing posts. If signed out or account differs, stop for secure login/selection. Do not change visibility, bio, username, linked accounts, followers, or account type unless separately authorized. Note that private account Reels are visible only to approved followers.
+
+## 2. Stage a durable publishing queue
+
+- Publish the Mandarin `reel-zh.mp4` only unless a different language is explicitly requested. The website `index.html` remains on GitHub Pages; MP4s stay local/private for Instagram.
+- Verify each exported video has 1080 × 1920 vertical framing, H.264 video, audible AAC Mandarin narration (Xiaoxiao), complete synced Simplified Chinese captions, correct title colors (deep green **and** marigold), and at least 120 seconds runtime; inspect opening/mid/end and fix stale exports before uploading.
+- For each entry save order, unique topic slug, absolute MP4 path, intended handle, caption, hashtags, duration, status (pending/publishing/confirmed/blocked), confirmed Reel URL, and confirmation timestamp. Keep queue state outside the public repo. Never use a filename or count alone as proof of upload.
+- Write natural Mandarin captions: an audience-first question, a concrete useful takeaway, and optional honest engagement question. Add 3–5 relevant Malaysian/topic hashtags including `#PapercraftByYing`. Avoid misleading claims, generic tag stuffing, controversial allegations, or unverified promises. Confirm factual claims against the sources used for the Reel. No cross-posting or collaborator tags without authorization.
+- If an updated logo is requested, use the exact approved square image. In the verified profile, open Change profile photo → Upload photo, select only that file, and verify the new avatar visually in the profile. Do not post the logo as a Reel.
+
+## 3. Use OpenCLI to upload one Reel
+
+All controls below are examples grounded in Instagram's desktop publishing flow as observed in December 2026. Re-snapshot after every dialog/navigation and use actual current refs/semantic locators. Do not hardcode numeric refs. OpenCLI supports browser `upload <target> <file...>`; use the actual visible, correctly scoped file input from the current snapshot. If the current bridge/version does not support this action, stop rather than injecting a file through page JS.
+
+Example pattern (replace placeholders with current observed controls and actual absolute file):
+
+```sh
+opencli browser snapshot -i --max-chars 20000 --session papercraft-ig
+opencli browser click '<observed Create/Post control>' --session papercraft-ig
+opencli browser snapshot dialog --session papercraft-ig
+opencli browser upload '<observed file-input selector or ref>' '/absolute/path/reel-zh.mp4' --session papercraft-ig
+opencli browser snapshot dialog --session papercraft-ig
+```
+
+1. Click Create / Post; select exactly one queue MP4. If the site shows a notice that video posts become Reels, read it, acknowledge only if appropriate, and do not change the account's privacy.
+2. Choose **9:16** or original portrait ratio; never use default square crop. Inspect that headline, captions, and footer remain visible.
+3. Next → Edit. Verify full runtime (no trim) and Sound on. Choose a legible cover from the supplied Reel; don't substitute unrelated art or omit the opening hook.
+4. Next → New reel. Fill the live caption box with the approved topic-specific caption and tags. Enable native **Add AI label** (AI-generated papercraft and synthetic realistic-sounding narration). Verify the switch is checked; if a first click only blurs the caption, re-snapshot and set the switch.
+5. Inspect the account, complete caption, AI label, preview and intended audience. Ensure no cross-post or unexpected destination. Wait until at least five minutes after last **confirmed** Instagram publication, even if scheduler wakes early. Check actual clock before Share.
+6. Click Share once only after the approved preflight. Wait for Instagram's **Your reel has been shared** or equivalent unambiguous success. Sharing spinner is not success; allow time for processing.
+7. Click Done, inspect the user's profile, find the matching caption and video thumbnail, and capture the actual Reel permalink. Record confirmed timestamp and URL. If an upload result is unknown, inspect the profile before any retry; do not submit a duplicate. If rate-limited, rejected, or login/security challenge occurs, stop safely and report what remains.
+
+For multipart actions use OpenCLI snapshot → observed atomic actions → verify changes. See upstream [upload syntax and browser-agent runtime](https://github.com/jackwener/opencli/blob/main/docs/design/browser-agent-runtime.md). OpenCLI JSON output `ok:true` for clicking Share only confirms interaction, not that Instagram published. Check the business outcome separately.
+
+## 4. Sequential scheduling and reporting
+
+- Upload **one Reel at a time, in order**, no parallel uploading. Default gap is **five minutes after the previous confirmed post**, or the owner's most recent explicit interval. Do not use a five-minute repeating timer that can overlap unfinished uploads.
+- Once a Reel is confirmed, send one individual message to the owner: `Reel N/total — Chinese title — actual Instagram permalink — published time`. Continue the next item without requiring another review when the batch is authorized.
+- Sleep or schedule the next one-time wake from the confirmation timestamp; verify the time and live account again on resumption. If a run wakes early, prepare but wait before Share. Use a durable queue to prevent duplicate submissions across restarts. If an existing item already appears with the matching caption and video, record it as confirmed instead of posting again.
+- Stop after the last authorized Reel, if the user pauses/cancels, or if identity, account access, posting result, or moderation state is uncertain. Report successfully published count, any blocker, and links. Keep the rest of the queue private and intact.
+
+## References
+
+- [OpenCLI installation and Browser Bridge](https://github.com/jackwener/opencli#quick-start)
+- [OpenCLI browser agent skill: snapshots, upload, wait and unknown-write recovery](https://github.com/jackwener/opencli/blob/main/skills/opencli-browser/SKILL.md)
+- [OpenCLI upload command contract](https://github.com/jackwener/opencli/blob/main/docs/design/browser-agent-runtime.md)
+- [Meta AI content labeling guidance](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/)
