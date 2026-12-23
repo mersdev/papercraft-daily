@@ -9,13 +9,17 @@ from difflib import SequenceMatcher
 from itertools import groupby
 import json
 import os
+import re
 from pathlib import Path
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
 import unicodedata
+import wave
 
 VOICES = ("HsiaoChen", "JunHao")
+MIN_SECONDS, MAX_SECONDS = 45, 60
+ZH_SENTENCE_PAUSE = 1.0
 
 
 def letters(text):
@@ -94,15 +98,71 @@ def align(cues, wav, lang, asr):
     return result
 
 
+def rms_windows(path):
+    """Decode for a silence-only boundary inspection (10 ms bins)."""
+    import numpy as np
+    pcm = subprocess.check_output(["ffmpeg", "-v", "error", "-i", str(path),
+                                   "-ar", "16000", "-ac", "1", "-f", "f32le", "-"])
+    a = np.frombuffer(pcm, dtype=np.float32)
+    a = a[:len(a)//160*160]
+    if len(a) == 0:
+        raise ValueError("Empty audio")
+    rms = np.sqrt(np.mean(a.reshape(-1,160)**2, axis=1))
+    threshold = max(.0015, float(rms.max())*.025)
+    return rms, threshold
+
+
+def silence_edges(path):
+    import numpy as np
+    rms, threshold = rms_windows(path)
+    speech = np.flatnonzero(rms >= threshold)
+    if len(speech) == 0:
+        raise ValueError("No speech detected in scene")
+    return int(speech[0])*.01, max(0.0, duration(path)-(int(speech[-1])+1)*.01)
+
+
+def write_silence(path, seconds):
+    """Insert only verified missing inter-sentence silence, never slow speech."""
+    frames = round(seconds*48000)
+    with wave.open(str(path), "wb") as f:
+        f.setparams((2,2,48000,0,"NONE","not compressed"))
+        f.writeframes(b"\0"*(frames*4))
+    return frames/48000
+
+
+def verify_sentence_gaps(path, midpoints):
+    rms, threshold = rms_windows(path)
+    gaps = []
+    for t in midpoints:
+        ix = min(len(rms)-1, max(0, round(t/.01)))
+        lo = hi = ix
+        if rms[ix] >= threshold:
+            raise ValueError(f"Mandarin sentence transition at {t:.2f}s has no measurable pause")
+        while lo > 0 and rms[lo-1] < threshold:
+            lo -= 1
+        while hi+1 < len(rms) and rms[hi+1] < threshold:
+            hi += 1
+        gap = (hi-lo+1)*.01
+        if not .85 <= gap <= 1.15:
+            raise ValueError(f"Mandarin sentence pause {gap:.2f}s at {t:.2f}s; expected ~1s")
+        gaps.append(gap)
+    print("Measured Mandarin sentence pauses:", ", ".join(f"{g:.2f}s" for g in gaps), flush=True)
+
+
 def narrate(cues, path, voice, lang, asr):
     # Render one coherent scene at a time, avoiding artificial word-by-word speech.
     tempdir = path.parent / f"{lang}-scenes"
     tempdir.mkdir()
-    parts, total = [], 0.0
+    parts, total, pause_midpoints, previous_tail = [], 0.0, [], None
     sep = " " if lang == "en" else ""
     for i, (_, grouped) in enumerate(groupby(cues, key=lambda c:c[2])):
         scene = list(grouped)
         text = sep.join(c[1] for c in scene)
+        if lang == "zh":
+            sentence = text.rstrip("”」』’\"' ")
+            # A comma-separated sentence can span subtitle cues; do not insert pauses at cue breaks.
+            if not re.fullmatch(r"[^。！？!?]+[。！？!?]", sentence):
+                raise ValueError(f"Mandarin scene {i} must contain exactly one complete sentence; split multiple sentences into distinct passages.")
         wav = tempdir / f"{i:03}.wav"
         for attempt in range(3):
             try:
@@ -114,21 +174,40 @@ def narrate(cues, path, voice, lang, asr):
                 if attempt == 2:
                     raise
         scene_duration = duration(wav)
+        if lang == "zh":
+            lead, tail = silence_edges(wav)
+            if previous_tail is not None:
+                existing = previous_tail+lead
+                if existing > ZH_SENTENCE_PAUSE+.10:
+                    raise ValueError(f"Scene {i}: natural sentence gap {existing:.2f}s is too long; regenerate without compressing speech")
+                padding = max(0.0, ZH_SENTENCE_PAUSE-existing)
+                if padding > 0:
+                    gap_path = tempdir / f"gap-{i:03}.wav"
+                    padding = write_silence(gap_path, padding)
+                    parts.append(gap_path)
+                pause_midpoints.append(total-previous_tail+(existing+padding)/2)
+                total += padding
+            previous_tail = tail
         if scene_duration > 10:
-            print(f"Scene {i}: {scene_duration:.3f}s > 10s. Split visuals at a cue and rerender.", file=sys.stderr)
+            raise ValueError(f"Scene {i}: {scene_duration:.3f}s > 10s. Shorten the passage without accelerating speech.")
         for cue, start in zip(scene, starts, strict=True):
             cue[0] = round(total+start, 3)
         total += scene_duration
         parts.append(wav)
-    if not 120 <= total <= 180:
-        raise ValueError(f"{voice}/{lang} {total:.2f}s. Edit useful narration to 120–180 seconds; do not pad.")
+    scene_starts = [list(group)[0][0] for _, group in groupby(cues,key=lambda cue:cue[2])]
+    if any(end-start > 10.001 for start,end in zip(scene_starts,scene_starts[1:]+[total])):
+        raise ValueError("A visual including its natural pause exceeds 10 seconds; shorten its spoken passage.")
+    if not MIN_SECONDS <= total <= MAX_SECONDS:
+        raise ValueError(f"{voice}/{lang} {total:.2f}s. Edit useful narration to 45–60 seconds including sentence gaps; do not speed up speech or pad.")
     concat = tempdir / 'concat.txt'
     concat.write_text(''.join(f"file '{p.name}'\n" for p in parts))
     subprocess.run(["ffmpeg", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(concat),
                     "-af", "loudnorm=I=-16.5:TP=-2.5:LRA=11", "-ar", "48000", "-ac", "2", "-b:a", "160k", str(path)], check=True)
     final = duration(path)
-    if not 120 <= final <= 180:
-        raise ValueError(f"Mastered audio {final:.2f}s outside 120–180 seconds")
+    if not MIN_SECONDS <= final <= MAX_SECONDS:
+        raise ValueError(f"Mastered audio {final:.2f}s outside 45–60 seconds")
+    if lang == "zh":
+        verify_sentence_gaps(path, pause_midpoints)
     print(f"{voice}/{lang}: {final:.3f}s", flush=True)
     return final
 

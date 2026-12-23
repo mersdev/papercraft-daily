@@ -29,8 +29,8 @@ async function render(language, seconds) {
   try {
     await ready;
     await document.fonts.ready;
-    if (canvas.width!==1080 || canvas.height!==1920 || !(duration>=120 && duration<=180))
-      throw Error('Expected 1080 × 1920, 120–180 seconds');
+    if (canvas.width!==1080 || canvas.height!==1920 || !(duration>=45 && duration<=60))
+      throw Error('Expected 1080 × 1920, 45–60 seconds');
     if (Math.abs(duration-seconds)>1/25) throw Error('Cue duration does not match '+language+' narration');
     const cues = timelines[Number(language==='zh')];
     const scenes = cues.filter((cue,i)=>i===0 || cue[2]!==cues[i-1][2]);
@@ -83,7 +83,10 @@ async function exportReel(lang) {
   const {stdout: seconds} = await promisify(execFile)('ffprobe',[
     '-v','error','-show_entries','format=duration','-of','csv=p=0',audio
   ]);
-  const fade = Math.max(0,Number(seconds.trim())-2);
+  const audioSeconds = Number(seconds.trim());
+  if (!Number.isFinite(audioSeconds) || audioSeconds < 45 || audioSeconds > 60)
+    throw Error(lang+' narration must be 45–60 seconds; edit the script, not the playback rate');
+  const fade = Math.max(0,audioSeconds-2);
   const mix = '[1:a]aresample=48000,asplit=2[v][sc];[2:a]volume=-14dB,afade=t=in:d=0.6,afade=t=out:st='+fade+':d=2[m];[m][sc]sidechaincompress=threshold=0.075:ratio=2:attack=25:release=420[bed];[v][bed]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.81:level=false:latency=true[out]';
   let origin, encoder, timer, finish, fail;
   const complete = new Promise((resolve,reject)=>{finish=resolve;fail=reject});
@@ -136,6 +139,12 @@ async function exportReel(lang) {
     encoder.on('close',code=>code===0?finish():fail(Error('FFmpeg exited '+code)));
     deadline();
     await Promise.all([complete,browser('eval','void ('+render.toString()+')("'+lang+'",'+Number(seconds)+')')]);
+    const {stdout: exported} = await promisify(execFile)('ffprobe',[
+      '-v','error','-show_entries','format=duration','-of','csv=p=0',temp
+    ]);
+    const renderedSeconds = Number(exported.trim());
+    if (!Number.isFinite(renderedSeconds) || renderedSeconds < 45 || renderedSeconds > 60)
+      throw Error(lang+' MP4 '+renderedSeconds+'s outside 45–60 seconds');
     await rename(temp,output);
     console.log(lang, pathToFileURL(resolve(topic,'index.html')).href+'?lang='+lang, pathToFileURL(output).href);
   } finally {
