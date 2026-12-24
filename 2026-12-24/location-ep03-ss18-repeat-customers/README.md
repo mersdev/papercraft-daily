@@ -13,6 +13,5 @@ Sources:
 
 Art: original ImageGen papercraft scenes; stylized, not real street map. Voice: MOSS-TTS-Nano official ONNX CPU, HsiaoChen voice clone, 2027 fixed seed. Audience inspiration from public discussion: https://www.reddit.com/r/StartupMalaysia/comments/1xxduz1/ and https://www.reddit.com/r/malaysians/comments/17u846r; no accessible Threads results. Comments are hook inspiration, not market facts. No new music generated.
 
-QC: English narration 48.264s, Mandarin 47.520s; all eight Mandarin sentence gaps 1.00s. Nine distinct ImageGen WebP cutouts have real alpha transparency. Standalone HTML player tested: audio, language switching, embedded assets. MP4s are local exports, not uploaded to GitHub.
-
-Name-only revision: Mandarin opening now says SS18 instead of translating it as a numbered district; ASR confirmed SS18. Mandarin narration 49.176 seconds, eight sentence gaps 1.00 seconds. English narration and visuals unchanged.
+## 25 Dec B2 story-first redesign
+The owner-approved original B2 Mandarin voice (Qwen3-TTS-12Hz-1.7B-Base Q8_0, exact private reference SHA-256 0a3849ed1c9a0b9c179da902e0ff7b488dc170fa94c9831fb6737ea23d834508) tells a fictional shop-seeker's walk through SS18 in three connected paragraphs, ~50.56s. Actual ASR and timings checked; store examples are existing business observations, not a census, measured repeat demand or guaranteed success. Animated individual transparent ImageGen props, labels and flat paper notes tie the walk to the next decision. All 2,472 bilingual frame geometries and 90 sampled frames checked, zero unintended intersections. Existing English narration/timing retained with visual margins corrected. No music added.
