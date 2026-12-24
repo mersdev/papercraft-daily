@@ -36,3 +36,7 @@ Owner's reference: [Money Talk Lah public creator page](https://www.facebook.com
 
 ## Collision-free layout repair — 25 December 2026
 Separated shopfronts, floor plans, area labels, rate bars, notes, guide and captions into clear visual lanes; tags reveal text after unfolding, coin paths avoid conflicting labels, and the one-third threshold remains visible. Measured transformed image and text bounds for all 2,789 frames across both languages at 25 fps; zero unintended text-to-text or text-to-art intersections after repair. Inspected multiple actual motion frames per scene. Both prior narration files and cue timelines are byte-identical. No change to factual data or voice.
+
+
+## Flat text-card repair — 25 December 2026
+Owner requested removal of the folded corner wherever this note appears. Replaced the shared decorative folded-note asset with an original ImageGen flat rectangular ivory paper card, with true transparent alpha and no folds, dog ears or raised tabs. All rent tags and explanatory notes using that asset now render the same flat card, in both languages. Verified all 2,789 frame geometries again; no unintended collisions. Preserved narration, cues and all other assets.
