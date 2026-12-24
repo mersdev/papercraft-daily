@@ -355,11 +355,11 @@ function frame(t,zh=false){
  if(id===0){
   stageTop(zh,l('ONE NEIGHBOURHOOD','同一个商圈'),l('Pay RM4,500 more?','多付 RM4,500 值得吗？'),l('Two shops. Same SS15.','两间地面店铺'));
   const s=q(.02,.43), a=q(.03,.25);
-  put('shop-a',lerp(190,207,s),lerp(490,466,s),lerp(180,242,s),{rotate:lerp(-6,0,s),shadow:7});
-  put('shop-b',lerp(530,513,s),lerp(490,466,s),lerp(180,242,s),{rotate:lerp(6,0,s),shadow:7});
+  put('shop-a',lerp(190,207,s),lerp(490,461,s),lerp(180,232,s),{rotate:lerp(-6,0,s),shadow:7});
+  put('shop-b',lerp(530,513,s),lerp(490,461,s),lerp(180,232,s),{rotate:lerp(6,0,s),shadow:7});
   tag(207,692,zh,'SS15/4','RM12,000',p,.28,235);
   tag(513,692,zh,'SS15/5A','RM7,500',p,.43,235);
-  noteText(p,400,827,l('Same business, bigger risk?','同样做生意，租金却不同'),l('Two real asking-rent samples','两个实际挂牌样本'),zh,.64);
+  noteText(p,400,867,l('Same business, bigger risk?','同样做生意，租金却不同'),l('Two real asking-rent samples','两个实际挂牌样本'),zh,.64);
   host(id,p,'host-think');
  }else if(id===1){
   stageTop(zh,l('MONTHLY ASKING RENT','挂牌月租'),l('Two shops. Two rent bills.','两间店，两份租金账单'),null);
@@ -383,16 +383,16 @@ function frame(t,zh=false){
   const f=q(0,.18);
   put('shop-a',204,lerp(375,349,f),lerp(115,86,f),{shadow:3});
   put('shop-b',512,lerp(375,349,f),lerp(115,86,f),{shadow:3});
-  slide('floorplan',p,.05,.23,204,498,164,-18,0,-5);
-  slide('floorplan',p,.12,.32,512,498,159,18,0,5);
-  appear(p,.33,.43,()=>{
+  slide('floorplan',p,.19,.30,204,505,158,-18,0,-3);
+  slide('floorplan',p,.22,.34,512,505,153,18,0,3);
+  appear(p,.35,.45,()=>{
    type(l('1,754 sqft','1,754平方尺'),204,606,29,gray,260);type(l('1,650 sqft','1,650平方尺'),512,606,29,gray,260);
   });
   const g=q(.33,.61);
   left('SS15/4',85,650,28,ink,200);right('RM6.84',635,650,34,ink,180,900);paperBar('bar-gold',85,675,550,31,g);
   const h=q(.45,.72);
   left('SS15/5A',85,735,28,gray,200);right('RM4.55',635,735,34,gray,180,900);paperBar('bar-gray',85,760,550,31,(7500/1650)/(12000/1754)*h);
-  noteText(p,406,874,l('≈50% more per sqft','每平方尺约贵50%'),l('RM / sqft per month','单位：每平方尺月租'),zh,.67);
+  noteText(p,406,905,l('≈50% more per sqft','每平方尺约贵50%'),l('RM / sqft per month','单位：每平方尺月租'),zh,.67);
   host(id,p,'host-think');
  }else if(id===3){
   stageTop(zh,l('PUBLISHED COUNCIL RECORDS','市政公布的检查记录'),l('Count records, not people','数的是记录，不是客人'),null);
@@ -418,12 +418,12 @@ function frame(t,zh=false){
   paperBar('bar-gray',85,726,550,49,1);
   paperBar('bar-green',85,726,550,49,(1/3)*b);
   appear(p,.56,.72,()=>{type('1/3',85+550/3,807,29,gray,180);put('arrow',85+550/3+62,807,46,{rotate:0,alpha:1});});
-  noteText(p,405,925,l('F&B is over one third','餐饮超过三分之一'),l('Not one third of the 513 units','不是513个店屋单位的三分之一'),zh,.65);
+  noteText(p,405,937,l('F&B is over one third','餐饮超过三分之一'),l('Not one third of the 513 units','不是513个店屋单位的三分之一'),zh,.65);
   host(id,p,'host-point');
  }else if(id===5){
   stageTop(zh,l('BREAK DOWN THE PREMIUM','拆解每月租金差'),l('Where does RM4,500 go?','RM4,500 要怎么赚回来？'),null);
   const f=q(.0,.20);
-  for(let i=0;i<3;i++){let a=q(.02+i*.07,.22+i*.07), m=q(.27+i*.025,.45+i*.025);if(a>0)put('coin',lerp(281+i*79,360,m),lerp(415,550,m)+16*(1-a),lerp(73,16,m),{alpha:a*(1-m*.7),rotate:55*m-18*(1-a),shadow:2});}
+  for(let i=0;i<3;i++){let a=q(.02+i*.07,.18+i*.07), shrink=q(.24+i*.055,.34+i*.055), m=q(.36+i*.08,.48+i*.08);if(a>0 && m<1)put('coin',lerp(270+i*90,360,m),lerp(415,550,m)+12*(1-a),lerp(58,15,shrink),{alpha:a*(1-m),rotate:8*m-5*(1-a),shadow:2});}
   type('RM4,500',360,329,62,rust,620,900);
   // The coins travel into a calendar; the result is the daily rent difference.
   slide('calendar',p,.16,.36,360,550,168,0,12,4);
@@ -449,7 +449,7 @@ function frame(t,zh=false){
    appear(p,r.start,r.start+.10,()=>{left(l('RM'+r.rm+'/order','每单RM'+r.rm),95,r.y-32,36,r.rm===3?ink:gray,300,900);right(l(String(r.n*5)+' orders/day',String(r.n*5)+'单／天'),626,r.y-32,37,r.rm===3?rust:gray,320,900);});
    cupRow(p,108,r.y+35,r.n,r.c,r.start+.04,34,27,.018);
   });
-  noteText(p,407,875,l('Less contribution → more sales','每单贡献越低，所需销量越高'),l('Only to cover the rent difference','仅覆盖RM4,500租金差'),zh,.68);
+  noteText(p,407,910,l('Less contribution → more sales','每单贡献越低，所需销量越高'),l('Only to cover the rent difference','仅覆盖RM4,500租金差'),zh,.68);
   host(id,p,'host-point');
  }else if(id===7){
   stageTop(zh,l('PARKING ACCESS','停车与进店便利'),l('A busy street is not enough','街道人多，不等于进店容易'),null);
@@ -461,18 +461,18 @@ function frame(t,zh=false){
   left(l('Off-street parking','非路边停车位'),85,594,34,gray,480,800);right('≈63%',633,594,38,gray,145,900);
   paperBar('bar-gray',85,641,550,56,1);paperBar('bar-green',85,641,550,56,.63*q2);
   put('car',lerp(116,401,q2),738,95,{rotate:0,shadow:3});
-  noteText(p,407,858,l('District study, not live capacity','整体商圈研究，非实时车位'),l('Check both frontages at the same time','现场比较两条街的进出情况'),zh,.60);
+  noteText(p,407,890,l('District study, not live capacity','整体商圈研究，非实时车位'),l('Check both frontages at the same time','现场比较两条街的进出情况'),zh,.60);
   host(id,p,'host-think');
  }else{
   stageTop(zh,l('BEFORE YOU SIGN','签租约之前'),l('Can you earn back the premium?','你能赚回这RM4,500吗？'),null);
   // Five actual paper cups collectively represent fifty additional daily orders.
   for(let i=0;i<5;i++){
-   let f=q(.015+i*.07,.26+i*.07);if(f>0)put('cup-gold',197+i*82,432-110*(1-f),69,{alpha:f,rotate:12*(1-f),shadow:3});
+   let f=q(.015+i*.07,.26+i*.07);if(f>0)put('cup-gold',197+i*82,432-100*(1-f),57,{alpha:f,rotate:4*(1-f),shadow:3});
   }
   appear(p,.30,.46,()=>{type(l('50 extra orders per day','每天多卖50单'),360,568,51,ink,620,900);type(l('At RM3 contribution per order','每单贡献RM3的假设下'),360,620,29,gray,630);});
   slide('checklist',p,.40,.63,550,759,118,36,0,5);
   appear(p,.43,.64,()=>{left(l('≥ 50: rent gap covered','≥50：覆盖租金差'),91,730,34,ink,375,900);left(l('< 50: not covered','<50：未覆盖租金差'),91,797,34,rust,375,900);});
-  noteText(p,408,900,l('Verify real customer entries','实际测量进店、成交和成本'),l('Before signing, not after','签约前验证，不靠猜测'),zh,.71);
+  noteText(p,408,943,l('Verify real customer entries','实际测量进店、成交和成本'),l('Before signing, not after','签约前验证，不靠猜测'),zh,.71);
   host(id,p,'host-card');
  }
  caption(cues[idx][1],zh,credits[id][+zh],1030);

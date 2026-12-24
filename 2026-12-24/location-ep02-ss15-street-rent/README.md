@@ -40,3 +40,7 @@ Separated shopfronts, floor plans, area labels, rate bars, notes, guide and capt
 
 ## Flat text-card repair — 25 December 2026
 Owner requested removal of the folded corner wherever this note appears. Replaced the shared decorative folded-note asset with an original ImageGen flat rectangular ivory paper card, with true transparent alpha and no folds, dog ears or raised tabs. All rent tags and explanatory notes using that asset now render the same flat card, in both languages. Verified all 2,789 frame geometries again; no unintended collisions. Preserved narration, cues and all other assets.
+
+
+## Independent paper-card spacing — 25 December 2026
+Owner identified intro callout covering the bottoms of two separate rent cards. Moved callouts into isolated lanes, separated the opening shop/card/summary elements, adjusted floor-plan entrances, sensitivity/parking callouts, closing checklist and token trajectories. The geometry audit now checks all unrelated asset-to-asset bounding boxes in addition to text; each separate note card retains at least 24 logical pixels of clearance from other rendered objects and notes. All 2,789 frames across English and Mandarin passed the expanded checks; intentional tray/bar/merge compositions excluded. Narration and cues unchanged.
