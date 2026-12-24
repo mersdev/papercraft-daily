@@ -53,6 +53,14 @@ The owner asked to learn from [讲钱伤感情 Money Talk Lah](https://www.faceb
 - Keep 45–60 seconds and distinct meaningful scene beats within the 10-second visual limit. A continuing prop or mascot can bridge scenes only when its role, position, pose or composition materially advances the explanation. Do not count a new caption, static hold, or a simple pan/zoom as a new visual.
 - Quality-check actual motion at multiple points within each visual beat, not only a midpoint contact sheet. Confirm the viewer can follow the mechanism with sound off; verify the unchanged approved speech/cue bytes for visual-only revisions, true alpha and 9:16 export. One reviewed Reel at a time before adapting the rest.
 
+## Collision-free motion layout (25 December 2026)
+
+The owner flagged floor-plan images covering their area labels and other overlapping elements. Never accept accidental overlap, even for intermediate animation frames.
+
+- Reserve independent vertical lanes for heading, moving props, object labels, charts, explanatory note, mascot and captions/footer. Measure text using the actual loaded fonts and image bounds using true asset aspect ratios; size/position using the largest intermediate extent, not just the final pose. Leave visible whitespace between text and unrelated artwork. Give each comparison column its own horizontal lane.
+- Unfold tags before revealing their labels and keep label text fully contained within the paper surface. Reveal labels below objects only once their entrance has cleared that lane. Animate moving coins and tokens along clear paths, without crossing other labels, tokens or data. Intentional containment in a note/tray or physical merging into a prop is allowed; incidental collisions, cropped text and concealed quantities are not.
+- Before delivery, run a geometry audit of **every rendered frame at 25 fps in both languages**: measure text bounding boxes against other text and unrelated transformed ImageGen asset bounds (including in-flight positions); explicitly distinguish intentional containment. Fix every unintended intersection. Inspect actual frames at opening, quarter, halfway, three-quarter and end of every visual beat in each language as a separate visual check. Include captions and footer; don't rely only on midpoint contact sheets. Keep approved narration unchanged for visual-only repairs.
+
 ## Generate all papercraft artwork with ImageGen
 
 - **Use ImageGen for every visual element in a story.** Generate each character, prop, icon, shape-based illustration, chart piece and scene-specific background as papercraft artwork. This applies to foreground and background elements, including small or repeated details. Every asset must look like physical paper: cut edges, folded or stacked layers, and consistent paper texture and lighting.

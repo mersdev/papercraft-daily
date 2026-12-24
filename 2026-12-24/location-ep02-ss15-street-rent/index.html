@@ -303,42 +303,43 @@ function stageTop(zh,chapter,heading,emphasis){
 function host(id,p,pose='host-point'){
  const q=phase(p,0,.14);const bob=Math.sin(p*Math.PI*4)*4;
  // The mascot gestures only as a supporting guide; every scene uses a different pose/prop composition.
- put(pose,109,917+bob+15*(1-q),150,{alpha:.6+.4*q,rotate:Math.sin(p*Math.PI*3)*1.7,shadow:2});
+ put(pose,84,950+bob+7*(1-q),104,{alpha:.6+.4*q,rotate:Math.sin(p*Math.PI*3)*1.7,shadow:2});
 }
 function tag(x,y,zh,title,value,p,start=.12,width=245){
  const q=phase(p,start,start+.16);if(!q)return;
  put('note',x,y,width,{sy:.22+.43*q,sx:.95+.05*q,shadow:5,alpha:q});
- ctx.save();ctx.globalAlpha=q;
+ ctx.save();ctx.globalAlpha=clamp((q-.88)/.12);
  type(title,x,y-23,28,gray,width-25,800);type(value,x,y+25,39,ink,width-20,900);
  ctx.restore();
 }
 function coinGrid(p,x,y,count,start,step=.051){
  for(let i=0;i<count;i++){
   let row=Math.floor(i/4),col=i%4;let q=phase(p,start+i*step,start+i*step+.14);
-  if(q>0)put('coin',x+(col-1.5)*52,y+row*39-90*(1-q),49,{alpha:q,rotate:13*(1-q)});
+  if(q>0)put('coin',x+(col-1.5)*52,y+row*56+12*(1-q),45,{alpha:q,rotate:13*(1-q)});
  }
 }
 function coinsFly(p,items,x,y,start,end){
  for(let i=0;i<items.length;i++){
-  const q=phase(p,start+i*.035,end+i*.035);
+  const q=phase(p,start,end);
   const [sx,sy]=items[i];
-  put('coin',lerp(sx,x+i*48-48,q),lerp(sy,y,q)-55*Math.sin(q*Math.PI),48,{alpha:1,rotate:28*q});
+  const down=phase(q,0,.44), across=phase(q,.48,1);
+  put('coin',lerp(sx,x+i*56-56,across),lerp(sy,y,down),45,{alpha:1,rotate:10*q});
  }
 }
 function receiptGrid(p,x,y,n,cols,start){
  for(let i=0;i<n;i++){
   let q=phase(p,start+i*.018,start+i*.018+.10);if(q<=0)continue;
-  put('bill',x+(i%cols)*43,y+Math.floor(i/cols)*60-65*(1-q),42,{alpha:q,rotate:(i%2?5:-5)*(1-q),shadow:2});
+  put('bill',x+(i%cols)*43,y+Math.floor(i/cols)*60-9*(1-q),38,{alpha:q,rotate:(i%2?5:-5)*(1-q),shadow:2});
  }
 }
 function cupRow(p,x,y,n,asset,start,spacing=34,size=30,offset=.025){
  for(let i=0;i<n;i++){
-  const q=phase(p,start+i*offset,start+i*offset+.12);if(q>0)put(asset,x+i*spacing,y-52*(1-q),size,{alpha:q,rotate:13*(1-q),shadow:2});
+  const q=phase(p,start+i*offset,start+i*offset+.12);if(q>0)put(asset,x+i*spacing,y+8*(1-q),size,{alpha:q,rotate:13*(1-q),shadow:2});
  }
 }
 function noteText(p,x,y,text,sub,zh,start=.55){
  appear(p,start,start+.17,q=>{
-  const w=486;put('note',x,y,w,{sx:q,sy:.46,alpha:q,shadow:3});
+  const w=470;put('note',x,y,w,{sx:.93+.07*q,sy:.46,alpha:q,shadow:3});
   type(text,x,y-15,zh?36:34,ink,w-60,900);
   type(sub,x,y+31,zh?25:24,gray,w-55,750);
  });
@@ -354,8 +355,8 @@ function frame(t,zh=false){
  if(id===0){
   stageTop(zh,l('ONE NEIGHBOURHOOD','同一个商圈'),l('Pay RM4,500 more?','多付 RM4,500 值得吗？'),l('Two shops. Same SS15.','两间地面店铺'));
   const s=q(.02,.43), a=q(.03,.25);
-  put('shop-a',lerp(324,207,s),468,lerp(195,253,s),{rotate:lerp(-6,0,s),shadow:7});
-  put('shop-b',lerp(395,513,s),468,lerp(195,253,s),{rotate:lerp(6,0,s),shadow:7});
+  put('shop-a',lerp(190,207,s),lerp(490,466,s),lerp(180,242,s),{rotate:lerp(-6,0,s),shadow:7});
+  put('shop-b',lerp(530,513,s),lerp(490,466,s),lerp(180,242,s),{rotate:lerp(6,0,s),shadow:7});
   tag(207,692,zh,'SS15/4','RM12,000',p,.28,235);
   tag(513,692,zh,'SS15/5A','RM7,500',p,.43,235);
   noteText(p,400,827,l('Same business, bigger risk?','同样做生意，租金却不同'),l('Two real asking-rent samples','两个实际挂牌样本'),zh,.64);
@@ -363,40 +364,40 @@ function frame(t,zh=false){
  }else if(id===1){
   stageTop(zh,l('MONTHLY ASKING RENT','挂牌月租'),l('Two shops. Two rent bills.','两间店，两份租金账单'),null);
   const lift=q(0,.20);
-  put('shop-a',207,lerp(468,371,lift),lerp(253,208,lift),{shadow:5});
-  put('shop-b',513,lerp(468,371,lift),lerp(253,208,lift),{shadow:5});
-  tag(207,535,zh,'SS15/4','RM12,000',p,.03,248);
-  tag(513,535,zh,'SS15/5A','RM7,500',p,.10,248);
+  put('shop-a',207,lerp(398,351,lift),lerp(170,158,lift),{shadow:5});
+  put('shop-b',513,lerp(398,351,lift),lerp(170,158,lift),{shadow:5});
+  tag(207,535,zh,'SS15/4','RM12,000',p,.19,240);
+  tag(513,535,zh,'SS15/5A','RM7,500',p,.22,240);
   type(l('Each paper coin = RM1,500','每枚纸币代表RM1,500'),360,625,27,gray,630,750);
   const moving=p>.66;
   coinGrid(p,207,686,moving?5:8,.17,.042);coinGrid(p,513,686,5,.22,.064);
   // Three excess coins transfer from the higher stack into the rent-gap receipt.
   if(moving) {
    ctx.save();
-   coinsFly(p,[[181,725],[233,725],[285,725]],385,813,.66,.86);ctx.restore();
+   coinsFly(p,[[181,742],[233,742],[285,742]],385,813,.66,.86);ctx.restore();
    type(l('3 extra coins = RM4,500','3枚差额 = RM4,500'),400,870,35,rust,545,900);
   }
   host(id,p,'host-point');
  }else if(id===2){
   stageTop(zh,l('NORMALISE BY AREA','换算每平方尺'),l('The area gap is small','面积相近'),l('The rent rate is not','租金单价却差很多'));
   const f=q(0,.18);
-  put('shop-a',204,lerp(370,391,f),lerp(210,120,f),{shadow:3});
-  put('shop-b',512,lerp(370,391,f),lerp(210,120,f),{shadow:3});
-  slide('floorplan',p,.05,.23,204,506,220,-25,80,-12);
-  slide('floorplan',p,.12,.32,512,506,207,25,80,12);
-  appear(p,.21,.36,()=>{
-   type(l('1,754 sqft','1,754平方尺'),204,587,29,gray,260);type(l('1,650 sqft','1,650平方尺'),512,587,29,gray,260);
+  put('shop-a',204,lerp(375,349,f),lerp(115,86,f),{shadow:3});
+  put('shop-b',512,lerp(375,349,f),lerp(115,86,f),{shadow:3});
+  slide('floorplan',p,.05,.23,204,498,164,-18,0,-5);
+  slide('floorplan',p,.12,.32,512,498,159,18,0,5);
+  appear(p,.33,.43,()=>{
+   type(l('1,754 sqft','1,754平方尺'),204,606,29,gray,260);type(l('1,650 sqft','1,650平方尺'),512,606,29,gray,260);
   });
   const g=q(.33,.61);
-  left('SS15/4',85,632,28,ink,200);right('RM6.84',635,632,34,ink,180,900);paperBar('bar-gold',85,656,550,38,g);
+  left('SS15/4',85,650,28,ink,200);right('RM6.84',635,650,34,ink,180,900);paperBar('bar-gold',85,675,550,31,g);
   const h=q(.45,.72);
-  left('SS15/5A',85,714,28,gray,200);right('RM4.55',635,714,34,gray,180,900);paperBar('bar-gray',85,738,550,38,(7500/1650)/(12000/1754)*h);
-  noteText(p,406,834,l('≈50% more per sqft','每平方尺约贵50%'),l('RM / sqft per month','单位：每平方尺月租'),zh,.67);
+  left('SS15/5A',85,735,28,gray,200);right('RM4.55',635,735,34,gray,180,900);paperBar('bar-gray',85,760,550,31,(7500/1650)/(12000/1754)*h);
+  noteText(p,406,874,l('≈50% more per sqft','每平方尺约贵50%'),l('RM / sqft per month','单位：每平方尺月租'),zh,.67);
   host(id,p,'host-think');
  }else if(id===3){
   stageTop(zh,l('PUBLISHED COUNCIL RECORDS','市政公布的检查记录'),l('Count records, not people','数的是记录，不是客人'),null);
-  put('shop-a',207,349,121,{shadow:2});put('shop-b',513,349,121,{shadow:2});
-  type('SS15/4',207,433,32,ink,240);type('SS15/5A',513,433,32,gray,240);
+  put('shop-a',207,335,103,{shadow:2});put('shop-b',513,335,103,{shadow:2});
+  type('SS15/4',207,426,32,ink,240);type('SS15/5A',513,426,32,gray,240);
   appear(p,.03,.15,()=>{paperBar('bar-green',84,478,246,243,1);paperBar('bar-gray',419,478,180,85,1);});
   receiptGrid(p,116,517,19,5,.08);receiptGrid(p,457,517,3,3,.20);
   appear(p,.46,.61,()=>{
@@ -405,27 +406,27 @@ function frame(t,zh=false){
    type(l('Chagee · Luckin','Chagee · Luckin'),207,802,26,gray,260);
    type(l('Flat · The Daily Bakery','Flat · The Daily Bakery'),513,802,23,gray,270);
   });
-  noteText(p,405,894,l('Entries ≠ shops or footfall','检查条数 ≠ 店数或客流'),l('Grade A records only','仅 Grade A 检查样本'),zh,.64);
+  noteText(p,405,918,l('Entries ≠ shops or footfall','检查条数 ≠ 店数或客流'),l('Grade A records only','仅 Grade A 检查样本'),zh,.64);
   host(id,p,'host-card');
  }else if(id===4){
   stageTop(zh,l('SS15 DISTRICT STUDY','SS15 整体商圈研究'),l('Two different denominators','两个不同的统计口径'),null);
   // A storefront symbol is a visual anchor, not an invented count.
-  slide('shop-a',p,.01,.19,360,401,202,0,95,-8);
-  appear(p,.15,.26,()=>{type('513',360,562,77,ink,570,900);type(l('shop units','个店屋单位'),360,621,34,gray,550);});
+  slide('shop-a',p,.01,.19,360,391,170,0,28,-5);
+  appear(p,.24,.34,()=>{type('513',360,562,77,ink,570,900);type(l('shop units','个店屋单位'),360,621,34,gray,550);});
   const b=q(.38,.64);
   type(l('Share of licensed businesses','持牌商家中的餐饮占比'),360,688,29,gray,630,750);
   paperBar('bar-gray',85,726,550,49,1);
   paperBar('bar-green',85,726,550,49,(1/3)*b);
-  appear(p,.56,.72,()=>{type('1/3',85+550/3,807,29,gray,180);put('arrow',85+550/3+45,751,68,{rotate:0,alpha:1});});
-  noteText(p,405,880,l('F&B is over one third','餐饮超过三分之一'),l('Not one third of the 513 units','不是513个店屋单位的三分之一'),zh,.65);
+  appear(p,.56,.72,()=>{type('1/3',85+550/3,807,29,gray,180);put('arrow',85+550/3+62,807,46,{rotate:0,alpha:1});});
+  noteText(p,405,925,l('F&B is over one third','餐饮超过三分之一'),l('Not one third of the 513 units','不是513个店屋单位的三分之一'),zh,.65);
   host(id,p,'host-point');
  }else if(id===5){
   stageTop(zh,l('BREAK DOWN THE PREMIUM','拆解每月租金差'),l('Where does RM4,500 go?','RM4,500 要怎么赚回来？'),null);
   const f=q(.0,.20);
-  for(let i=0;i<3;i++){let a=q(.02+i*.07,.22+i*.07), m=q(.27+i*.025,.45+i*.025);if(a>0)put('coin',lerp(281+i*79,360,m),lerp(340,550,m)+60*(1-a)-25*Math.sin(m*Math.PI),lerp(73,16,m),{alpha:a*(1-m*.7),rotate:55*m-18*(1-a),shadow:2});}
-  type('RM4,500',360,408,62,rust,620,900);
+  for(let i=0;i<3;i++){let a=q(.02+i*.07,.22+i*.07), m=q(.27+i*.025,.45+i*.025);if(a>0)put('coin',lerp(281+i*79,360,m),lerp(415,550,m)+16*(1-a),lerp(73,16,m),{alpha:a*(1-m*.7),rotate:55*m-18*(1-a),shadow:2});}
+  type('RM4,500',360,329,62,rust,620,900);
   // The coins travel into a calendar; the result is the daily rent difference.
-  slide('calendar',p,.16,.36,360,550,205,0,100,6);
+  slide('calendar',p,.16,.36,360,550,168,0,12,4);
   appear(p,.27,.45,()=>{
    type(l('÷ 30 trading days','÷ 营业30天'),360,657,30,gray,630);
   });
@@ -433,11 +434,11 @@ function frame(t,zh=false){
   appear(p,.48,.61,()=>type(l('÷ RM3 contribution / order','÷ 每单贡献RM3'),360,764,29,gray,630));
   for(let i=0;i<5;i++){
    const f=q(.52+i*.058,.70+i*.058);
-   if(f>0)put('cup-gold',224+i*75,849-64*(1-f),56,{alpha:f,rotate:14*(1-f),shadow:2});
+   if(f>0)put('cup-gold',224+i*75,849+10*(1-f),48,{alpha:f,rotate:14*(1-f),shadow:2});
   }
   appear(p,.63,.80,()=>{
-   type(l('50 extra orders/day','每天多卖50单'),410,938,40,rust,567,900);
-   type(l('Each paper cup = 10 orders','每杯图标代表10单'),410,982,25,gray,550);
+   type(l('50 extra orders/day','每天多卖50单'),410,934,40,rust,567,900);
+   type(l('Each paper cup = 10 orders','每杯图标代表10单'),410,978,25,gray,550);
   });
   host(id,p,'host-card');
  }else if(id===6){
@@ -456,10 +457,10 @@ function frame(t,zh=false){
   left(l('On-street parking','路边停车位'),85,365,34,ink,480,800);right('100%',633,365,38,rust,140,900);
   paperBar('bar-gray',85,413,550,56,1);paperBar('bar-gold',85,413,550,56,q1);
   // The generated car drives along the filling parking-use meter.
-  put('car',lerp(116,595,q1),488,113,{rotate:0,shadow:3});
+  put('car',lerp(116,595,q1),510,95,{rotate:0,shadow:3});
   left(l('Off-street parking','非路边停车位'),85,594,34,gray,480,800);right('≈63%',633,594,38,gray,145,900);
   paperBar('bar-gray',85,641,550,56,1);paperBar('bar-green',85,641,550,56,.63*q2);
-  put('car',lerp(116,401,q2),714,113,{rotate:0,shadow:3});
+  put('car',lerp(116,401,q2),738,95,{rotate:0,shadow:3});
   noteText(p,407,858,l('District study, not live capacity','整体商圈研究，非实时车位'),l('Check both frontages at the same time','现场比较两条街的进出情况'),zh,.60);
   host(id,p,'host-think');
  }else{
@@ -469,12 +470,12 @@ function frame(t,zh=false){
    let f=q(.015+i*.07,.26+i*.07);if(f>0)put('cup-gold',197+i*82,432-110*(1-f),69,{alpha:f,rotate:12*(1-f),shadow:3});
   }
   appear(p,.30,.46,()=>{type(l('50 extra orders per day','每天多卖50单'),360,568,51,ink,620,900);type(l('At RM3 contribution per order','每单贡献RM3的假设下'),360,620,29,gray,630);});
-  slide('checklist',p,.40,.63,503,767,154,110,60,16);
-  appear(p,.43,.64,()=>{left(l('≥ 50: rent gap covered','≥50：覆盖租金差'),91,730,34,ink,430,900);left(l('< 50: not covered','<50：未覆盖租金差'),91,797,34,rust,430,900);});
+  slide('checklist',p,.40,.63,550,759,118,36,0,5);
+  appear(p,.43,.64,()=>{left(l('≥ 50: rent gap covered','≥50：覆盖租金差'),91,730,34,ink,375,900);left(l('< 50: not covered','<50：未覆盖租金差'),91,797,34,rust,375,900);});
   noteText(p,408,900,l('Verify real customer entries','实际测量进店、成交和成本'),l('Before signing, not after','签约前验证，不靠猜测'),zh,.71);
   host(id,p,'host-card');
  }
- caption(cues[idx][1],zh,credits[id][+zh],1005);
+ caption(cues[idx][1],zh,credits[id][+zh],1030);
  return idx;
 }
 </script>
