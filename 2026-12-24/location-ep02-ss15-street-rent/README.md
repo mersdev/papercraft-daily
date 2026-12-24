@@ -44,3 +44,7 @@ Owner requested removal of the folded corner wherever this note appears. Replace
 
 ## Independent paper-card spacing — 25 December 2026
 Owner identified intro callout covering the bottoms of two separate rent cards. Moved callouts into isolated lanes, separated the opening shop/card/summary elements, adjusted floor-plan entrances, sensitivity/parking callouts, closing checklist and token trajectories. The geometry audit now checks all unrelated asset-to-asset bounding boxes in addition to text; each separate note card retains at least 24 logical pixels of clearance from other rendered objects and notes. All 2,789 frames across English and Mandarin passed the expanded checks; intentional tray/bar/merge compositions excluded. Narration and cues unchanged.
+
+
+## Numeric subtitle display — 25 December 2026
+Owner requested Arabic numerals and short Malaysian currency formats instead of spelled-out numbers in captions. Both language caption tracks now display RM4.5k, RM12k, RM7.5k, RM3, 50%, 100%, 19 vs 3, 1/3 and 50 orders as appropriate. Exact facts, scene IDs, cue start times, duration, and original narration audio remain unchanged; numeric and place-name tokens are kept intact during caption wrapping. Re-subset font and rechecked all 2,789 frame geometries with the independent card clearance rules.
