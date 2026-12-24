@@ -11,3 +11,5 @@ Sources:
 QC: English 51.04s, Mandarin 50.58s; MP4s 1080×1920 H.264/AAC at 25 fps; Mandarin sentence gaps 1.00–1.01s. Bilingual standalone HTML verified via HTTP for audio playback, language switch and font loading. No newly generated background music; narration-only media. Local MP4s are not uploaded to GitHub.
 
 Visual revision: all nine story images were regenerated with actual alpha transparency, preserving the original narration and cue timing.
+
+Name-only revision: Mandarin subtitles retain the original geographical names SS15, SS18 and Taipan, with guided pronunciation using the same HsiaoChen voice. Mandarin duration 56.832s, all sentence gaps 1.00–1.01s. English narration/timelines and all visual art unchanged; key spoken figures checked again.
