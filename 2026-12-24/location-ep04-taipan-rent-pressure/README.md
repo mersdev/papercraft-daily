@@ -13,3 +13,5 @@ Sources:
 Art: original ImageGen papercraft scenes; stylized, not real street map. Voice: MOSS-TTS-Nano official ONNX CPU, HsiaoChen voice clone, 2027 fixed seed. Audience inspiration from public discussion: https://www.reddit.com/r/StartupMalaysia/comments/1xxduz1/ and https://www.reddit.com/r/malaysians/comments/17u846r; no accessible Threads results. Comments are hook inspiration, not market facts. No new music generated.
 
 QC: English narration 52.680s, Mandarin 54.264s; Mandarin sentence gaps 1.00–1.01s. Nine distinct true-alpha transparent ImageGen cutout artworks. Standalone bilingual HTML playback and every shot verified; no external asset requests. Local MP4s are not uploaded to GitHub.
+
+Name-only revision: Mandarin opening uses the original place name Taipan (Tai Pan pronunciation) instead of the former translated name; the rent of RM11,500 was rechecked in the transcript. Mandarin narration 54.576 seconds, sentence gaps 1.00–1.01s. English narration and visuals unchanged.
