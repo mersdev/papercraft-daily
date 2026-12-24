@@ -32,6 +32,16 @@ For each selected topic, go straight to both AI-narrated reels in the same task.
 2. Use the viewer’s worry as the opening question and show a paper action within three seconds. Give an early clue, explain the cause, compare two outcomes and answer the question. Close with one specific action. Write conversational Mandarin in its own rhythm. Keep facts consistent across languages.
 3. Verify claims. Give figures their date, place, units and denominator. Distinguish reported events, estimates and examples. Credit factual claims below the relevant caption and link the original sources in the player and README.
 
+## Data-led Reels (24 December 2026)
+
+For shop-location, financial comparisons and other data-driven topics, treat the Reel as a concise business analysis rather than an illustration slideshow. Learn the presentation principles from [Lillian Chiu's analysis structure](https://www.instagram.com/p/DRLghLHCf1q/), [chart lesson](https://www.instagram.com/p/DWXgNDNgH_T/) and [presentation structure](https://www.instagram.com/p/DVgO_4alm_3/), without copying her wording, footage or exact designs.
+
+- Start with the viewer's concrete decision, then reveal the relevant data, the finding, why it matters, and the action. A chart should advance the explanation rather than decorate a caption.
+- Title each chart by the measured quantity and comparison category; label units, dates and denominators. Use subdued gray for context and green or marigold to highlight the focal value. Put the key difference or conclusion directly on a generated paper annotation; use live text for accurate values.
+- Build proportional charts from ImageGen-generated paper strips or repeated cutouts. Calculate bar length and counts from verified data, animate the reveal, and preserve transparent alpha outside foreground cutouts. Never have ImageGen invent numbers, maps, charts or proportions. Use a lower-bound/inequality graphic when a source gives only a threshold.
+- Explain the business implication using one concrete, defensible calculation. Clearly distinguish listings from signed leases, inspection records from store census, traffic from sales, assumptions from measured margins, and area-level statistics from street-level observations. Present a practical next check instead of guaranteeing demand or profit.
+- Keep official place names unaltered in both captions and narration, including **SS15**, **SS18**, and **Taipan**. Use natural pronunciation of the original name, not translations such as numbered districts.
+
 ## Generate all papercraft artwork with ImageGen
 
 - **Use ImageGen for every visual element in a story.** Generate each character, prop, icon, shape-based illustration, chart piece and scene-specific background as papercraft artwork. This applies to foreground and background elements, including small or repeated details. Every asset must look like physical paper: cut edges, folded or stacked layers, and consistent paper texture and lighting.
