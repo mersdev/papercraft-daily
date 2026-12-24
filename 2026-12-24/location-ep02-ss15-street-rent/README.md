@@ -24,27 +24,5 @@ The owner requested learning from Lillian Chiu's business analysis posts, especi
 - Source-record CSV includes public business addresses and original monthly MBSJ URLs. Data claims are not inferred from IG comments.
 - All chart pieces (textured paper strips, paper note, cup icons, etc.) are real ImageGen transparent cutouts. Code scales strips in proportion to underlying numbers and animates staged comparisons. No hand-drawn artwork, no fabricated geography. Live text provides accurate labels, values and annotations.
 
-QC of revised player: English narration 54.744s, Mandarin 56.784s; SS15 original name verified by local ASR in Mandarin. Sentence pauses 1.00–1.01s. Each of the nine stages uses exact data labels, generated transparent paper assets and live data-proportional animation. Standalone HTML playback and language switching checked; no external asset requests.
-
-
-## Motion-led visual revision – 25 December 2026
-Owner's reference: [Money Talk Lah public creator page](https://www.facebook.com/share/1Fs1e3vMTC/) and its [shirt-profit video](https://www.facebook.com/reel/2362395004603869/). Observed object transformation, measured zipper teeth, recurring expressive character and on-object annotations; only the publicly accessible visual portion was inspected before the login prompt. This revision uses original assets and different visual metaphors, not copied footage, script, characters or music.
-- Two original papercraft shopfronts separate, rent tags unfold, 8 versus 5 paper coins (RM1,500 each) drop, and the three excess coins physically move into the rent-gap result. Floor plans transform the comparison into rent/sqft. 19 vs 3 actual inspection-entry cards stack on paper trays, explicitly not stores/footfall.
-- The RM4,500 premium moves through a calendar to RM150/day and five cup tokens (10 orders each). Sensitivity builds 15/10/6 cups (5 orders each), totaling 75/50/30 extra daily orders. Animated parking meters retain 100%/approximately 63% district-study values. The final paper check shows the conditional 50-extra-order threshold, not a forecast. Original presenter has three independent paper poses; no competitor's mascot copied.
-- 18 original ImageGen cutouts with genuine transparency; animation is deterministic data-driven movement rather than replacement of full posters. All old audio and cue data are byte-identical (English 54.744s, Mandarin 56.784s; original verified MOSS HsiaoChen and natural pauses). Rendered MP4s verified 1080x1920, 25fps, H264/AAC, 54.72s and 56.74s; standalone player, language switch, individual scene midpoints and multiple in-scene animation times verified. No new music. HTML-only publication.
-
-
-## Collision-free layout repair — 25 December 2026
-Separated shopfronts, floor plans, area labels, rate bars, notes, guide and captions into clear visual lanes; tags reveal text after unfolding, coin paths avoid conflicting labels, and the one-third threshold remains visible. Measured transformed image and text bounds for all 2,789 frames across both languages at 25 fps; zero unintended text-to-text or text-to-art intersections after repair. Inspected multiple actual motion frames per scene. Both prior narration files and cue timelines are byte-identical. No change to factual data or voice.
-
-
-## Flat text-card repair — 25 December 2026
-Owner requested removal of the folded corner wherever this note appears. Replaced the shared decorative folded-note asset with an original ImageGen flat rectangular ivory paper card, with true transparent alpha and no folds, dog ears or raised tabs. All rent tags and explanatory notes using that asset now render the same flat card, in both languages. Verified all 2,789 frame geometries again; no unintended collisions. Preserved narration, cues and all other assets.
-
-
-## Independent paper-card spacing — 25 December 2026
-Owner identified intro callout covering the bottoms of two separate rent cards. Moved callouts into isolated lanes, separated the opening shop/card/summary elements, adjusted floor-plan entrances, sensitivity/parking callouts, closing checklist and token trajectories. The geometry audit now checks all unrelated asset-to-asset bounding boxes in addition to text; each separate note card retains at least 24 logical pixels of clearance from other rendered objects and notes. All 2,789 frames across English and Mandarin passed the expanded checks; intentional tray/bar/merge compositions excluded. Narration and cues unchanged.
-
-
-## Numeric subtitle display — 25 December 2026
-Owner requested Arabic numerals and short Malaysian currency formats instead of spelled-out numbers in captions. Both language caption tracks now display RM4.5k, RM12k, RM7.5k, RM3, 50%, 100%, 19 vs 3, 1/3 and 50 orders as appropriate. Exact facts, scene IDs, cue start times, duration, and original narration audio remain unchanged; numeric and place-name tokens are kept intact during caption wrapping. Re-subset font and rechecked all 2,789 frame geometries with the independent card clearance rules.
+## 25 Dec B2 revision
+Owner-approved original B2 Mandarin narration regenerated via Qwen3-TTS-12Hz-1.7B-Base Q8_0 CPU with exact private B2 reference, SHA-256 0a3849ed1c9a0b9c179da902e0ff7b488dc170fa94c9831fb6737ea23d834508. Nine full scene passages aligned to local actual speech timings; numeric captions, natural code-switching and 30 trading days/RM3 assumption retained. Chinese runtime ~52.6s, English voice, cue timing and MP4 unchanged. More urgent rent-gap opening and concrete 50-order closing; previously approved flat paper cards and moving charts retained. Both languages checked across 2,685 frames plus 90 sampled frames; zero layout intersections. No music or protected external audio added.
