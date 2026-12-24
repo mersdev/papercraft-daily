@@ -14,3 +14,5 @@ Sources:
 Art: original ImageGen papercraft scenes; stylized, not real street map. Voice: MOSS-TTS-Nano official ONNX CPU, HsiaoChen voice clone, 2027 fixed seed. Audience inspiration from public discussion: https://www.reddit.com/r/StartupMalaysia/comments/1xxduz1/ and https://www.reddit.com/r/malaysians/comments/17u846r; no accessible Threads results. Comments are hook inspiration, not market facts. No new music generated.
 
 QC: English narration 48.264s, Mandarin 47.520s; all eight Mandarin sentence gaps 1.00s. Nine distinct ImageGen WebP cutouts have real alpha transparency. Standalone HTML player tested: audio, language switching, embedded assets. MP4s are local exports, not uploaded to GitHub.
+
+Name-only revision: Mandarin opening now says SS18 instead of translating it as a numbered district; ASR confirmed SS18. Mandarin narration 49.176 seconds, eight sentence gaps 1.00 seconds. English narration and visuals unchanged.
