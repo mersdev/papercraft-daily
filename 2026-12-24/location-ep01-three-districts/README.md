@@ -10,6 +10,5 @@ Sources:
 
 QC: English 51.04s, Mandarin 50.58s; MP4s 1080×1920 H.264/AAC at 25 fps; Mandarin sentence gaps 1.00–1.01s. Bilingual standalone HTML verified via HTTP for audio playback, language switch and font loading. No newly generated background music; narration-only media. Local MP4s are not uploaded to GitHub.
 
-Visual revision: all nine story images were regenerated with actual alpha transparency, preserving the original narration and cue timing.
-
-Name-only revision: Mandarin subtitles retain the original geographical names SS15, SS18 and Taipan, with guided pronunciation using the same HsiaoChen voice. Mandarin duration 56.832s, all sentence gaps 1.00–1.01s. English narration/timelines and all visual art unchanged; key spoken figures checked again.
+## 25 Dec B2 revision
+Mandarin recreated using the owner-approved original B2 voice, Qwen3-TTS-12Hz-1.7B-Base Q8_0 CPU, the exact private 9.84s B2 reference (SHA-256 0a3849ed1c9a0b9c179da902e0ff7b488dc170fa94c9831fb6737ea23d834508). Actual nine scene passages and local ASR checked; observed figures and names preserved, Mandarin player ~46.4s. Original English narration and cue timings unchanged; English visual margin corrected. Reused approved transparent ImageGen art, added independent animated rent bars, shop cutouts, contribution coin tokens and daily-sales comparison. No newly generated music. All 2,438 bilingual frames passed geometric collision audit and five per beat per language inspected. Asking-rent samples and cost scenario, not actual sales or signed leases; SS18 availability is unconfirmed.
