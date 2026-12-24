@@ -9,3 +9,5 @@ Sources:
 - Voice: MOSS-TTS-Nano official ONNX CPU voice clone HsiaoChen reference; fixed seed 2027, natural Mandarin sentence gaps checked. Art: ImageGen nine unique physical paper scenes, crop-only assembly.
 
 QC: English 51.04s, Mandarin 50.58s; MP4s 1080×1920 H.264/AAC at 25 fps; Mandarin sentence gaps 1.00–1.01s. Bilingual standalone HTML verified via HTTP for audio playback, language switch and font loading. No newly generated background music; narration-only media. Local MP4s are not uploaded to GitHub.
+
+Visual revision: all nine story images were regenerated with actual alpha transparency, preserving the original narration and cue timing.
