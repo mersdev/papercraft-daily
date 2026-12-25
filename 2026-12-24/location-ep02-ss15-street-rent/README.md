@@ -29,3 +29,6 @@ Owner-approved original B2 Mandarin narration regenerated via Qwen3-TTS-12Hz-1.7
 
 ## 25 Dec story-first correction
 Three continuous Qwen B2 Mandarin paragraphs (51.77s) follow the shop-seeker who has to choose between two premises, questions whether high rent implies footfall, then calculates the 50 extra daily orders and checks access. Actual ASR checked all figures and speech-aligned cues. Both per-square-foot comparison rows use fixed category and amount columns, matching bar centers and one proportional scale. Existing English voice/timing and MP4 are preserved. 2,665 bilingual frame geometries checked with zero collisions, plus 90 sampled frames. No new music, and original sources/assumptions unchanged.
+
+## 25 Dec female protagonist acting revision
+Same original female ImageGen protagonist as EP01, with 12 transparent pose assets; she physically appears between the two shops, reacts to the rent difference, points to figures, calculates, checks records, and makes a decision. Scene-specific gesture changes follow the dialogue and the data reveals. Existing B2 Mandarin and English audio and cues preserved byte-for-byte; no music changes. Both language variants checked across 2,665 frame geometries and 90 sampled frames; no collisions. No Instagram publication.
