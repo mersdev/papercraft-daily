@@ -63,6 +63,9 @@ opencli browser snapshot dialog --session papercraft-ig
 
 For multipart actions use OpenCLI snapshot → observed atomic actions → verify changes. See upstream [upload syntax and browser-agent runtime](https://github.com/jackwener/opencli/blob/main/docs/design/browser-agent-runtime.md). OpenCLI JSON output `ok:true` for clicking Share only confirms interaction, not that Instagram published. Check the business outcome separately.
 
+
+- **Owner update (25 Dec 2026): Explicitly select or upload an illustrated cover with the original papercraft character and topic artwork plus readable headline. Never accept an empty/text-only first frame or the default cover. Inspect the published profile grid thumbnail (not just the video playing); ensure the title and artwork remain within the crop. If the web editor cannot change a published cover, preserve the post unless the owner explicitly authorizes deleting and reposting that particular Reel.**
+
 ## 4. Sequential scheduling and reporting
 
 For the growth experiment, recommend two owner-approved topics a day from different audience-interest categories rather than ten consecutive posts. This is an experiment, not an Instagram rate-limit rule. Respect explicit batch instructions and never publish unapproved content. Track comparable 24-hour and 72-hour performance (non-follower reach, average watch time, shares/sends, saves and follows); do not manufacture metrics or infer a winner from an inadequate sample.

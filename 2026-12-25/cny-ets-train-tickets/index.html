@@ -224,7 +224,8 @@ function frame(t,zh=false){
  const id=cues[idx][2],s=scenes[id],start=cues.find(c=>c[2]===id)[0],end=cues.find(c=>c[2]===id+1)?.[0]??lengths[+zh],p=clamp((t-start)/Math.max(.01,end-start));
  ctx.fillStyle=cream;ctx.fillRect(0,0,720,1280);headline(...(zh?s.zh:s.en),zh);
  const txt=(cn,en,x,y,size=30,a=.15,max=310,col=ink)=>reveal(zh?cn:en,x,y,size,p,a,col,max);
- const prop=(n,x,y,w=230,h=210,a=.07,b=.25,dx=0,dy=0)=>put(n,x,y,w,h,p,a,b,dx,dy);
+ // The opening frame must already show the complete papercraft illustration.
+ const prop=(n,x,y,w=230,h=210,a=.07,b=.25,dx=0,dy=0)=>put(n,x,y,w,h,p,id===0?-1:a,id===0?0:b,dx,dy);
  if(id===0){
   prop('traveler-worry',170,591,229,449,0,.09,-20);
   prop('train',516,465,317,243,.10,.29,30);

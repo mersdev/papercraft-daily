@@ -26,6 +26,9 @@ For each selected topic, go straight to both AI-narrated reels in the same task.
 - Write from the viewer's point of view: what might I lose, miss, pay for, or get wrong? Instead of “Malaysia’s market outlook,” ask “Buy Malaysian stocks now, or wait and risk missing the rebound?” Match the stakes to the evidence; do not invent urgency, promise an outcome, or use fear for its own sake.
 - Give a useful first clue early, then answer the same worry in plain language. Close with one concrete thing the viewer can check, compare or do. Write each language naturally rather than translating the hook word for word.
 
+
+- **Owner update (25 Dec 2026): At time 0, before any animation advances, both GitHub Pages language previews and MP4s must already show the main original ImageGen papercraft character and topic artwork with the headline. Never open with just headline and empty cream stage.** Animate subsequent actions and data without hiding the opening illustration. Inspect frame 0 and the actual profile-grid crop; choose an illustrated cover from the complete opening composition so the main artwork and headline stay readable within the central grid safe area.
+
 ## Build the story
 
 1. Use the Malaysia editorial date and create `YYYY-MM-DD/<topic-slug>/`. Start from the [BN player](../../../2026-12-21/bn-withdrawal/index.html), `player.js`, `reel.js`, `reel-cues.js` and `assets/instagram.svg`. Keep shared brand paths. Put artwork, audio, exports and a README with dated sources in the topic folder.
