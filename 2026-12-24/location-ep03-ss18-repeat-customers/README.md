@@ -15,3 +15,6 @@ Art: original ImageGen papercraft scenes; stylized, not real street map. Voice: 
 
 ## 25 Dec B2 story-first redesign
 The owner-approved original B2 Mandarin voice (Qwen3-TTS-12Hz-1.7B-Base Q8_0, exact private reference SHA-256 0a3849ed1c9a0b9c179da902e0ff7b488dc170fa94c9831fb6737ea23d834508) tells a fictional shop-seeker's walk through SS18 in three connected paragraphs, ~50.56s. Actual ASR and timings checked; store examples are existing business observations, not a census, measured repeat demand or guaranteed success. Animated individual transparent ImageGen props, labels and flat paper notes tie the walk to the next decision. All 2,472 bilingual frame geometries and 90 sampled frames checked, zero unintended intersections. Existing English narration/timing retained with visual margins corrected. No music added.
+
+## 25 Dec female protagonist acting revision
+Same original female shop-seeker, regenerated transparent composite scenes and pose cutouts: walking the street, looking at businesses, making notes, considering three options, inspecting the upstairs contract, checking access, counting customer entries and deciding. No duplicate main figure within a shot. Chinese B2 and English existing audio, cue times and data unchanged. Both languages 2,472 frame geometries plus 90 sampled frames inspected with no collisions. No Instagram publication.
