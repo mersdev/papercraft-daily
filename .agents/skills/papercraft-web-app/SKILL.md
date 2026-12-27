@@ -179,3 +179,7 @@ Finish with a two-row table linking each language’s **index.html** and **MP4**
 ## Instagram publishing (separate, authorized batch)
 
 For an explicit request to upload approved Mandarin Reels or update the Instagram profile logo, read [papercraft-instagram-publish](../papercraft-instagram-publish/SKILL.md). Use OpenCLI with the authorized logged-in Chrome profile; upload one verified Reel at a time, default five minutes between confirmed posts, with Chinese caption and relevant hashtags. Do not publish anything automatically merely because a web app was created. Keep Instagram MP4s private/local when GitHub publication is HTML-only.
+
+## Business location reports: map-first, Unslop design
+
+For every Klang Valley business-location episode, produce a linked, standalone `report.html` next to `index.html`. Follow [papercraft-location-report](../papercraft-location-report/SKILL.md), using the explicitly requested [Unslop skill by Damir Sokolovsky](https://github.com/heydamir/unslop/tree/86c7e48a902b3ebab404a79489efdf16ae068773/skills/unslop) (CC BY 4.0) as the design-review procedure. Map-first is mandatory; preserve the Reel's own papercraft style separately. Use verified street geometry and actual addresses/rent listings, show revised reports on GitHub Pages, and test on mobile before delivering.
