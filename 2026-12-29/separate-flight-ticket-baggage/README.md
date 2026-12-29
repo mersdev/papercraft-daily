@@ -1,0 +1,7 @@
+# Separately ticketed flights and baggage — 29 December 2026
+Public Malaysian discussion asked whether separate bookings can through-check baggage. This original bilingual paper-art Reel explains a real airline-policy distinction, not a guaranteed connection. RM300 fare difference and 4 hour layover are scenario assumptions. 240–60–75–60 = 45 min until hypothetical bag-drop cutoff; post-counter security/boarding separate. Malaysia Airlines provides through-check on certain eligible separate-ticket partner combinations; reconfirm actual carrier, airports and bag tag as well as the missed-connection protection terms. Booking arrangement and baggage interline are different.
+- [Actual Dec 25 discussion](https://www.reddit.com/r/KualaLumpur/comments/1ysn4u2/flying_from_langkawi_kl_london_internal_transfers/)
+- [MH check-in and through-check official guidance](https://www.malaysiaairlines.com/my/en/travel-info/check-in.html)
+- [MH festive travel advisory Dec 13, 2026 to Jan 3, 2027](https://www.malaysiaairlines.com/my/en/mh-media-centre/important-for-you/passengers-to-arrive-early-klia.html?id=%40lhkh1ikkbmctf8pjcor32w%3D%3D)
+- [IATA baggage interline guidance](https://www.iata.org/contentassets/e7a533819be440edbb1e49da96e0f2a8/guidance-document-on-baggage-standards-for-interline.pdf)
+No verified specific trending video match; Threads inaccessible. The report is a local-only time and cost calculator, not visa, flight or insurance advice. 
