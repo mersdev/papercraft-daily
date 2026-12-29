@@ -1,0 +1,9 @@
+# Used student laptop · 29 Dec 2026
+Public question: Malaysian university students debate whether they need a laptop and whether cheap second-hand laptops are suitable; an RM800 second-hand purchase and battery question appeared in the [discussion](https://www.reddit.com/r/malaysiauni/comments/1nrs0k1/do_i_really_need_a_laptop_for_uni/). This is audience inspiration, not market price data. Original video/Threads comments unavailable, no claim of trend or consensus.
+Sources:
+- [Microsoft battery report](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows)
+- [Windows 11 Malaysia requirements](https://www.microsoft.com/en-my/windows/windows-11-specifications)
+- [Dell battery report field guidance](https://www.dell.com/support/kbdoc/en-us/000130117/how-to-generate-a-battery-report-using-the-powercfg-command)
+The price comparison RM800 + RM200 + RM100 = RM1,100 is a calculation scenario, not a repair quote or market average. The capacity ratio estimates relative maximum capacity, not run time, fault state or safety. The tool reads the user's Windows HTML report locally; it does not upload it, and multiple/unknown battery values are not silently combined.
+
+Production: Original ImageGen transparent paper cutouts, existing approved brand female poses, exact private B2 Qwen Base Q8 reference with seed 202702; English HsiaoChen MOSS-Nano ONNX seed 2027. Mandarin narration 50.84 s, English 54.14 s; actual ASR word timings reviewed. Same 1080×1920 deterministic browser renderer for HTML and video. The free tool was tested in Chrome on mobile 390 px and desktop 1440 px, including local HTML report parsing, numeric calculation, inspection checklist, no horizontal overflow, and downloadable record. Generated narration, illustration, and editorial scenario are original and not evidence of an actual transaction.
