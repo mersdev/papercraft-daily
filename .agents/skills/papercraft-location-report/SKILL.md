@@ -5,6 +5,8 @@ description: Make the HTML business-location report accompanying a Papercraft by
 
 # Location report
 The viewer is an entrepreneur choosing what to open and on which street. Require a responsive, practical map interface, not a wall of repeated cards.
+## Select the episode angle before building
+Use the shared [evidence-led novelty gate](../papercraft-web-app/SKILL.md#topic-selection-gate-evidence-led-novelty-owner-update-29-december-2026) for every proposed location episode: a useful verified reveal about a business/site decision, contrast with an actual entrepreneur's assumption, genuine stakes before committing rent or capital, and dated street-specific sources or transparent arithmetic. Prefer strong angles, not forced urgency, invented demographics or unsupported traffic/earnings claims.
 ## Design review
 Install/use [unslop by Damir Sokolovsky](https://github.com/heydamir/unslop/tree/86c7e48a902b3ebab404a79489efdf16ae068773/skills/unslop), CC BY 4.0, pinned to the reviewed revision. If global installation is read-only, install the upstream skill in the working project and read it directly. Preserve attribution and read the CJK reference. Apply its spacing, colour, icons, copy, type, layout, details, visuals and motion passes. Use the paper-neutral/forest-green brand, accessible contrast, Chinese fonts, tabular numbers, 4px rhythm. No decoration that makes the report harder to read. The real map and the data are the main visual.
 ## Map and data

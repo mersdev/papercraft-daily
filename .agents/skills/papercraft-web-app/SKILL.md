@@ -20,6 +20,20 @@ For each selected topic, go straight to both AI-narrated reels in the same task.
 - Treat comments and Threads posts as hook inspiration, **not evidence** of a claim, event or consensus. Check factual premises against the original source and reliable independent or official sources. If a popular claim is unverified, frame it as a question and explain what is and is not known; don’t put the allegation in the title as a fact.
 - Keep a short internal note of the threads or comment sections checked and the concern that shaped the title. Don’t expose usernames or copy a viewer’s wording into the Reel when a paraphrase works.
 
+
+## Topic selection gate: evidence-led novelty (owner update, 29 December 2026)
+Before choosing or naming ANY daily Reel, business experiment, marketing/validation topic or location episode, apply the novelty framing described in [Paul AI Marketing's Reel](https://www.instagram.com/reel/DgoSLkORzUX/), attributed there to Kallaway. Ordinary subjects are welcome; the angle must be genuinely useful and unexpected. Research first, not after the hook is written.
+
+For each candidate complete this four-part worksheet:
+1. **Reveal:** What specific, little-known, verified fact, comparison, hidden cost, or workable method will the viewer discover? It must be useful to their actual decision; novelty is not simply rewording a common fact.
+2. **Contrast:** What does the intended Malaysian audience currently expect, and how does the evidence challenge that assumption? Capture actual public customer language when available; never invent a universal belief or straw man.
+3. **Timeliness/stakes:** Why does knowing this now matter? Use a real deadline, recurring moment (month-end, seasonal ordering, before signing a lease), time saved by a measured workflow, or the real cost of waiting. No made-up countdowns, artificial scarcity, unsupported anxiety or manufactured urgency. An evergreen problem can have immediate practical stakes without a deadline.
+4. **Proof:** What claim-specific primary source, dated public data, observed app complaint, reproducible calculation, or working tool demo substantiates the reveal? Record the URL, date, exact applicable conditions, and limitations. Verify rules for Malaysia rather than transplanting foreign examples. If evidence is missing, mark the candidate unverified and investigate or replace it; don't publish speculation as fact.
+
+Score each dimension 0–2 (0 absent, 1 weak, 2 concrete), rank candidates alongside relevance, originality, actionable utility and existing market-demand criteria, and prefer 7–8/8. Proof must be 2/2 before a factual topic is published; if novelty/contrast/stakes are weak, improve the angle or select a different topic, not exaggerate. Maintain a private research record of the four answers, source(s), score and selected hook. Use the existing no-duplicate, audience-safety and evidence gates.
+
+Then write a truthful viewer-first question (specific situation → expectation challenged → useful reveal), deliver the answer soon, and show the proof or working solution before the free resource CTA. Do not copy another creator's wording or assert that the technique guarantees virality. Example for internal ideation: “你收到付款截图，就代表学费真的到账了？” Contrast a receipt claim with verified bank settlement, show the month-end reconciliation task, and demonstrate the exact uncertain-payment review workflow; no claim that a screenshot alone proves payment. This is an example angle, not a new automatically approved topic.
+
 ## Open every Reel with the viewer’s worry
 
 - Start the first spoken line, first caption and opening visual with the same **anxious, specific question**. Put the question itself in the first three seconds, before the topic name, presenter introduction, or context. Start with a moment the viewer can picture, a decision they might face, or a downside they are trying to avoid.
