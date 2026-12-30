@@ -1,0 +1,380 @@
+{
+  "mycol_edition": "2024/2025",
+  "mycol_table": "10",
+  "wage_date": "2026-06",
+  "occupations": [
+    {
+      "code": "1121",
+      "en": "Managing directors & chief executives",
+      "zh": "董事总经理及首席执行官",
+      "regions": "NCESBR"
+    },
+    {
+      "code": "1211",
+      "en": "Finance managers",
+      "zh": "财务经理",
+      "regions": "CSBR"
+    },
+    {
+      "code": "1212",
+      "en": "Human resource managers",
+      "zh": "人力资源经理",
+      "regions": "CB"
+    },
+    {
+      "code": "1213",
+      "en": "Policy & planning managers",
+      "zh": "政策及规划经理",
+      "regions": "C"
+    },
+    {
+      "code": "1214",
+      "en": "Business services managers",
+      "zh": "商业服务经理",
+      "regions": "NCES"
+    },
+    {
+      "code": "1216",
+      "en": "Quality managers",
+      "zh": "品质管理经理",
+      "regions": "C"
+    },
+    {
+      "code": "1221",
+      "en": "Sales & marketing managers",
+      "zh": "销售与营销经理",
+      "regions": "NCESBR"
+    },
+    {
+      "code": "1311",
+      "en": "Agriculture, forestry & livestock production managers",
+      "zh": "农林畜牧生产经理",
+      "regions": "NCBR"
+    },
+    {
+      "code": "1321",
+      "en": "Manufacturing managers",
+      "zh": "制造业经理",
+      "regions": "NCSBR"
+    },
+    {
+      "code": "1324",
+      "en": "Supply & distribution managers",
+      "zh": "供应与配送经理",
+      "regions": "NC"
+    },
+    {
+      "code": "1511",
+      "en": "ICT managers",
+      "zh": "资讯通信技术经理",
+      "regions": "C"
+    },
+    {
+      "code": "2113",
+      "en": "Chemists",
+      "zh": "化学师",
+      "regions": "C"
+    },
+    {
+      "code": "2141",
+      "en": "Industrial & production engineers",
+      "zh": "工业与生产工程师",
+      "regions": "NCESBR"
+    },
+    {
+      "code": "2142",
+      "en": "Civil engineers",
+      "zh": "土木工程师",
+      "regions": "NCESR"
+    },
+    {
+      "code": "2144",
+      "en": "Mechanical engineers",
+      "zh": "机械工程师",
+      "regions": "NCESR"
+    },
+    {
+      "code": "2145",
+      "en": "Chemical engineers",
+      "zh": "化学工程师",
+      "regions": "E"
+    },
+    {
+      "code": "2146",
+      "en": "Mining engineers, metallurgists & related roles",
+      "zh": "采矿与冶金工程师",
+      "regions": "C"
+    },
+    {
+      "code": "2149",
+      "en": "Other engineering professionals (excluding electrotechnology)",
+      "zh": "其他非电工技术工程专业人员",
+      "regions": "NCS"
+    },
+    {
+      "code": "2151",
+      "en": "Electrical engineers",
+      "zh": "电气工程师",
+      "regions": "CS"
+    },
+    {
+      "code": "2152",
+      "en": "Electronic engineers",
+      "zh": "电子工程师",
+      "regions": "NCS"
+    },
+    {
+      "code": "2171",
+      "en": "Ship engineers",
+      "zh": "船舶工程师",
+      "regions": "N"
+    },
+    {
+      "code": "2182",
+      "en": "Manufacturing professionals",
+      "zh": "制造专业人员",
+      "regions": "NCSB"
+    },
+    {
+      "code": "2212",
+      "en": "Specialist medical practitioners",
+      "zh": "专科医生",
+      "regions": "CSR"
+    },
+    {
+      "code": "2221",
+      "en": "Nursing professionals",
+      "zh": "护理专业人员",
+      "regions": "S"
+    },
+    {
+      "code": "2262",
+      "en": "Pharmacists",
+      "zh": "药剂师",
+      "regions": "S"
+    },
+    {
+      "code": "2263",
+      "en": "Environmental & occupational health/hygiene professionals",
+      "zh": "环境与职业健康卫生专业人员",
+      "regions": "NCE"
+    },
+    {
+      "code": "2264",
+      "en": "Physiotherapists",
+      "zh": "物理治疗师",
+      "regions": "CS"
+    },
+    {
+      "code": "2311",
+      "en": "University & higher education teaching professionals",
+      "zh": "大学与高教教师",
+      "regions": "NC"
+    },
+    {
+      "code": "2411",
+      "en": "Accountants & auditors",
+      "zh": "会计与审计师",
+      "regions": "NCESBR"
+    },
+    {
+      "code": "2412",
+      "en": "Financial & investment advisers",
+      "zh": "财务及投资顾问",
+      "regions": "C"
+    },
+    {
+      "code": "2413",
+      "en": "Financial analysts",
+      "zh": "金融分析师",
+      "regions": "NC"
+    },
+    {
+      "code": "2426",
+      "en": "Research & development professionals",
+      "zh": "研发专业人员",
+      "regions": "NC"
+    },
+    {
+      "code": "2431",
+      "en": "Advertising & marketing professionals",
+      "zh": "广告与营销专业人员",
+      "regions": "NCESB"
+    },
+    {
+      "code": "2432",
+      "en": "Public relations professionals",
+      "zh": "公共关系专业人员",
+      "regions": "C"
+    },
+    {
+      "code": "2511",
+      "en": "Computer systems analysts",
+      "zh": "电脑系统分析师",
+      "regions": "CS"
+    },
+    {
+      "code": "2512",
+      "en": "Software developers",
+      "zh": "软件开发人员",
+      "regions": "NC"
+    },
+    {
+      "code": "2514",
+      "en": "Application programmers",
+      "zh": "应用程序开发员",
+      "regions": "S"
+    },
+    {
+      "code": "2519",
+      "en": "Other software/application developers and analysts",
+      "zh": "其他软件应用开发与分析人员",
+      "regions": "N"
+    },
+    {
+      "code": "2522",
+      "en": "IT system administrators",
+      "zh": "IT系统管理员",
+      "regions": "NC"
+    },
+    {
+      "code": "2523",
+      "en": "Computer network professionals",
+      "zh": "电脑网络专业人员",
+      "regions": "N"
+    },
+    {
+      "code": "2524",
+      "en": "Data professionals",
+      "zh": "数据专业人员",
+      "regions": "S"
+    },
+    {
+      "code": "2541",
+      "en": "Animation & visual effects professionals",
+      "zh": "动画及视觉特效专业人员",
+      "regions": "NC"
+    },
+    {
+      "code": "3112",
+      "en": "Civil engineering technicians",
+      "zh": "土木工程技术员",
+      "regions": "NES"
+    },
+    {
+      "code": "3113",
+      "en": "Electrical engineering technicians",
+      "zh": "电气工程技术员",
+      "regions": "NCS"
+    },
+    {
+      "code": "3114",
+      "en": "Electronics engineering technicians",
+      "zh": "电子工程技术员",
+      "regions": "CS"
+    },
+    {
+      "code": "3115",
+      "en": "Mechanical engineering technicians",
+      "zh": "机械工程技术员",
+      "regions": "NCES"
+    },
+    {
+      "code": "3119",
+      "en": "Industrial & production technicians",
+      "zh": "工业及生产技术员",
+      "regions": "NCES"
+    },
+    {
+      "code": "3122",
+      "en": "Manufacturing supervisors",
+      "zh": "制造业主管",
+      "regions": "NCESR"
+    },
+    {
+      "code": "3134",
+      "en": "Petroleum & natural gas refining plant operators",
+      "zh": "石油天然气炼制设备操作员",
+      "regions": "R"
+    },
+    {
+      "code": "3221",
+      "en": "Nursing associate professionals (except dental)",
+      "zh": "护理助理专业人员（牙科除外）",
+      "regions": "N"
+    },
+    {
+      "code": "7212",
+      "en": "Welders & flame cutters",
+      "zh": "焊接与火焰切割工",
+      "regions": "NCSR"
+    },
+    {
+      "code": "7231",
+      "en": "Motor vehicle mechanics & repairers",
+      "zh": "汽车维修技师",
+      "regions": "NCESB"
+    },
+    {
+      "code": "7233",
+      "en": "Agricultural & industrial machinery mechanics",
+      "zh": "农业及工业机械维修技师",
+      "regions": "NR"
+    },
+    {
+      "code": "7322",
+      "en": "Printers",
+      "zh": "印刷工",
+      "regions": "E"
+    },
+    {
+      "code": "7412",
+      "en": "Electrical mechanics & fitters",
+      "zh": "电气维修与装配工",
+      "regions": "NCES"
+    },
+    {
+      "code": "8182",
+      "en": "Steam engine & boiler operators",
+      "zh": "蒸汽机与锅炉操作员",
+      "regions": "CR"
+    },
+    {
+      "code": "8189",
+      "en": "Other stationary plant/machine operators",
+      "zh": "其他固定设备及机器操作员",
+      "regions": "NC"
+    },
+    {
+      "code": "8332",
+      "en": "Heavy truck & lorry drivers",
+      "zh": "重型货车司机",
+      "regions": "NCESBR"
+    },
+    {
+      "code": "8343",
+      "en": "Crane, hoist & related plant operators",
+      "zh": "起重机械操作员",
+      "regions": "N"
+    }
+  ],
+  "state_wage_median": {
+    "Malaysia": 3000,
+    "Johor": 2727,
+    "Kedah": 2064,
+    "Kelantan": 1827,
+    "Melaka": 2645,
+    "Negeri Sembilan": 2545,
+    "Pahang": 2300,
+    "Pulau Pinang": 3000,
+    "Perak": 2264,
+    "Perlis": 1864,
+    "Selangor": 3245,
+    "Terengganu": 2164,
+    "Sabah": 2045,
+    "Sarawak": 2264,
+    "W.P. Kuala Lumpur": 4245,
+    "W.P. Labuan": 2145,
+    "W.P. Putrajaya": 2700
+  }
+}
