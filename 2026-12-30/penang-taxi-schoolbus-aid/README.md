@@ -1,0 +1,4 @@
+# Information Gap 02: Penang taxi and school bus incentive
+Official current i-Sejahtera announcement checked 2026-12-30: 2026 applications closed Nov11–Dec31; new 2027 applications stated to open Jan2, 2027. Verify status on opening day; no guarantee of approval or amount. https://isejahtera.penang.gov.my/
+Eligibility and supporting documents are published: https://isejahtera.penang.gov.my/syarat.php (separate driver card and schoolbus valid permit, citizenship, Penang voter, APAD, local service, PERKESO SKSPS; school bus up to two permits per person/company). Detailed checklist links to exact source. Official FAQ https://isejahtera.penang.gov.my/faq.php. 
+No verified trending or accessible pertinent public comment evidence for very narrow driver item; time-sensitive official opportunity, not based on popularity. No personal info requested; links and original illustrations only.
