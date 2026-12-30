@@ -1,0 +1,3 @@
+# EP33 — Bandar Rimbayu mobile cleaning service
+
+Bilingual retention-pilot short. Mandarin 27.98s / English 28.70s. Original papercraft artwork and established B2 and HsiaoChen voice workflow. All-frame overlap check: zero collisions. The first listing is an asking range RM4.5k–4.8k, second RM6k. At RM75 hypothetical contribution per job the lower-bound comparison implies 20 additional jobs; at RM4.8k it is 16. Actual customer bookings and suitability are not proven. OSM street coverage is limited; no false exact unit markers.
