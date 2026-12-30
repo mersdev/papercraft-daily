@@ -18,7 +18,13 @@ import unicodedata
 import wave
 
 VOICES = ("HsiaoChen", "JunHao")
-MIN_SECONDS, MAX_SECONDS = 45, 60
+DURATION_PROFILES = {'short': (25, 35), 'control': (45, 60)}
+MIN_SECONDS, MAX_SECONDS = DURATION_PROFILES['control']
+
+def validate_duration(seconds, profile, stage):
+    minimum, maximum = DURATION_PROFILES[profile]
+    if not minimum <= seconds <= maximum:
+        raise ValueError(f'{stage}: {seconds:.2f}s outside {minimum}–{maximum}s ({profile}). Edit useful narration including natural pauses; do not accelerate or pad.')
 ZH_SENTENCE_PAUSE = 1.0
 
 
@@ -149,7 +155,7 @@ def verify_sentence_gaps(path, midpoints):
     print("Measured Mandarin sentence pauses:", ", ".join(f"{g:.2f}s" for g in gaps), flush=True)
 
 
-def narrate(cues, path, voice, lang, asr):
+def narrate(cues, path, voice, lang, asr, duration_profile='control'):
     # Render one coherent scene at a time, avoiding artificial word-by-word speech.
     tempdir = path.parent / f"{lang}-scenes"
     tempdir.mkdir()
@@ -197,15 +203,13 @@ def narrate(cues, path, voice, lang, asr):
     scene_starts = [list(group)[0][0] for _, group in groupby(cues,key=lambda cue:cue[2])]
     if any(end-start > 10.001 for start,end in zip(scene_starts,scene_starts[1:]+[total])):
         raise ValueError("A visual including its natural pause exceeds 10 seconds; shorten its spoken passage.")
-    if not MIN_SECONDS <= total <= MAX_SECONDS:
-        raise ValueError(f"{voice}/{lang} {total:.2f}s. Edit useful narration to 45–60 seconds including sentence gaps; do not speed up speech or pad.")
+    validate_duration(total, duration_profile, f"{voice}/{lang} assembled audio")
     concat = tempdir / 'concat.txt'
     concat.write_text(''.join(f"file '{p.name}'\n" for p in parts))
     subprocess.run(["ffmpeg", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(concat),
                     "-af", "loudnorm=I=-16.5:TP=-2.5:LRA=11", "-ar", "48000", "-ac", "2", "-b:a", "160k", str(path)], check=True)
     final = duration(path)
-    if not MIN_SECONDS <= final <= MAX_SECONDS:
-        raise ValueError(f"Mastered audio {final:.2f}s outside 45–60 seconds")
+    validate_duration(final, duration_profile, "Mastered audio")
     if lang == "zh":
         verify_sentence_gaps(path, pause_midpoints)
     print(f"{voice}/{lang}: {final:.3f}s", flush=True)
@@ -221,6 +225,7 @@ def main():
     p.add_argument("topic", type=Path)
     p.add_argument("--en-voice", choices=VOICES, default="HsiaoChen")
     p.add_argument("--zh-voice", choices=VOICES, default="HsiaoChen")
+    p.add_argument("--duration-profile", choices=tuple(DURATION_PROFILES), default="control", help="Use short (25–35s) or control (45–60s); control is legacy default. Both languages use the chosen profile.")
     args = p.parse_args()
     from faster_whisper import WhisperModel
     model = checked_path(os.environ.get("MOSS_ASR_MODEL"), "MOSS_ASR_MODEL (local multilingual faster-whisper model)")
@@ -236,7 +241,7 @@ def main():
     audio.mkdir(exist_ok=True)
     with TemporaryDirectory(dir=audio) as tmp:
         root = Path(tmp)
-        lengths = [narrate(cues, root / f"reel-{lang}.mp3", voice, lang, asr)
+        lengths = [narrate(cues, root / f"reel-{lang}.mp3", voice, lang, asr, args.duration_profile)
                    for cues, lang, voice in [(en,"en",args.en_voice),(zh,"zh",args.zh_voice)]]
         # Both must succeed; do not replace one track or captions with mismatched audio.
         updated = root / sheet.name
