@@ -1,0 +1,3 @@
+# EP32 — Puncak Alam uniform embroidery orders
+
+Bilingual retention-pilot control. Mandarin 55.64s / English 51.56s. Original papercraft assets, established B2 and HsiaoChen voice workflow. All-frame overlap check: zero collisions. Ground-floor listings are current asking-price samples; exact One Alam Jaya unit address is not stated and map uses the labelled regional road reference. RM10 contribution and 100 extra shirts (five batches of 20) are scenario assumptions, not actual customer demand. Campus and existing business presence do not imply contracts.
