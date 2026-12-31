@@ -1,0 +1,2 @@
+# Shopee damaged received items
+Dec31 daily short. Shopee MY Help Centre article 79019 tells users finding damage after courier departure to report within 24h of receipt, include external/internal package and product photos, select accurate damage reason, contact seller via Shopee chat; don't confirm receipt before inspection. No promise of refund; other scenarios differ. Related public Reddit discussion about package damage https://www.reddit.com/r/malaysians/comments/11gmwzj ; not verified trending. Browser-side checklist plus editable message; no private data collected.
