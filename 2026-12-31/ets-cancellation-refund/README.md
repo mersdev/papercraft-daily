@@ -1,0 +1,2 @@
+# ETS January 2027 voluntary cancellation
+Dec31 2026 daily control. KTMB Malay Jan 2027 terms §13: >72h 75% of ticket fare, 2–72h 50%, <2h zero, promo code tickets no cancellation/refund, service/takaful and other charges not refunded, wallet/points. §14 separate disruptions; free calculator refuses to estimate those circumstances. Example RM100 ticket fare, not total purchase. Source official and older related Reddit discussion https://www.reddit.com/r/malaysia/comments/1t0pbn6 ; no independently verified trending video. No data leaves the browser.
