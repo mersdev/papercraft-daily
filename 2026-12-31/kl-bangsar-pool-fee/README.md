@@ -1,0 +1,2 @@
+# KL Bangsar public swimming pool
+Malaysia information gap, Dec 31 2026 short-arm test. DBKL announcement Dec 7: Bangsar pool free 7 Nov–31 Dec 2026, RM1 per visitor from 1 Jan 2027. DBKL-managed gym admission announced RM2; other facilities' individual terms, opening hours, access and availability need checking. Four visitors × RM1 = RM4 admission only. Original artwork and approved voice references, sources in report. No verified trending video or public discussion for this exact facility notice.
