@@ -1,0 +1,2 @@
+# Penang Anak Emas
+Dec 31 2026 information-gap control. Official i-Sejahtera FAQ lists RM200 one-off and eligibility page specifies Malaysian citizenship of the child, registration complete before second birthday, at least one parent registered as a Penang voter. Checklist and optional local birthday calculation do not approve eligibility. No personal information is collected. Related 2025 eCentral video https://www.youtube.com/watch?v=5bHYbo8aZLQ (not verified trending); present facts from current official pages.
