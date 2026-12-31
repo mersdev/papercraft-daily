@@ -1,0 +1,2 @@
+# MBJB hall hourly rental
+Dec31 2026 information-gap control. MBJB published table dated 13 June 2022 lists hall use under 8 hours: Permas Jaya RM50/h, Jubli Intan RM150/h (marked air-conditioned), cleaning RM60 and RM100. Hypothetical 3 hours plus one applicable cleaning charge each yields RM210 vs RM550; not a complete current price quote. Users must check current fees, suitability, availability, deposit, conditions and permissions with MBJB. No commission or booking, no personal data. Sources in report.
