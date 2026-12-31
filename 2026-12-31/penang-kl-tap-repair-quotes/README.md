@@ -1,0 +1,2 @@
+# Kitchen tap replacement quote checklist
+Dec31 information-gap short. Two advertised samples checked 31 Dec 2026: Penang provider kitchen tap replacement labour starts RM59; KL Wanisa tap/mixer labour RM50–120, reviewed Oct 2026. Not fully identical scope, not a city average or confirmed transaction. Tool produces a common-scope enquiry and compares user-entered final quotes, not a repair diagnosis. No contact sent automatically; no personal input leaves browser.
