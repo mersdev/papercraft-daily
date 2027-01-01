@@ -1,0 +1,2 @@
+# RM5 consumer claims tribunal filing
+Verified official TTPM jurisdiction and filing rules 2027-01-01. RM5 filing fee; qualifying personal/household purchases, RM50,000 maximum, accrued within three years, excluded matters listed in source. RM300 purchase is fictional and not a guaranteed refund. Online filing available. No personal documents collected. Eligibility screen is preliminary and does not establish jurisdiction or rights.
