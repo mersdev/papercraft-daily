@@ -1,0 +1,2 @@
+# January 2027 SARA dates
+Malaysia, checked 1 January 2027. Short retention test 25–35s. MOF announcement dated 31 Dec confirms start 8 Jan for eligible STR households; 12 Jan for eligible singles and seniors without spouses. Base RM50–150 monthly, max RM250 for eligible eKasih households, not a universal amount or cash payout. Official eligibility search available one day before respective rollout. Personal data should be entered only on official site. Sources linked in player and guide.
