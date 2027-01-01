@@ -1,0 +1,2 @@
+# Penang island monthly parking pass (1 Jan 2027)
+Short 25–35s. Official MBPP FAQ updated 21 Dec 2026: RM150 monthly; parking control Mon–Sat 8am–6pm; Sundays and public holidays free. Compare eligible actual prior month spending to RM150, assuming same parking patterns; RM180/RM120 examples not measured data; scope and current price verify in PSP and signs. No separate daily rate assumption or guarantee of vacant bay. Source https://www.mbpp.gov.my/en/soalan-lazim.
