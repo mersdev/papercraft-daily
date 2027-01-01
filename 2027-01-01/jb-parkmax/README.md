@@ -1,0 +1,2 @@
+# MBJB Parkmax@Johor
+1 Jan 2027 verification of MBJB's 1 May 2026 switch. Official source https://www.mbjb.gov.my/ms/parkirparkmax%40johor, which links provider download and respective stores. Not all Johor/private car parks. No confirmed old credit transfer, refund, expiration or tariff promise. Use actual parking signage, in-app plate, zone, duration and payment confirmation; never share private plate/payment details on this guide.
