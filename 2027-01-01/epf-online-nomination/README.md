@@ -1,0 +1,2 @@
+# KWSP nomination timing
+Verified 2027-01-01 on official KWSP member nomination page. Successful app facial verification yields effective date two days after registration; Jan 1 to Jan 3 is a computed example. If app e-KYC fails, office thumbprint within 30 days after submission. Web portal / KWSP 4 require office thumbprint; takes effect on verification date. Always verify actual status, no estate outcome promised, no sensitive personal details collected.
