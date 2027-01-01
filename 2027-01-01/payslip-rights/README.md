@@ -1,0 +1,2 @@
+# Payslip details
+JTKSM official Employment Regulations 1957, reg 9 and 5(c), verified 2027-01-01. Scope: covered employees under Employment Act/Regulations in Peninsular Malaysia and Labuan; not extrapolated to Sabah/Sarawak or independent contractors. Separate statement/card with wage particulars on or before payday. Contact HR first and consult JTKSM if unresolved. No legal outcome asserted or private data collected.
