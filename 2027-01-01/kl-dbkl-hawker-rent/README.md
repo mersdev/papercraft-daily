@@ -1,0 +1,2 @@
+# DBKL hawker stall rent reduction — 1 Jan 2027
+Control 45–60s. DBKL announcement 14 Mar 2026, effective 1 Apr 2026–31 Dec 2027, 50% for selected hawker sites and council premises; floor RM50; existing RM50 or below unchanged. Example calculations, not actual tenancy offers. Other fees and eligibility must be confirmed. No guarantee of stall availability. Source https://www.dbkl.gov.my/en/news-events/bantu-peniaga-kecil-dbkl-laksana-potongan-50-sewa-tapak-penjaja. Direct link eLesen https://elesen.dbkl.gov.my/.
