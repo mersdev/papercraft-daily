@@ -1,0 +1,2 @@
+# iPhone battery service
+Apple Malaysia battery repair page checked 2027-01-01. Active AppleCare covers battery replacement without extra charge below 80% capacity, subject to inspection and coverage. Standard limited warranty excludes normal wear. Prices vary by model, damage and service provider; no quoted repair price. Free local-only eligibility checklist.
